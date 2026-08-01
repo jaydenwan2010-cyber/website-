@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — Liftoff</title>
+<meta name="description" content="Tell us about your project. We reply within 24 hours with next steps and a project plan.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero container">
+    <span class="eyebrow">Contact</span>
+    <h1>Let's build something great</h1>
+    <p>Tell us about your project and we'll get back to you within 24 hours.</p>
+  </section>
+
+  <section class="section-tight">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <div id="form-success" class="form-success">Thanks! Your message has been sent — we'll be in touch within 24 hours.</div>
+        <form id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" required>
+              <span class="form-error">Please enter your name.</span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+              <span class="form-error">Please enter a valid email.</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="company">Company (optional)</label>
+              <input type="text" id="company" name="company">
+            </div>
+            <div class="form-group">
+              <label for="budget">Project budget</label>
+              <select id="budget" name="budget" required>
+                <option value="">Select a range</option>
+                <option>Under $1,000</option>
+                <option>$1,000 – $3,000</option>
+                <option>$3,000 – $6,000</option>
+                <option>$6,000+</option>
+              </select>
+              <span class="form-error">Please select a budget range.</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="details">Tell us about your project</label>
+            <textarea id="details" name="details" placeholder="What are you looking to build? Any timeline in mind?" required></textarea>
+            <span class="form-error">Please share a few details about your project.</span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message →</button>
+        </form>
+      </div>
+
+      <div class="reveal">
+        <div class="contact-info-card">
+          <div class="card-icon">✉️</div>
+          <div><h3>Email us</h3><p>hello@liftoffstudio.com</p></div>
+        </div>
+        <div class="contact-info-card">
+          <div class="card-icon">📞</div>
+          <div><h3>Call us</h3><p>+1 (555) 012-3456</p></div>
+        </div>
+        <div class="contact-info-card">
+          <div class="card-icon">📍</div>
+          <div><h3>Studio</h3><p>Remote-first, serving clients worldwide</p></div>
+        </div>
+        <div class="contact-info-card">
+          <div class="card-icon">⏱️</div>
+          <div><h3>Response time</h3><p>We reply to every inquiry within 24 hours</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--bg-soft);">
+    <div class="container" style="max-width:760px;">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Before you reach out</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <div class="faq-q">What happens after I submit the form? <span class="plus">+</span></div>
+          <div class="faq-a"><p>We'll review your project details and reply within 24 hours with next steps, and a proposed scope and timeline.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <div class="faq-q">Do you work with businesses outside the US? <span class="plus">+</span></div>
+          <div class="faq-a"><p>Yes — we're a remote-first studio and work with clients worldwide.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <div class="faq-q">I'm not sure what I need yet — can we still talk? <span class="plus">+</span></div>
+          <div class="faq-a"><p>Absolutely. Most projects start with a quick call to figure out the right scope for your goals and budget.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
+        <p>A small studio designing and building websites that launch businesses into orbit.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Dribbble">●</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Web Design</a></li>
+          <li><a href="services.html">Development</a></li>
+          <li><a href="services.html">E-Commerce</a></li>
+          <li><a href="services.html">SEO & Growth</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Stay updated</h4>
+        <p style="font-size:14px;margin-bottom:12px;">Occasional tips on web design and growth. No spam.</p>
+        <form class="newsletter">
+          <input type="email" placeholder="you@email.com" required>
+          <button type="submit" class="btn btn-primary btn-sm">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Liftoff Studio. All rights reserved.</span>
+      <span>Made with ❤ for ambitious businesses.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
