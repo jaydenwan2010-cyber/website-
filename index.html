@@ -3,10 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Liftoff — Websites That Launch Your Business Into Orbit</title>
-<meta name="description" content="Liftoff is a website design & development studio. We design, build and launch fast, beautiful websites for ambitious businesses in weeks, not months.">
+<title>Liftoff — We Build Websites That Sell</title>
+<meta name="description" content="Liftoff designs and builds fast, modern, 3D-animated websites for businesses in Malaysia and beyond. Live in 14 days. WhatsApp +60 12-678 4031.">
+<meta name="theme-color" content="#050505">
+<meta property="og:title" content="Liftoff — We Build Websites That Sell">
+<meta property="og:description" content="Fast, modern, animated websites for ambitious businesses. Live in 14 days.">
+<meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -14,259 +19,384 @@
 
 <header class="site-header">
   <nav class="nav">
-    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
+    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> <span class="word">LIFTOFF</span></a>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
     <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
+      <li><a href="index.html" class="active">Home</a></li>
       <li><a href="services.html">Services</a></li>
-      <li><a href="projects.html">Projects</a></li>
+      <li><a href="projects.html">Work</a></li>
+      <li><a href="index.html#pricing">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <div class="nav-cta">
-      <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
+      <a href="https://wa.me/60126784031?text=Hi%20Liftoff!%20I%27m%20interested%20in%20a%20website." target="_blank" rel="noopener" class="btn btn-ghost btn-sm">WhatsApp</a>
+      <a href="contact.html" class="btn btn-primary btn-sm">Start Free Quote</a>
     </div>
   </nav>
 </header>
 
 <main>
-  <!-- Hero -->
-  <section class="hero-wrap">
-    <div class="hero-panel">
-      <div class="hero-copy">
-        <span class="badge">⭐ 120+ businesses launched online</span>
-        <h1>Launch Your Website Into Orbit</h1>
-        <p>We design and build fast, beautiful websites for ambitious businesses — from first idea to liftoff, live in weeks, not months.</p>
-        <div class="hero-actions">
-          <a href="contact.html" class="btn btn-primary">Start a Project →</a>
-          <a href="projects.html" class="btn btn-outline">See Our Work</a>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <canvas id="bh-canvas" aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Website Design &amp; Development Studio</span>
+          <h1>
+            <span class="l1">One Studio.</span>
+            <span class="l2 grad">Infinite Growth.</span>
+          </h1>
+          <p class="hero-lead">
+            We design and build fast, beautiful, 3D-animated websites that turn visitors
+            into paying customers — designed, built and launched in 14 days.
+          </p>
+          <div class="hero-actions">
+            <a href="https://wa.me/60126784031?text=Hi%20Liftoff!%20I%20want%20a%20website%20for%20my%20business." target="_blank" rel="noopener" class="btn btn-primary">
+              Get a Free Quote <span class="arrow">→</span>
+            </a>
+            <a href="projects.html" class="btn btn-ghost">See Our Work</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong data-count="120" data-suffix="+">0</strong><span>Websites launched</span></div>
+            <div><strong data-count="4.9" data-decimals="1" data-suffix="/5">0</strong><span>Client rating</span></div>
+            <div><strong data-count="14" data-suffix=" days">0</strong><span>Average launch time</span></div>
+          </div>
         </div>
-        <div class="hero-stats">
-          <div><strong>120+</strong><span>Websites launched</span></div>
-          <div><strong>4.9/5</strong><span>Average client rating</span></div>
-          <div><strong>14 days</strong><span>Average time to launch</span></div>
+
+        <div class="stage" aria-hidden="true">
+          <div class="mock">
+            <div class="mock-window">
+              <div class="mock-bar">
+                <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                <span class="mock-url">yourbusiness.com</span>
+              </div>
+              <div class="mock-body">
+                <div class="sk title"></div>
+                <div class="sk w80"></div>
+                <div class="sk w50"></div>
+                <div class="mock-cards"><div></div><div></div><div></div></div>
+              </div>
+            </div>
+            <span class="chip one">● Live in 14 days</span>
+            <span class="chip two">100/100 PageSpeed</span>
+            <span class="chip three">Mobile ready</span>
+          </div>
         </div>
-      </div>
-      <div class="illustration" aria-hidden="true">
-        <div class="cloud c1"></div>
-        <div class="cloud c2"></div>
-        <div class="cloud c3"></div>
-        <div class="planet"></div>
-        <div class="sparkle" style="top:14%;left:60%;"></div>
-        <div class="sparkle" style="top:30%;left:80%;animation-delay:-1s;"></div>
-        <div class="sparkle" style="top:66%;left:70%;animation-delay:-2s;"></div>
-        <div class="rocket-group">
-          <svg viewBox="0 0 120 210" xmlns="http://www.w3.org/2000/svg">
-            <ellipse class="flame" cx="60" cy="188" rx="14" ry="26" fill="url(#flameGrad)"/>
-            <defs>
-              <linearGradient id="flameGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#ffd166"/>
-                <stop offset="100%" stop-color="#ff6a3d"/>
-              </linearGradient>
-            </defs>
-            <path d="M42 40 C42 12 60 0 60 0 C60 0 78 12 78 40 L78 140 C78 150 70 158 60 158 C50 158 42 150 42 140 Z" fill="#ffffff" stroke="#12131a" stroke-width="3"/>
-            <path d="M42 100 L18 150 L42 140 Z" fill="#2f6fed" stroke="#12131a" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M78 100 L102 150 L78 140 Z" fill="#2f6fed" stroke="#12131a" stroke-width="3" stroke-linejoin="round"/>
-            <circle cx="60" cy="62" r="15" fill="#cdeaff" stroke="#12131a" stroke-width="3"/>
-            <path d="M46 150 L52 168 L68 168 L74 150 Z" fill="#e7e9ef" stroke="#12131a" stroke-width="3" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        <svg class="hills" viewBox="0 0 600 120" preserveAspectRatio="none" width="100%" height="120">
-          <path d="M0 60 C120 10 220 100 340 50 C440 10 520 70 600 40 L600 120 L0 120 Z" fill="#bfe3b0"/>
-          <path d="M0 90 C150 60 300 110 450 80 C520 66 560 90 600 78 L600 120 L0 120 Z" fill="#a3d18e"/>
-        </svg>
       </div>
     </div>
   </section>
 
-  <!-- Logo strip -->
-  <div class="container">
-    <div class="logo-strip reveal">
-      <span>Next.js</span><span>Webflow</span><span>Shopify</span><span>Framer</span><span>WordPress</span>
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Business Websites</span><span>E-Commerce</span><span>Landing Pages</span>
+      <span>Booking Systems</span><span>SEO</span><span>Branding</span><span>Web Apps</span>
+      <span>Business Websites</span><span>E-Commerce</span><span>Landing Pages</span>
+      <span>Booking Systems</span><span>SEO</span><span>Branding</span><span>Web Apps</span>
     </div>
   </div>
 
-  <!-- Services overview -->
-  <section class="section">
+  <!-- ============ FEATURES ============ -->
+  <section class="section" id="features">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">What we do</span>
-        <h2>Everything your business needs to get online</h2>
-        <p>From a single landing page to a full e-commerce build, we handle strategy, design and development end to end.</p>
+      <div class="section-head center reveal">
+        <span class="eyebrow">What You Get</span>
+        <h2>Everything your business<br>needs to <span class="grad">win online</span></h2>
+        <p>Not just a pretty page. A complete, high-converting sales machine built on modern technology.</p>
       </div>
-      <div class="grid-4">
-        <div class="card reveal">
+
+      <div class="grid grid-3">
+        <article class="card reveal" data-tilt="9">
+          <div class="card-icon">⚡</div>
+          <h3>Blazing Fast</h3>
+          <p>Hand-coded and optimised for sub-second loads. Google rewards speed — and so do your customers.</p>
+        </article>
+        <article class="card reveal" data-tilt="9" data-delay="80">
+          <div class="card-icon">📱</div>
+          <h3>Mobile First</h3>
+          <p>Over 70% of your visitors are on a phone. Every layout is designed for that screen first.</p>
+        </article>
+        <article class="card reveal" data-tilt="9" data-delay="160">
           <div class="card-icon">🎨</div>
-          <h3>Web Design</h3>
-          <p>Custom, on-brand designs that turn visitors into customers.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">💻</div>
-          <h3>Development</h3>
-          <p>Fast, responsive builds on modern, maintainable code.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">🛒</div>
-          <h3>E-Commerce</h3>
-          <p>Online stores built to convert, from checkout to catalog.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">📈</div>
-          <h3>SEO & Growth</h3>
-          <p>On-page SEO and content so customers can actually find you.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
-        </div>
+          <h3>3D &amp; Motion</h3>
+          <p>Depth, parallax and micro-animation that make your brand feel premium the second the page opens.</p>
+        </article>
+        <article class="card reveal" data-tilt="9">
+          <div class="card-icon">🔍</div>
+          <h3>SEO Ready</h3>
+          <p>Clean structure, meta tags, sitemaps and schema so customers find you on Google from day one.</p>
+        </article>
+        <article class="card reveal" data-tilt="9" data-delay="80">
+          <div class="card-icon">💬</div>
+          <h3>WhatsApp Built In</h3>
+          <p>One-tap chat buttons and forms that drop enquiries straight into your WhatsApp inbox.</p>
+        </article>
+        <article class="card reveal" data-tilt="9" data-delay="160">
+          <div class="card-icon">🛡️</div>
+          <h3>Care &amp; Support</h3>
+          <p>Hosting, SSL, backups and updates handled. You run the business — we run the website.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- Process -->
-  <section class="section" style="background:var(--bg-soft);">
+  <!-- ============ PROCESS ============ -->
+  <section class="section" id="process" style="background:linear-gradient(180deg,transparent,rgba(255,77,23,.045),transparent)">
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow">Our process</span>
-        <h2>Mission control, four stages to liftoff</h2>
-        <p>A clear, predictable process so you always know what happens next.</p>
+        <span class="eyebrow">How It Works</span>
+        <h2>From idea to live<br>in <span class="grad">four steps</span></h2>
+        <p>A clear, no-jargon process. You always know exactly what happens next.</p>
       </div>
-      <div class="timeline">
-        <div class="timeline-step reveal">
-          <div class="timeline-num">01</div>
-          <h3>Discover</h3>
-          <p>We learn about your business, goals and audience.</p>
-        </div>
-        <div class="timeline-step reveal">
-          <div class="timeline-num">02</div>
+
+      <div class="grid grid-4">
+        <article class="card reveal" data-tilt="7">
+          <span class="num">01</span>
+          <h3>Free Chat</h3>
+          <p>Message us on WhatsApp. We learn your business, goals and budget — no charge, no pressure.</p>
+        </article>
+        <article class="card reveal" data-tilt="7" data-delay="70">
+          <span class="num">02</span>
           <h3>Design</h3>
-          <p>We craft a custom look and feel and map every page.</p>
-        </div>
-        <div class="timeline-step reveal">
-          <div class="timeline-num">03</div>
+          <p>You get a full visual design of your site within 3–5 days, with unlimited revisions until you love it.</p>
+        </article>
+        <article class="card reveal" data-tilt="7" data-delay="140">
+          <span class="num">03</span>
           <h3>Build</h3>
-          <p>We develop, test and polish on real devices.</p>
-        </div>
-        <div class="timeline-step reveal">
-          <div class="timeline-num">04</div>
+          <p>We hand-code it — fast, responsive, animated, SEO-ready — and load in your real content.</p>
+        </article>
+        <article class="card reveal" data-tilt="7" data-delay="210">
+          <span class="num">04</span>
           <h3>Launch</h3>
-          <p>We ship your site and hand over the keys — liftoff!</p>
-        </div>
+          <p>Domain, hosting and email connected. We go live, then support you every step after.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- Featured projects -->
-  <section class="section">
+  <!-- ============ SHOWCASE ============ -->
+  <section class="section" id="work">
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow">Recent work</span>
-        <h2>Websites we've launched for ambitious teams</h2>
+        <span class="eyebrow">Selected Work</span>
+        <h2>Sites we've <span class="grad">launched</span></h2>
+        <p>Every project below was designed, built and shipped by our team.</p>
       </div>
-      <div class="grid-3">
-        <div class="project-card reveal">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#ffe1c4,#ff9a6c);"><span>E-Commerce</span></div>
-          <div class="project-body"><h3>Northwind Roasters</h3><p>A bold storefront that grew online orders by 3x.</p></div>
-        </div>
-        <div class="project-card reveal">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#cdeaff,#8ec5ff);"><span>SaaS</span></div>
-          <div class="project-body"><h3>Pulse Analytics</h3><p>A clean marketing site for a growing SaaS startup.</p></div>
-        </div>
-        <div class="project-card reveal">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#d9f7e8,#7fe0b3);"><span>Business</span></div>
-          <div class="project-body"><h3>Harbor & Co. Law</h3><p>A trustworthy, modern site for a boutique law firm.</p></div>
-        </div>
-      </div>
-      <div class="text-center mt-40 reveal">
-        <a href="projects.html" class="btn btn-outline">View all projects</a>
+
+      <div class="grid grid-3">
+        <a href="projects.html" class="shot reveal">
+          <div class="shot-visual">
+            <span class="orb" style="width:220px;height:220px;background:#ff4d17;left:8%;top:14%"></span>
+            <span class="orb" style="width:150px;height:150px;background:#ff2e88;right:6%;bottom:8%;animation-delay:-3s"></span>
+          </div>
+          <div class="shot-meta">
+            <div><h3>Aurora Café</h3><small>Restaurant · Booking</small></div><span class="go">→</span>
+          </div>
+        </a>
+        <a href="projects.html" class="shot reveal" data-delay="80">
+          <div class="shot-visual">
+            <span class="orb" style="width:200px;height:200px;background:#22d3ee;right:10%;top:16%"></span>
+            <span class="orb" style="width:170px;height:170px;background:#ff4d17;left:6%;bottom:6%;animation-delay:-4s"></span>
+          </div>
+          <div class="shot-meta">
+            <div><h3>Nordic Studio</h3><small>Interior · Portfolio</small></div><span class="go">→</span>
+          </div>
+        </a>
+        <a href="projects.html" class="shot reveal" data-delay="160">
+          <div class="shot-visual">
+            <span class="orb" style="width:230px;height:230px;background:#f59e0b;left:14%;top:10%"></span>
+            <span class="orb" style="width:140px;height:140px;background:#c9300a;right:12%;bottom:12%;animation-delay:-2s"></span>
+          </div>
+          <div class="shot-meta">
+            <div><h3>PureFit</h3><small>Gym · Membership</small></div><span class="go">→</span>
+          </div>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- Testimonials -->
-  <section class="section" style="background:var(--bg-soft);">
+  <!-- ============ PRICING ============ -->
+  <section class="section" id="pricing">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Testimonials</span>
-        <h2>Loved by founders and marketing teams</h2>
+      <div class="section-head center reveal">
+        <span class="eyebrow">Pricing</span>
+        <h2>Simple, honest <span class="grad">packages</span></h2>
+        <p>One-time build fee. No hidden costs. Optional care plan from RM 99/month.</p>
       </div>
-      <div class="grid-3">
-        <div class="testimonial reveal">
-          <p>"Liftoff took our vague idea and turned it into a site that actually converts. Fastest, smoothest project we've run."</p>
-          <div class="testimonial-author"><div class="avatar">JM</div><div><strong>Jamie Mills</strong><span>Founder, Northwind Roasters</span></div></div>
-        </div>
-        <div class="testimonial reveal">
-          <p>"They just get it — clean design, no fluff, and it was live two weeks after kickoff."</p>
-          <div class="testimonial-author"><div class="avatar">RS</div><div><strong>Rita Singh</strong><span>CEO, Pulse Analytics</span></div></div>
-        </div>
-        <div class="testimonial reveal">
-          <p>"Communication was excellent the entire way through. Our new site finally looks as good as our work."</p>
-          <div class="testimonial-author"><div class="avatar">DK</div><div><strong>Daniel Kim</strong><span>Partner, Harbor & Co. Law</span></div></div>
-        </div>
+
+      <div class="grid grid-3">
+        <article class="card price-card reveal" data-tilt="6">
+          <h3>Starter</h3>
+          <div class="price-tag">RM 1,499</div>
+          <p style="font-size:.88rem">Perfect for a new business that needs to look credible fast.</p>
+          <ul class="ticks">
+            <li>1-page premium landing site</li>
+            <li>Mobile responsive + animations</li>
+            <li>WhatsApp &amp; contact form</li>
+            <li>Basic SEO setup</li>
+            <li>Live in 7 days</li>
+          </ul>
+          <a href="contact.html?package=Starter" class="btn btn-ghost">Choose Starter</a>
+        </article>
+
+        <article class="card price-card featured reveal" data-tilt="6" data-delay="80">
+          <span class="pill">Most popular</span>
+          <h3>Growth</h3>
+          <div class="price-tag">RM 3,499</div>
+          <p style="font-size:.88rem">The complete business website — everything you need to sell.</p>
+          <ul class="ticks">
+            <li>Up to 6 custom pages</li>
+            <li>3D hero &amp; scroll animations</li>
+            <li>Google Business + full SEO</li>
+            <li>Blog / gallery / booking form</li>
+            <li>Domain, hosting &amp; email setup</li>
+            <li>30 days free support</li>
+          </ul>
+          <a href="contact.html?package=Growth" class="btn btn-primary">Choose Growth <span class="arrow">→</span></a>
+        </article>
+
+        <article class="card price-card reveal" data-tilt="6" data-delay="160">
+          <h3>Commerce</h3>
+          <div class="price-tag">RM 6,999<small> +</small></div>
+          <p style="font-size:.88rem">Sell online with payments, inventory and automation.</p>
+          <ul class="ticks">
+            <li>Full online store</li>
+            <li>Payment gateway + shipping</li>
+            <li>Product &amp; order dashboard</li>
+            <li>Customer accounts</li>
+            <li>Analytics &amp; conversion tracking</li>
+            <li>90 days priority support</li>
+          </ul>
+          <a href="contact.html?package=Commerce" class="btn btn-ghost">Choose Commerce</a>
+        </article>
+      </div>
+
+      <p class="reveal" style="text-align:center;color:var(--muted-2);font-size:.88rem;margin-top:28px">
+        Need something custom?
+        <a href="https://wa.me/60126784031?text=Hi%20Liftoff!%20I%20need%20a%20custom%20quote." target="_blank" rel="noopener" style="color:var(--accent);font-weight:600">WhatsApp us for a tailored quote →</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section" style="background:linear-gradient(180deg,transparent,rgba(255,255,255,.02),transparent)">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Clients</span>
+        <h2>What business owners <span class="grad">say</span></h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card quote reveal" data-tilt="6">
+          <div class="stars">★★★★★</div>
+          <p>"Our bookings doubled in the first month. The site loads instantly and looks better than anything our competitors have."</p>
+          <div class="who"><span class="avatar">AC</span><div><strong>Amir Chong</strong><small>Owner, Aurora Café</small></div></div>
+        </article>
+        <article class="card quote reveal" data-tilt="6" data-delay="80">
+          <div class="stars">★★★★★</div>
+          <p>"They delivered in 12 days what another agency quoted 3 months for. Communication over WhatsApp was instant."</p>
+          <div class="who"><span class="avatar">SL</span><div><strong>Sarah Lim</strong><small>Founder, Nordic Studio</small></div></div>
+        </article>
+        <article class="card quote reveal" data-tilt="6" data-delay="160">
+          <div class="stars">★★★★★</div>
+          <p>"Worth every ringgit. The 3D animations get commented on by every single new member who signs up."</p>
+          <div class="who"><span class="avatar">RK</span><div><strong>Ravi Kumar</strong><small>Director, PureFit</small></div></div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
+  <!-- ============ FAQ ============ -->
   <section class="section">
+    <div class="container" style="max-width:860px">
+      <div class="section-head center reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions, <span class="grad">answered</span></h2>
+      </div>
+      <div class="faq reveal">
+        <details open>
+          <summary>How long does a website take?</summary>
+          <p>A Starter site is live in about 7 days. A Growth site averages 14 days, and Commerce projects run 3–5 weeks depending on how many products you have. We give you an exact date before we start.</p>
+        </details>
+        <details>
+          <summary>Do I need to provide the content?</summary>
+          <p>You can, or we can write it for you. Most clients send us rough notes, photos and their logo — we turn that into polished copy and design. Professional stock imagery is included.</p>
+        </details>
+        <details>
+          <summary>What about domain and hosting?</summary>
+          <p>We handle all of it. Domain registration, fast hosting, free SSL and business email setup are included in the Growth and Commerce packages.</p>
+        </details>
+        <details>
+          <summary>Can I update the website myself?</summary>
+          <p>Yes. We can build on a simple content editor so you can change text, images and prices yourself — or just WhatsApp us and we'll do it for you under a care plan.</p>
+        </details>
+        <details>
+          <summary>How do payments work?</summary>
+          <p>50% to begin, 50% when you approve the finished site before launch. Bank transfer, DuitNow or card. You own everything once it's paid.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section" style="padding-top:0">
     <div class="container">
-      <div class="cta-banner reveal">
-        <h2>Ready for liftoff?</h2>
-        <p>Tell us about your project and we'll get back to you within 24 hours with next steps.</p>
+      <div class="cta-band reveal">
+        <h2>Ready to launch<br>your website?</h2>
+        <p>Send us a message and get a free quote within 24 hours. No obligation, no sales pressure.</p>
         <div class="cta-actions">
-          <a href="contact.html" class="btn btn-primary">Start a Project →</a>
-          <a href="services.html" class="btn btn-outline">See Pricing</a>
+          <a href="https://wa.me/60126784031?text=Hi%20Liftoff!%20I%27d%20like%20a%20free%20quote%20for%20my%20website." target="_blank" rel="noopener" class="btn btn-wa">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.87 9.87 0 004.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm0 18.13h-.01a8.2 8.2 0 01-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 01-1.26-4.36c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 015.83 2.42 8.18 8.18 0 012.41 5.83c0 4.54-3.7 8.24-8.24 8.24z"/></svg>
+            WhatsApp +60 12-678 4031
+          </a>
+          <a href="mailto:jaydenwan2010@gmail.com?subject=Website%20enquiry" class="btn btn-ghost">✉ Email Us</a>
         </div>
       </div>
     </div>
   </section>
+
 </main>
 
 <footer class="site-footer">
   <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-        <p>A small studio designing and building websites that launch businesses into orbit.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Twitter">𝕏</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="Dribbble">●</a>
-        </div>
+    <div class="foot-grid">
+      <div>
+        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> <span class="word">LIFTOFF</span></a>
+        <p>We design and build websites that make small businesses look big — fast, modern and built to sell.</p>
       </div>
-      <div class="footer-col">
+      <div>
         <h4>Company</h4>
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+        <a href="about.html">About</a><br>
+        <a href="services.html">Services</a><br>
+        <a href="projects.html">Work</a><br>
+        <a href="contact.html">Contact</a>
       </div>
-      <div class="footer-col">
+      <div>
         <h4>Services</h4>
-        <ul>
-          <li><a href="services.html">Web Design</a></li>
-          <li><a href="services.html">Development</a></li>
-          <li><a href="services.html">E-Commerce</a></li>
-          <li><a href="services.html">SEO & Growth</a></li>
-        </ul>
+        <a href="services.html">Business Websites</a><br>
+        <a href="services.html">E-Commerce</a><br>
+        <a href="services.html">Landing Pages</a><br>
+        <a href="services.html">SEO &amp; Care Plans</a>
       </div>
-      <div class="footer-col">
-        <h4>Stay updated</h4>
-        <p style="font-size:14px;margin-bottom:12px;">Occasional tips on web design and growth. No spam.</p>
-        <form class="newsletter">
-          <input type="email" placeholder="you@email.com" required>
-          <button type="submit" class="btn btn-primary btn-sm">Join</button>
-        </form>
+      <div>
+        <h4>Get in touch</h4>
+        <a href="https://wa.me/60126784031" target="_blank" rel="noopener">WhatsApp +60 12-678 4031</a><br>
+        <a href="mailto:jaydenwan2010@gmail.com">jaydenwan2010@gmail.com</a><br>
+        <a href="contact.html">Request a quote</a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Liftoff Studio. All rights reserved.</span>
-      <span>Made with ❤ for ambitious businesses.</span>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> Liftoff. All rights reserved.</span>
+      <span>Made in Malaysia 🇲🇾</span>
     </div>
   </div>
 </footer>
+
+<a class="wa-float" href="https://wa.me/60126784031?text=Hi%20Liftoff!%20I%27m%20interested%20in%20a%20website." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.87 9.87 0 004.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm0 18.13h-.01a8.2 8.2 0 01-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 01-1.26-4.36c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 015.83 2.42 8.18 8.18 0 012.41 5.83c0 4.54-3.7 8.24-8.24 8.24z"/></svg>
+</a>
 
 <script src="assets/js/main.js"></script>
 </body>
