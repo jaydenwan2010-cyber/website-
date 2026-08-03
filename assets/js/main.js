@@ -1,5 +1,5 @@
 /* =========================================================================
-   Liftoff — motion + 3D
+   SiteCraft — motion + 3D
    ========================================================================= */
 (function () {
   'use strict';
@@ -521,7 +521,7 @@
 
   function buildMessage(f) {
     return [
-      'Hi Liftoff! I would like a website.',
+      'Hi SiteCraft! I would like a website.',
       '',
       'Name: ' + (f.name || '-'),
       'Business: ' + (f.business || '-'),
