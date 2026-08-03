@@ -186,11 +186,11 @@
     }
 
     function tone(r, alpha) {
-      // hot amber inside → deep red outside
+      // pale signal-green core → deep alien green at the rim
       var t = Math.min(Math.max((r - 0.9) / 3.1, 0), 1);
-      var hue = 42 - t * 30;
-      var light = 74 - t * 40;
-      var sat = 88 + t * 12;
+      var hue = 160 - t * 58;
+      var light = 72 - t * 38;
+      var sat = 90 + t * 10;
       return 'hsla(' + hue.toFixed(0) + ',' + sat.toFixed(0) + '%,' + light.toFixed(0) + '%,' + alpha.toFixed(3) + ')';
     }
 
@@ -227,7 +227,7 @@
 
       // fade instead of clear → orbital motion trails
       ctx.globalCompositeOperation = 'source-over';
-      ctx.fillStyle = 'rgba(5,5,5,0.26)';
+      ctx.fillStyle = 'rgba(3,7,4,0.26)';
       ctx.fillRect(0, 0, W, H);
       ctx.globalCompositeOperation = 'lighter';
 
@@ -236,15 +236,15 @@
         var st = stars[si];
         st.tw += 0.02 * dt;
         var a = 0.16 + Math.abs(Math.sin(st.tw)) * 0.3 * st.z;
-        ctx.fillStyle = 'rgba(255,236,220,' + a.toFixed(3) + ')';
+        ctx.fillStyle = 'rgba(214,255,232,' + a.toFixed(3) + ')';
         ctx.fillRect(st.x * W - pointer.x * 40 * st.z, st.y * H - pointer.y * 26 * st.z, 1.2 + st.z, 1.2 + st.z);
       }
 
       // outer halo glow
       var haloR = 300 * scale;
       var halo = ctx.createRadialGradient(cx, cy, 10 * scale, cx, cy, haloR);
-      halo.addColorStop(0, 'rgba(255,140,50,0.20)');
-      halo.addColorStop(0.4, 'rgba(230,70,15,0.11)');
+      halo.addColorStop(0, 'rgba(61,255,136,0.18)');
+      halo.addColorStop(0.4, 'rgba(20,190,110,0.10)');
       halo.addColorStop(1, 'rgba(0,0,0,0)');
       ctx.fillStyle = halo;
       ctx.beginPath();
@@ -262,29 +262,6 @@
       }
 
       paint(behind, scale);
-
-      // event horizon + photon ring
-      var hr = 78 * scale;
-      ctx.globalCompositeOperation = 'source-over';
-      var core = ctx.createRadialGradient(cx, cy, hr * 0.55, cx, cy, hr * 1.25);
-      core.addColorStop(0, 'rgba(0,0,0,1)');
-      core.addColorStop(0.72, 'rgba(0,0,0,0.96)');
-      core.addColorStop(1, 'rgba(0,0,0,0)');
-      ctx.fillStyle = core;
-      ctx.beginPath();
-      ctx.arc(cx, cy, hr * 1.25, 0, Math.PI * 2);
-      ctx.fill();
-
-      ctx.globalCompositeOperation = 'lighter';
-      ctx.lineWidth = 2.4 * scale;
-      ctx.strokeStyle = 'rgba(255,165,85,0.55)';
-      ctx.shadowColor = 'rgba(255,120,40,0.9)';
-      ctx.shadowBlur = 26 * scale;
-      ctx.beginPath();
-      ctx.arc(cx, cy, hr * 1.02, 0, Math.PI * 2);
-      ctx.stroke();
-      ctx.shadowBlur = 0;
-
       paint(front, scale);
 
       ctx.globalCompositeOperation = 'source-over';
@@ -303,6 +280,234 @@
           running = true;
           last = performance.now();
           requestAnimationFrame(frame);
+        }
+      });
+    }
+  }
+
+  /* ------------------------------------------------------------------
+     6b. Hero: rotating wireframe alien head
+     ------------------------------------------------------------------ */
+  var head3d = document.getElementById('alien-canvas');
+  if (head3d && head3d.getContext) {
+    var hx = head3d.getContext('2d');
+    var HW = 0, HH = 0, hdpr = 1;
+    var hp = { x: 0, y: 0, tx: 0, ty: 0 };
+
+    var hResize = function () {
+      hdpr = Math.min(window.devicePixelRatio || 1, 2);
+      HW = head3d.clientWidth;
+      HH = head3d.clientHeight;
+      head3d.width = Math.max(HW * hdpr, 1);
+      head3d.height = Math.max(HH * hdpr, 1);
+      hx.setTransform(hdpr, 0, 0, hdpr, 0, 0);
+    };
+    hResize();
+    window.addEventListener('resize', hResize);
+    window.addEventListener('pointermove', function (e) {
+      hp.tx = e.clientX / window.innerWidth - 0.5;
+      hp.ty = e.clientY / window.innerHeight - 0.5;
+    }, { passive: true });
+
+    // Profile of a classic grey: a wide cranium that reaches its widest at the
+    // temples, then falls away through the cheeks to a small pointed chin.
+    // v runs 0 (crown) to PI (chin); u runs around the head.
+    var BROW = 0.42;                       // where the skull stops flaring
+    var R_BROW = Math.sin(BROW * Math.PI) * 1.06;
+
+    function surface(u, v) {
+      var t = v / Math.PI;
+      var r;
+      if (t < BROW) {
+        r = Math.sin(v) * 1.06;                                  // dome
+      } else {
+        r = R_BROW * Math.pow(1 - (t - BROW) / (1 - BROW), 1.3); // jaw to chin
+      }
+      var y = Math.cos(v) * 1.35;
+      return { x: r * Math.cos(u) * 0.94, y: y, z: r * Math.sin(u) * 0.74 };
+    }
+
+    var LAT = 11, LON = 15, SEG = 42;
+    var HFOCAL = 460, HCAM = 4.2;
+
+    function hProject(p, yaw, pitch, k0, ox, oy) {
+      var cyw = Math.cos(yaw), syw = Math.sin(yaw);
+      var x1 = p.x * cyw - p.z * syw;
+      var z1 = p.x * syw + p.z * cyw;
+      var cp = Math.cos(pitch), sp = Math.sin(pitch);
+      var y1 = p.y * cp - z1 * sp;
+      var z2 = p.y * sp + z1 * cp;
+      var depth = z2 + HCAM;
+      if (depth < 0.4) depth = 0.4;
+      var k = HFOCAL / depth;
+      return { x: ox + x1 * k * k0, y: oy - y1 * k * k0, d: z2, k: k };
+    }
+
+    // scanline texture, built once and reused as a fill pattern
+    var scanPat = (function () {
+      var t = document.createElement('canvas');
+      t.width = 1; t.height = 4;
+      var tc = t.getContext('2d');
+      tc.fillStyle = 'rgba(61,255,136,0.05)';
+      tc.fillRect(0, 0, 1, 1);
+      return hx.createPattern(t, 'repeat');
+    })();
+
+    var hStart = performance.now();
+    var hRun = true;
+
+    function hFrame(now) {
+      var t = now - hStart;
+      hp.x += (hp.tx - hp.x) * 0.05;
+      hp.y += (hp.ty - hp.y) * 0.05;
+
+      var ox = HW * 0.47, oy = HH * 0.35;
+      var k0 = Math.min(HW, HH) / 500;
+      var yaw = Math.sin(t * 0.00021) * 0.42 + hp.x * 0.85;
+      var pitch = Math.sin(t * 0.00017) * 0.07 + hp.y * 0.3;
+      // a scanner line travelling down the mesh
+      var sweep = 1.25 - ((t * 0.00022) % 1) * 2.6;
+
+      hx.clearRect(0, 0, HW, HH);
+
+      // aura
+      var auraR = Math.min(HW, HH) * 0.42;
+      var aura = hx.createRadialGradient(ox, oy, auraR * 0.1, ox, oy, auraR);
+      aura.addColorStop(0, 'rgba(61,255,136,0.18)');
+      aura.addColorStop(0.55, 'rgba(34,245,208,0.07)');
+      aura.addColorStop(1, 'rgba(0,0,0,0)');
+      hx.fillStyle = aura;
+      hx.beginPath();
+      hx.arc(ox, oy, auraR, 0, Math.PI * 2);
+      hx.fill();
+
+      hx.globalCompositeOperation = 'lighter';
+      hx.lineJoin = 'round';
+      hx.lineCap = 'round';
+      hx.shadowBlur = 0;
+
+      // A strand is stroked as whole runs, split where it crosses from the far
+      // side to the near side — one path per run, not one per segment.
+      function strand(pts, lit) {
+        var run = [], i, prev = null;
+        var flush = function () {
+          if (run.length < 2) { run = []; return; }
+          var mean = 0;
+          for (var q = 0; q < run.length; q++) mean += run[q].d;
+          mean /= run.length;
+          var f = Math.min(Math.max((mean + 1.1) / 2.2, 0), 1);
+          var alpha = 0.06 + f * 0.46;
+          if (lit) alpha = Math.min(alpha + 0.5, 1);
+          // bloom pass, then the crisp line over it
+          hx.beginPath();
+          hx.moveTo(run[0].x, run[0].y);
+          for (var w = 1; w < run.length; w++) hx.lineTo(run[w].x, run[w].y);
+          hx.strokeStyle = lit
+            ? 'rgba(150,255,205,' + (alpha * 0.4).toFixed(3) + ')'
+            : 'rgba(61,255,136,' + (alpha * 0.32).toFixed(3) + ')';
+          hx.lineWidth = 5 * (0.5 + f * 0.7);
+          hx.stroke();
+          hx.strokeStyle = lit
+            ? 'rgba(206,255,230,' + alpha.toFixed(3) + ')'
+            : 'rgba(61,255,136,' + alpha.toFixed(3) + ')';
+          hx.lineWidth = (lit ? 1.7 : 1) * (0.6 + f * 0.6);
+          hx.stroke();
+          run = [];
+        };
+        for (i = 0; i < pts.length; i++) {
+          if (prev && (pts[i].d >= 0) !== (prev.d >= 0)) flush();
+          run.push(pts[i]);
+          prev = pts[i];
+        }
+        flush();
+      }
+
+      var i, j, pts, sp2, pr;
+
+      // rings around the head — each sits at a fixed height, so the scanner
+      // lights them one after another on its way down
+      for (i = 1; i < LAT; i++) {
+        var v = (i / LAT) * Math.PI;
+        pts = [];
+        for (j = 0; j <= SEG; j++) {
+          sp2 = surface((j / SEG) * Math.PI * 2, v);
+          pr = hProject(sp2, yaw, pitch, k0, ox, oy);
+          pts.push(pr);
+        }
+        strand(pts, Math.abs(Math.cos(v) * 1.35 - sweep) < 0.13);
+      }
+      // crown-to-chin lines
+      for (i = 0; i < LON; i++) {
+        var u = (i / LON) * Math.PI * 2;
+        pts = [];
+        for (j = 0; j <= 24; j++) {
+          sp2 = surface(u, (j / 24) * Math.PI);
+          pr = hProject(sp2, yaw, pitch, k0, ox, oy);
+          pts.push(pr);
+        }
+        strand(pts, false);
+      }
+
+      // the eyes: two slanted almonds set on the face, hidden as the head turns away
+      hx.shadowBlur = 0;
+      for (var e = 0; e < 2; e++) {
+        var side = e ? 1 : -1;
+        var ue = Math.PI / 2 + side * 0.58;
+        var ve = 1.42;
+        var c = surface(ue, ve);
+        var cp2 = hProject(c, yaw, pitch, k0, ox, oy);
+        var facing = Math.min(Math.max((cp2.d + 0.35) / 0.9, 0), 1);
+        if (facing <= 0.02) continue;
+
+        var rx = 0.3 * k0 * cp2.k;
+        var ry = 0.135 * k0 * cp2.k;
+        hx.save();
+        hx.translate(cp2.x, cp2.y);
+        hx.rotate(side * 0.55 - pitch * 0.5);
+        hx.scale(1, 1);
+
+        hx.globalCompositeOperation = 'source-over';
+        hx.beginPath();
+        hx.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2);
+        hx.fillStyle = 'rgba(2,10,6,' + (0.92 * facing).toFixed(3) + ')';
+        hx.fill();
+
+        hx.globalCompositeOperation = 'lighter';
+        hx.lineWidth = 1.6;
+        hx.strokeStyle = 'rgba(61,255,136,' + (0.9 * facing).toFixed(3) + ')';
+        hx.shadowColor = 'rgba(61,255,136,0.9)';
+        hx.shadowBlur = 16;
+        hx.stroke();
+
+        // wet highlight, offset toward the light
+        hx.beginPath();
+        hx.ellipse(-rx * 0.3, -ry * 0.25, rx * 0.28, ry * 0.3, 0, 0, Math.PI * 2);
+        hx.fillStyle = 'rgba(200,255,228,' + (0.5 * facing).toFixed(3) + ')';
+        hx.shadowBlur = 10;
+        hx.fill();
+        hx.restore();
+      }
+
+      hx.shadowBlur = 0;
+      hx.globalCompositeOperation = 'source-over';
+      if (scanPat) {
+        hx.fillStyle = scanPat;
+        hx.fillRect(0, 0, HW, HH);
+      }
+      if (hRun) requestAnimationFrame(hFrame);
+    }
+
+    if (reduced) {
+      hRun = false;
+      hFrame(performance.now() + 1800);
+    } else {
+      requestAnimationFrame(hFrame);
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) {
+          hRun = false;
+        } else if (!hRun) {
+          hRun = true;
+          requestAnimationFrame(hFrame);
         }
       });
     }
