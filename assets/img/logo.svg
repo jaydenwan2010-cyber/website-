@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 150" role="img" aria-label="Hefesto Sdn. Bhd. — Power, Process, ICT, ELV, Energy">
+  <!-- Arrow mark (forms the H of HEFESTO) -->
+  <g transform="translate(14, 14) scale(0.86)">
+    <polygon points="26,2 48,30 37,30 37,106 15,106 15,30 4,30" fill="#F26A21"/>
+    <polygon points="64,2 86,30 75,30 75,106 53,106 53,30 42,30" fill="#E1251B"/>
+    <polygon points="15,88 53,66 53,50 75,50 75,78 37,100 37,106 15,106" fill="#E1251B"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="98" y="105" font-family="Playfair Display, Georgia, 'Times New Roman', serif"
+        font-weight="900" font-size="94" letter-spacing="1" fill="#151515">EFESTO</text>
+  <!-- Rule -->
+  <rect x="14" y="112" width="472" height="6" fill="#E1251B"/>
+  <!-- Tagline -->
+  <text x="250" y="140" text-anchor="middle" font-family="Playfair Display, Georgia, 'Times New Roman', serif"
+        font-weight="700" font-size="19" letter-spacing="1.6" fill="#151515">POWER | PROCESS | ICT | ELV | ENERGY</text>
+</svg>
