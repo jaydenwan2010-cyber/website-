@@ -16,7 +16,10 @@ document.addEventListener('DOMContentLoaded', () => {
       navToggle.setAttribute('aria-expanded', open);
     });
     navLinks.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => navLinks.classList.remove('open'));
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
     });
   }
 
@@ -30,8 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // Footer year
-  const yearEl = document.getElementById('year');
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
+  document.querySelectorAll('#year').forEach(el => (el.textContent = new Date().getFullYear()));
 
   // Scroll reveal
   const revealEls = document.querySelectorAll('.reveal');
@@ -43,10 +45,42 @@ document.addEventListener('DOMContentLoaded', () => {
           io.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.15 });
+    }, { threshold: 0.12 });
     revealEls.forEach(el => io.observe(el));
   } else {
     revealEls.forEach(el => el.classList.add('in-view'));
+  }
+
+  // Count-up stats
+  const counters = document.querySelectorAll('[data-count]');
+  if ('IntersectionObserver' in window && counters.length) {
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const countIo = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        countIo.unobserve(el);
+        const target = parseFloat(el.dataset.count);
+        const suffix = el.dataset.suffix || '';
+        if (prefersReduced || isNaN(target)) {
+          el.textContent = target + suffix;
+          return;
+        }
+        const duration = 1200;
+        const start = performance.now();
+        const step = (now) => {
+          const p = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - p, 3);
+          const value = target % 1 === 0
+            ? Math.round(target * eased)
+            : (target * eased).toFixed(1);
+          el.textContent = value + suffix;
+          if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(el => countIo.observe(el));
   }
 
   // FAQ accordions
@@ -56,35 +90,91 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!q || !a) return;
     q.addEventListener('click', () => {
       const isOpen = item.classList.contains('open');
-      item.closest('.faq-list')?.querySelectorAll('.faq-item.open').forEach(other => {
-        if (other !== item) {
-          other.classList.remove('open');
-          other.querySelector('.faq-a').style.maxHeight = null;
-        }
-      });
+      const list = item.closest('.faq-list');
+      if (list) {
+        list.querySelectorAll('.faq-item.open').forEach(other => {
+          if (other !== item) {
+            other.classList.remove('open');
+            other.querySelector('.faq-a').style.maxHeight = null;
+            other.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
       item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', String(!isOpen));
       a.style.maxHeight = !isOpen ? a.scrollHeight + 'px' : null;
     });
   });
 
-  // Project filter
+  // Gallery filter
   const filterBtns = document.querySelectorAll('.filter-btn');
-  const projectCards = document.querySelectorAll('.project-card');
-  if (filterBtns.length && projectCards.length) {
+  const galleryItems = document.querySelectorAll('.gallery-item');
+  if (filterBtns.length && galleryItems.length) {
     filterBtns.forEach(btn => {
       btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
+        filterBtns.forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-pressed', 'false');
+        });
         btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
         const filter = btn.dataset.filter;
-        projectCards.forEach(card => {
-          const match = filter === 'all' || card.dataset.category === filter;
-          card.hidden = !match;
+        galleryItems.forEach(item => {
+          item.hidden = !(filter === 'all' || item.dataset.category === filter);
         });
       });
     });
   }
 
-  // Contact form validation
+  // Lightbox for gallery photos and clips
+  const lightbox = document.getElementById('lightbox');
+  if (lightbox && galleryItems.length) {
+    const stage = lightbox.querySelector('.lightbox-stage');
+    const closeBtn = lightbox.querySelector('.lightbox-close');
+    let lastFocused = null;
+
+    const closeLightbox = () => {
+      lightbox.classList.remove('open');
+      stage.innerHTML = '';
+      document.body.style.overflow = '';
+      if (lastFocused) lastFocused.focus();
+    };
+
+    galleryItems.forEach(item => {
+      item.addEventListener('click', () => {
+        const video = item.dataset.video;
+        const img = item.querySelector('img');
+        stage.innerHTML = '';
+        if (video) {
+          const v = document.createElement('video');
+          v.src = video;
+          v.controls = true;
+          v.autoplay = true;
+          v.playsInline = true;
+          stage.appendChild(v);
+        } else if (img) {
+          const i = document.createElement('img');
+          i.src = img.currentSrc || img.src;
+          i.alt = img.alt;
+          stage.appendChild(i);
+        }
+        lastFocused = item;
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        closeBtn.focus();
+      });
+    });
+
+    closeBtn.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+    });
+  }
+
+  // Contact / trial-booking form validation
   const form = document.getElementById('contact-form');
   if (form) {
     const successBox = document.getElementById('form-success');
@@ -99,7 +189,11 @@ document.addEventListener('DOMContentLoaded', () => {
         group.classList.toggle('invalid', !filled);
         if (!filled) valid = false;
       });
-      if (!valid) return;
+      if (!valid) {
+        const firstBad = form.querySelector('.form-group.invalid input, .form-group.invalid select, .form-group.invalid textarea');
+        if (firstBad) firstBad.focus();
+        return;
+      }
       form.reset();
       if (successBox) {
         successBox.classList.add('show');
@@ -119,7 +213,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const btn = nl.querySelector('button');
       if (input && input.value.trim()) {
         const original = btn.textContent;
-        btn.textContent = 'Subscribed ✓';
+        btn.textContent = 'Joined ✓';
         input.value = '';
         setTimeout(() => (btn.textContent = original), 2500);
       }

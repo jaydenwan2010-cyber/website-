@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Coach photo placeholder">
+  <defs>
+    <linearGradient id="gp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b1b22"/>
+      <stop offset="60%" stop-color="#101014"/>
+      <stop offset="100%" stop-color="#2a060c"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#gp)"/>
+  <g stroke="#e11226" stroke-opacity=".18" stroke-width="2" fill="none">
+    <circle cx="300" cy="330" r="150"/>
+    <circle cx="300" cy="330" r="196"/>
+  </g>
+  <g fill="#ffffff" fill-opacity=".16">
+    <circle cx="300" cy="300" r="74"/>
+    <path d="M300 396c-92 0-166 60-166 134v46h332v-46c0-74-74-134-166-134z"/>
+  </g>
+  <text x="300" y="672" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif"
+        font-size="30" letter-spacing="6" fill="#ffffff" fill-opacity=".5">COACH PHOTO</text>
+  <text x="300" y="706" text-anchor="middle" font-family="Inter, Arial, sans-serif"
+        font-size="14" letter-spacing="1.5" fill="#ffffff" fill-opacity=".28">assets/img/</text>
+</svg>

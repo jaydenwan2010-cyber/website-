@@ -3,267 +3,406 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Liftoff — Websites That Launch Your Business Into Orbit</title>
-<meta name="description" content="Liftoff is a website design & development studio. We design, build and launch fast, beautiful websites for ambitious businesses in weeks, not months.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+<title>RaqVictory Badminton Academy — Train Like a Champion</title>
+<meta name="description" content="RaqVictory Badminton Academy delivers structured badminton coaching for juniors, adults and competitive players — footwork, technique, match play and tournament preparation.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%23e11226%22/><path d=%22M50 12l22 34-22 42-22-42z%22 fill=%22none%22 stroke=%22white%22 stroke-width=%228%22 stroke-linejoin=%22round%22/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
 <header class="site-header">
   <nav class="nav">
-    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
+    <a href="index.html" class="logo">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2.5l5.5 8.5L12 21.5 6.5 11z"/><path d="M6.5 11h11"/><path d="M12 2.5v19"/>
+        </svg>
+      </span>
+      <span class="logo-text">RaqVictory<small>Badminton Academy</small></span>
+    </a>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="projects.html">Projects</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="coaches.html">Coaches</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <div class="nav-cta">
-      <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
+      <a href="contact.html" class="btn btn-primary btn-sm">Book a Trial</a>
     </div>
   </nav>
 </header>
 
 <main>
-  <!-- Hero -->
-  <section class="hero-wrap">
-    <div class="hero-panel">
-      <div class="hero-copy">
-        <span class="badge">⭐ 120+ businesses launched online</span>
-        <h1>Launch Your Website Into Orbit</h1>
-        <p>We design and build fast, beautiful websites for ambitious businesses — from first idea to liftoff, live in weeks, not months.</p>
-        <div class="hero-actions">
-          <a href="contact.html" class="btn btn-primary">Start a Project →</a>
-          <a href="projects.html" class="btn btn-outline">See Our Work</a>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero-media" aria-hidden="true">
+      <!-- Drop your own clip at assets/video/hero.mp4 — until then the poster image shows. -->
+      <video autoplay muted loop playsinline poster="assets/img/ph-wide.svg">
+        <source src="assets/video/hero.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="hero-inner">
+      <div class="container">
+        <div class="hero-copy">
+          <span class="badge">🏸 Now enrolling — junior &amp; adult squads</span>
+          <h1>
+            <span class="line">Train Like</span>
+            <span class="line">A <span class="text-red">Champion</span></span>
+          </h1>
+          <p class="lede">Structured badminton coaching that builds real technique, sharper footwork and the match temperament to win when it counts.</p>
+          <div class="hero-actions">
+            <a href="contact.html" class="btn btn-primary">Book a Free Trial</a>
+            <a href="programs.html" class="btn btn-outline">View Programs</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong data-count="350" data-suffix="+">350+</strong><span>Players coached</span></div>
+            <div><strong data-count="8">8</strong><span>Certified coaches</span></div>
+            <div><strong data-count="60" data-suffix="+">60+</strong><span>Tournament medals</span></div>
+          </div>
         </div>
-        <div class="hero-stats">
-          <div><strong>120+</strong><span>Websites launched</span></div>
-          <div><strong>4.9/5</strong><span>Average client rating</span></div>
-          <div><strong>14 days</strong><span>Average time to launch</span></div>
-        </div>
-      </div>
-      <div class="illustration" aria-hidden="true">
-        <div class="cloud c1"></div>
-        <div class="cloud c2"></div>
-        <div class="cloud c3"></div>
-        <div class="planet"></div>
-        <div class="sparkle" style="top:14%;left:60%;"></div>
-        <div class="sparkle" style="top:30%;left:80%;animation-delay:-1s;"></div>
-        <div class="sparkle" style="top:66%;left:70%;animation-delay:-2s;"></div>
-        <div class="rocket-group">
-          <svg viewBox="0 0 120 210" xmlns="http://www.w3.org/2000/svg">
-            <ellipse class="flame" cx="60" cy="188" rx="14" ry="26" fill="url(#flameGrad)"/>
-            <defs>
-              <linearGradient id="flameGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#ffd166"/>
-                <stop offset="100%" stop-color="#ff6a3d"/>
-              </linearGradient>
-            </defs>
-            <path d="M42 40 C42 12 60 0 60 0 C60 0 78 12 78 40 L78 140 C78 150 70 158 60 158 C50 158 42 150 42 140 Z" fill="#ffffff" stroke="#12131a" stroke-width="3"/>
-            <path d="M42 100 L18 150 L42 140 Z" fill="#2f6fed" stroke="#12131a" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M78 100 L102 150 L78 140 Z" fill="#2f6fed" stroke="#12131a" stroke-width="3" stroke-linejoin="round"/>
-            <circle cx="60" cy="62" r="15" fill="#cdeaff" stroke="#12131a" stroke-width="3"/>
-            <path d="M46 150 L52 168 L68 168 L74 150 Z" fill="#e7e9ef" stroke="#12131a" stroke-width="3" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        <svg class="hills" viewBox="0 0 600 120" preserveAspectRatio="none" width="100%" height="120">
-          <path d="M0 60 C120 10 220 100 340 50 C440 10 520 70 600 40 L600 120 L0 120 Z" fill="#bfe3b0"/>
-          <path d="M0 90 C150 60 300 110 450 80 C520 66 560 90 600 78 L600 120 L0 120 Z" fill="#a3d18e"/>
-        </svg>
       </div>
     </div>
   </section>
 
-  <!-- Logo strip -->
-  <div class="container">
-    <div class="logo-strip reveal">
-      <span>Next.js</span><span>Webflow</span><span>Shopify</span><span>Framer</span><span>WordPress</span>
+  <!-- ===== Marquee ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Junior Development</span><span>Elite Squad</span><span>Adult Coaching</span><span>Private 1-on-1</span><span>Tournament Prep</span><span>Footwork &amp; Fitness</span>
+      <span>Junior Development</span><span>Elite Squad</span><span>Adult Coaching</span><span>Private 1-on-1</span><span>Tournament Prep</span><span>Footwork &amp; Fitness</span>
     </div>
   </div>
 
-  <!-- Services overview -->
+  <!-- ===== Intro ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="split">
+        <div class="reveal">
+          <span class="eyebrow">Welcome to the academy</span>
+          <h2>Badminton Coaching Built On Fundamentals</h2>
+          <p>RaqVictory Badminton Academy is a training environment for players who want to get genuinely better — not just hit shuttles. Every session follows a plan: warm-up, technical block, pressure drills, then match play with live feedback.</p>
+          <p>Whether your child is picking up a racquet for the first time or you are chasing a ranking, you are placed in a squad that matches your level and pushed at the right pace.</p>
+          <ul class="check-list">
+            <li>Small squad sizes so every player gets corrected, every session</li>
+            <li>Level-based groups from absolute beginner to competitive</li>
+            <li>Video feedback and stroke analysis for advanced squads</li>
+            <li>A structured tournament pathway with a coach courtside</li>
+          </ul>
+          <p style="margin-top:22px;"><a href="about.html" class="btn btn-outline btn-sm">More About Us</a></p>
+        </div>
+        <div class="split-media reveal">
+          <img src="assets/img/academy-01.jpg" alt="Players training on court at RaqVictory Badminton Academy" loading="lazy"
+               onerror="this.onerror=null;this.src='assets/img/ph-action.svg';">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Programs ===== -->
+  <section class="section section-panel">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our programs</span>
+        <h2>Find Your Squad</h2>
+        <p>Every program runs on a term-based curriculum, so you always know what is being worked on and why.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="program reveal">
+          <div class="program-media">
+            <span class="program-tag">Ages 6–12</span>
+            <img src="assets/img/program-juniors.jpg" alt="Junior players in a group coaching session" loading="lazy"
+                 onerror="this.onerror=null;this.src='assets/img/ph-action.svg';">
+          </div>
+          <div class="program-body">
+            <h3>Junior Development</h3>
+            <div class="program-meta">
+              <span class="chip">Beginner</span><span class="chip">90 min</span><span class="chip">Group of 8</span>
+            </div>
+            <p>Grip, swing shape, split-step and court awareness taught through games kids actually enjoy.</p>
+            <div class="program-price"><strong>$25</strong><small>per session</small></div>
+          </div>
+        </article>
+
+        <article class="program reveal">
+          <div class="program-media">
+            <span class="program-tag">Ages 13+</span>
+            <img src="assets/img/program-elite.jpg" alt="Competitive squad running training drills" loading="lazy"
+                 onerror="this.onerror=null;this.src='assets/img/ph-action.svg';">
+          </div>
+          <div class="program-body">
+            <h3>Elite Competitive Squad</h3>
+            <div class="program-meta">
+              <span class="chip">Advanced</span><span class="chip">2 hours</span><span class="chip">By trial</span>
+            </div>
+            <p>High-intensity multi-shuttle, tactical patterns, conditioning and tournament preparation.</p>
+            <div class="program-price"><strong>$40</strong><small>per session</small></div>
+          </div>
+        </article>
+
+        <article class="program reveal">
+          <div class="program-media">
+            <span class="program-tag">All levels</span>
+            <img src="assets/img/program-adults.jpg" alt="Adult players during a coached rally" loading="lazy"
+                 onerror="this.onerror=null;this.src='assets/img/ph-action.svg';">
+          </div>
+          <div class="program-body">
+            <h3>Adult Coaching</h3>
+            <div class="program-meta">
+              <span class="chip">Beginner–Inter.</span><span class="chip">90 min</span><span class="chip">Evenings</span>
+            </div>
+            <p>Fix the habits holding your game back — clears, drops, net play and doubles positioning.</p>
+            <div class="program-price"><strong>$30</strong><small>per session</small></div>
+          </div>
+        </article>
+      </div>
+
+      <p class="center" style="margin:38px 0 0;"><a href="programs.html" class="btn btn-primary">See All Programs &amp; Schedule</a></p>
+    </div>
+  </section>
+
+  <!-- ===== Why us ===== -->
   <section class="section">
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow">What we do</span>
-        <h2>Everything your business needs to get online</h2>
-        <p>From a single landing page to a full e-commerce build, we handle strategy, design and development end to end.</p>
+        <span class="eyebrow">Why RaqVictory</span>
+        <h2>Coaching That Actually Changes Your Game</h2>
       </div>
-      <div class="grid-4">
+      <div class="grid grid-4">
         <div class="card reveal">
-          <div class="card-icon">🎨</div>
-          <h3>Web Design</h3>
-          <p>Custom, on-brand designs that turn visitors into customers.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
+          <div class="card-num">01</div>
+          <h3>Certified Coaches</h3>
+          <p>Every coach is nationally certified and has competed at state level or above.</p>
         </div>
         <div class="card reveal">
-          <div class="card-icon">💻</div>
-          <h3>Development</h3>
-          <p>Fast, responsive builds on modern, maintainable code.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
+          <div class="card-num">02</div>
+          <h3>Small Groups</h3>
+          <p>Capped squad sizes mean real feedback on your technique, not a queue at the back of the court.</p>
         </div>
         <div class="card reveal">
-          <div class="card-icon">🛒</div>
-          <h3>E-Commerce</h3>
-          <p>Online stores built to convert, from checkout to catalog.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
+          <div class="card-num">03</div>
+          <h3>Progress Tracking</h3>
+          <p>Termly skill assessments show exactly what improved and what to work on next.</p>
         </div>
         <div class="card reveal">
-          <div class="card-icon">📈</div>
-          <h3>SEO & Growth</h3>
-          <p>On-page SEO and content so customers can actually find you.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
+          <div class="card-num">04</div>
+          <h3>Tournament Pathway</h3>
+          <p>From your first club event to national ranking tournaments, with a coach in your corner.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Process -->
-  <section class="section" style="background:var(--bg-soft);">
+  <!-- ===== Video feature ===== -->
+  <section class="section section-panel">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Our process</span>
-        <h2>Mission control, four stages to liftoff</h2>
-        <p>A clear, predictable process so you always know what happens next.</p>
-      </div>
-      <div class="timeline">
-        <div class="timeline-step reveal">
-          <div class="timeline-num">01</div>
-          <h3>Discover</h3>
-          <p>We learn about your business, goals and audience.</p>
+      <div class="split reverse">
+        <div class="video-feature reveal">
+          <!-- Drop your own clip at assets/video/highlights.mp4 -->
+          <video controls playsinline poster="assets/img/ph-wide.svg">
+            <source src="assets/video/highlights.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+          </video>
         </div>
-        <div class="timeline-step reveal">
-          <div class="timeline-num">02</div>
-          <h3>Design</h3>
-          <p>We craft a custom look and feel and map every page.</p>
-        </div>
-        <div class="timeline-step reveal">
-          <div class="timeline-num">03</div>
-          <h3>Build</h3>
-          <p>We develop, test and polish on real devices.</p>
-        </div>
-        <div class="timeline-step reveal">
-          <div class="timeline-num">04</div>
-          <h3>Launch</h3>
-          <p>We ship your site and hand over the keys — liftoff!</p>
+        <div class="reveal">
+          <span class="eyebrow">Inside the academy</span>
+          <h2>See A Session In Action</h2>
+          <p>Multi-shuttle drills, shadow footwork and match play under pressure — this is what a standard week looks like on our courts.</p>
+          <ul class="check-list">
+            <li>Warm-up and mobility work to prevent injury</li>
+            <li>Technical block with individual correction</li>
+            <li>Pressure and court-speed drills</li>
+            <li>Coached match play with a tactical debrief</li>
+          </ul>
+          <p style="margin-top:22px;"><a href="gallery.html" class="btn btn-outline btn-sm">Watch More Clips</a></p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Featured projects -->
+  <!-- ===== Coaches ===== -->
   <section class="section">
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow">Recent work</span>
-        <h2>Websites we've launched for ambitious teams</h2>
+        <span class="eyebrow">The team</span>
+        <h2>Meet Your Coaches</h2>
+        <p>Experienced players who know how to teach — not just how to win.</p>
       </div>
-      <div class="grid-3">
-        <div class="project-card reveal">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#ffe1c4,#ff9a6c);"><span>E-Commerce</span></div>
-          <div class="project-body"><h3>Northwind Roasters</h3><p>A bold storefront that grew online orders by 3x.</p></div>
-        </div>
-        <div class="project-card reveal">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#cdeaff,#8ec5ff);"><span>SaaS</span></div>
-          <div class="project-body"><h3>Pulse Analytics</h3><p>A clean marketing site for a growing SaaS startup.</p></div>
-        </div>
-        <div class="project-card reveal">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#d9f7e8,#7fe0b3);"><span>Business</span></div>
-          <div class="project-body"><h3>Harbor & Co. Law</h3><p>A trustworthy, modern site for a boutique law firm.</p></div>
-        </div>
+      <div class="grid grid-3">
+        <article class="coach reveal">
+          <div class="coach-photo">
+            <img src="assets/img/coach-01.jpg" alt="Head coach at RaqVictory Badminton Academy" loading="lazy"
+                 onerror="this.onerror=null;this.src='assets/img/ph-portrait.svg';">
+            <span class="coach-role">Head Coach</span>
+          </div>
+          <div class="coach-body">
+            <h3>Coach Name</h3>
+            <p>Former state singles champion. Specialises in footwork systems and singles tactics.</p>
+            <div class="coach-tags"><span class="chip">Singles</span><span class="chip">Footwork</span></div>
+          </div>
+        </article>
+        <article class="coach reveal">
+          <div class="coach-photo">
+            <img src="assets/img/coach-02.jpg" alt="Junior program lead coach" loading="lazy"
+                 onerror="this.onerror=null;this.src='assets/img/ph-portrait.svg';">
+            <span class="coach-role">Junior Program Lead</span>
+          </div>
+          <div class="coach-body">
+            <h3>Coach Name</h3>
+            <p>Builds strong fundamentals in young players and keeps every session fun and competitive.</p>
+            <div class="coach-tags"><span class="chip">Juniors</span><span class="chip">Fundamentals</span></div>
+          </div>
+        </article>
+        <article class="coach reveal">
+          <div class="coach-photo">
+            <img src="assets/img/coach-03.jpg" alt="Doubles specialist coach" loading="lazy"
+                 onerror="this.onerror=null;this.src='assets/img/ph-portrait.svg';">
+            <span class="coach-role">Doubles Specialist</span>
+          </div>
+          <div class="coach-body">
+            <h3>Coach Name</h3>
+            <p>Rotation, defence and front-court speed — the details that decide doubles matches.</p>
+            <div class="coach-tags"><span class="chip">Doubles</span><span class="chip">Defence</span></div>
+          </div>
+        </article>
       </div>
-      <div class="text-center mt-40 reveal">
-        <a href="projects.html" class="btn btn-outline">View all projects</a>
+      <p class="center" style="margin:38px 0 0;"><a href="coaches.html" class="btn btn-outline">Meet The Full Team</a></p>
+    </div>
+  </section>
+
+  <!-- ===== Stats ===== -->
+  <section class="section-tight">
+    <div class="container">
+      <div class="stat-band reveal">
+        <div><strong data-count="350" data-suffix="+">350+</strong><span>Players coached</span></div>
+        <div><strong data-count="60" data-suffix="+">60+</strong><span>Medals won</span></div>
+        <div><strong data-count="8">8</strong><span>Coaches</span></div>
+        <div><strong data-count="6">6</strong><span>Courts</span></div>
       </div>
     </div>
   </section>
 
-  <!-- Testimonials -->
-  <section class="section" style="background:var(--bg-soft);">
+  <!-- ===== Testimonials ===== -->
+  <section class="section section-panel">
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow">Testimonials</span>
-        <h2>Loved by founders and marketing teams</h2>
+        <span class="eyebrow">Player stories</span>
+        <h2>What Our Players Say</h2>
       </div>
-      <div class="grid-3">
-        <div class="testimonial reveal">
-          <p>"Liftoff took our vague idea and turned it into a site that actually converts. Fastest, smoothest project we've run."</p>
-          <div class="testimonial-author"><div class="avatar">JM</div><div><strong>Jamie Mills</strong><span>Founder, Northwind Roasters</span></div></div>
+      <div class="grid grid-3">
+        <div class="quote reveal">
+          <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+          <p>“My daughter joined barely able to serve. Eight months later she won her first junior tournament. The coaches genuinely care.”</p>
+          <div class="quote-by">
+            <div class="quote-avatar" aria-hidden="true">P</div>
+            <div><strong>Parent</strong><span>Junior Development</span></div>
+          </div>
         </div>
-        <div class="testimonial reveal">
-          <p>"They just get it — clean design, no fluff, and it was live two weeks after kickoff."</p>
-          <div class="testimonial-author"><div class="avatar">RS</div><div><strong>Rita Singh</strong><span>CEO, Pulse Analytics</span></div></div>
+        <div class="quote reveal">
+          <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+          <p>“I played socially for years with bad habits. Three months of adult coaching here rebuilt my clear and my net game completely.”</p>
+          <div class="quote-by">
+            <div class="quote-avatar" aria-hidden="true">A</div>
+            <div><strong>Adult Player</strong><span>Adult Coaching</span></div>
+          </div>
         </div>
-        <div class="testimonial reveal">
-          <p>"Communication was excellent the entire way through. Our new site finally looks as good as our work."</p>
-          <div class="testimonial-author"><div class="avatar">DK</div><div><strong>Daniel Kim</strong><span>Partner, Harbor & Co. Law</span></div></div>
+        <div class="quote reveal">
+          <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+          <p>“The elite squad sessions are brutal in the best way. My court speed and consistency under pressure are on another level now.”</p>
+          <div class="quote-by">
+            <div class="quote-avatar" aria-hidden="true">S</div>
+            <div><strong>Squad Player</strong><span>Elite Competitive Squad</span></div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
+  <!-- ===== CTA ===== -->
   <section class="section">
     <div class="container">
-      <div class="cta-banner reveal">
-        <h2>Ready for liftoff?</h2>
-        <p>Tell us about your project and we'll get back to you within 24 hours with next steps.</p>
+      <div class="cta-band reveal">
+        <h2>Your First Session Is On Us</h2>
+        <p>Book a free trial, get assessed by a coach, and find the squad that fits your level.</p>
         <div class="cta-actions">
-          <a href="contact.html" class="btn btn-primary">Start a Project →</a>
-          <a href="services.html" class="btn btn-outline">See Pricing</a>
+          <a href="contact.html" class="btn btn-primary">Book A Free Trial</a>
+          <a href="programs.html" class="btn btn-outline">Browse Programs</a>
         </div>
       </div>
     </div>
   </section>
+
 </main>
 
 <footer class="site-footer">
   <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-        <p>A small studio designing and building websites that launch businesses into orbit.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Twitter">𝕏</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="Dribbble">●</a>
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo" style="margin-bottom:16px;">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.5l5.5 8.5L12 21.5 6.5 11z"/><path d="M6.5 11h11"/><path d="M12 2.5v19"/>
+            </svg>
+          </span>
+          <span class="logo-text">RaqVictory<small>Badminton Academy</small></span>
+        </a>
+        <p>Structured badminton coaching for juniors, adults and competitive players. Train hard, play smart, win big.</p>
+        <div class="social-row">
+          <a class="social-btn" href="https://www.instagram.com/raqvictory_ba/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a class="social-btn" href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V5.8h-2.6C11.9 5.8 11 7.3 11 9.2V11H9v3.2h2V22h3.2v-7.8h2.5l.4-3.2H14V9.6c0-.4.2-.6.6-.6z"/></svg>
+          </a>
+          <a class="social-btn" href="#" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg>
+          </a>
         </div>
       </div>
-      <div class="footer-col">
-        <h4>Company</h4>
-        <ul>
+
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="coaches.html">Coaches</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="services.html">Web Design</a></li>
-          <li><a href="services.html">Development</a></li>
-          <li><a href="services.html">E-Commerce</a></li>
-          <li><a href="services.html">SEO & Growth</a></li>
+
+      <div>
+        <h4>Train</h4>
+        <ul class="footer-links">
+          <li><a href="programs.html">Junior Development</a></li>
+          <li><a href="programs.html">Elite Squad</a></li>
+          <li><a href="programs.html">Adult Coaching</a></li>
+          <li><a href="programs.html">Private 1-on-1</a></li>
+          <li><a href="contact.html">Book a Trial</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Stay updated</h4>
-        <p style="font-size:14px;margin-bottom:12px;">Occasional tips on web design and growth. No spam.</p>
+
+      <div>
+        <h4>Stay In The Loop</h4>
+        <p>Term dates, tournament news and open-court sessions — straight to your inbox.</p>
         <form class="newsletter">
-          <input type="email" placeholder="you@email.com" required>
-          <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          <input type="email" placeholder="Your email" aria-label="Email address" required>
+          <button type="submit">Join</button>
         </form>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <span>© <span id="year"></span> Liftoff Studio. All rights reserved.</span>
-      <span>Made with ❤ for ambitious businesses.</span>
+      <span>&copy; <span id="year">2026</span> RaqVictory Badminton Academy. All rights reserved.</span>
+      <span><a href="contact.html">Contact</a> · <a href="https://www.instagram.com/raqvictory_ba/" target="_blank" rel="noopener">@raqvictory_ba</a></span>
     </div>
   </div>
 </footer>

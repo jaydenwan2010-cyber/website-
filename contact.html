@@ -3,169 +3,314 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact Us — Liftoff</title>
-<meta name="description" content="Tell us about your project. We reply within 24 hours with next steps and a project plan.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+<title>Contact &amp; Book a Trial — RaqVictory Badminton Academy</title>
+<meta name="description" content="Book a free trial session at RaqVictory Badminton Academy, or get in touch about programs, private coaching and court hire.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%23e11226%22/><path d=%22M50 12l22 34-22 42-22-42z%22 fill=%22none%22 stroke=%22white%22 stroke-width=%228%22 stroke-linejoin=%22round%22/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
 <header class="site-header">
   <nav class="nav">
-    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
+    <a href="index.html" class="logo">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2.5l5.5 8.5L12 21.5 6.5 11z"/><path d="M6.5 11h11"/><path d="M12 2.5v19"/>
+        </svg>
+      </span>
+      <span class="logo-text">RaqVictory<small>Badminton Academy</small></span>
+    </a>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="projects.html">Projects</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="coaches.html">Coaches</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <div class="nav-cta">
-      <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
+      <a href="contact.html" class="btn btn-primary btn-sm">Book a Trial</a>
     </div>
   </nav>
 </header>
 
 <main>
-  <section class="page-hero container">
-    <span class="eyebrow">Contact</span>
-    <h1>Let's build something great</h1>
-    <p>Tell us about your project and we'll get back to you within 24 hours.</p>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="crumbs"><a href="index.html">Home</a> — Contact</div>
+      <h1>Book Your <span class="text-red">Free Trial</span></h1>
+      <p>Tell us a little about the player and we will match you to the right squad. First session is on us.</p>
+    </div>
   </section>
 
-  <section class="section-tight">
-    <div class="container contact-grid">
-      <div class="reveal">
-        <div id="form-success" class="form-success">Thanks! Your message has been sent — we'll be in touch within 24 hours.</div>
-        <form id="contact-form" novalidate>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="name">Full name</label>
-              <input type="text" id="name" name="name" required>
-              <span class="form-error">Please enter your name.</span>
-            </div>
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" required>
-              <span class="form-error">Please enter a valid email.</span>
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="company">Company (optional)</label>
-              <input type="text" id="company" name="company">
-            </div>
-            <div class="form-group">
-              <label for="budget">Project budget</label>
-              <select id="budget" name="budget" required>
-                <option value="">Select a range</option>
-                <option>Under $1,000</option>
-                <option>$1,000 – $3,000</option>
-                <option>$3,000 – $6,000</option>
-                <option>$6,000+</option>
-              </select>
-              <span class="form-error">Please select a budget range.</span>
-            </div>
-          </div>
-          <div class="form-group">
-            <label for="details">Tell us about your project</label>
-            <textarea id="details" name="details" placeholder="What are you looking to build? Any timeline in mind?" required></textarea>
-            <span class="form-error">Please share a few details about your project.</span>
-          </div>
-          <button type="submit" class="btn btn-primary btn-block">Send Message →</button>
-        </form>
-      </div>
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
 
-      <div class="reveal">
-        <div class="contact-info-card">
-          <div class="card-icon">✉️</div>
-          <div><h3>Email us</h3><p>hello@liftoffstudio.com</p></div>
+        <!-- Form -->
+        <div class="form-card reveal">
+          <h2 style="font-size:30px;">Send Us A Message</h2>
+          <p class="small muted" style="margin-bottom:26px;">We reply within one business day.</p>
+
+          <div class="form-success" id="form-success" role="status">
+            Thanks — your request has been received. A coach will be in touch shortly to confirm your trial session.
+          </div>
+
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Player name *</label>
+                <input type="text" id="name" name="name" placeholder="Full name" required>
+                <span class="err">Please enter a name.</span>
+              </div>
+              <div class="form-group">
+                <label for="age">Player age</label>
+                <input type="text" id="age" name="age" placeholder="e.g. 11">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                <span class="err">Please enter a valid email address.</span>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="Best contact number">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="program">Program of interest *</label>
+                <select id="program" name="program" required>
+                  <option value="">Choose a program</option>
+                  <option>Junior Development (6–12)</option>
+                  <option>Junior Performance (10–16)</option>
+                  <option>Elite Competitive Squad (13+)</option>
+                  <option>Adult Coaching</option>
+                  <option>Private 1-on-1 Coaching</option>
+                  <option>Footwork &amp; Fitness</option>
+                  <option>Not sure yet</option>
+                </select>
+                <span class="err">Please choose a program.</span>
+              </div>
+              <div class="form-group">
+                <label for="level">Current level</label>
+                <select id="level" name="level">
+                  <option>Complete beginner</option>
+                  <option>Plays socially</option>
+                  <option>Club level</option>
+                  <option>Competitive / tournament player</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Tell us about your experience, goals, and which days suit you." required></textarea>
+              <span class="err">Please add a short message.</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Request My Free Trial</button>
+            <p class="form-note">By submitting you agree to be contacted about your enquiry. We never share your details.</p>
+          </form>
         </div>
-        <div class="contact-info-card">
-          <div class="card-icon">📞</div>
-          <div><h3>Call us</h3><p>+1 (555) 012-3456</p></div>
+
+        <!-- Info -->
+        <div class="reveal">
+          <span class="eyebrow">Find us</span>
+          <h2>Academy Details</h2>
+
+          <ul class="info-list">
+            <li>
+              <span class="info-icon" aria-hidden="true">📍</span>
+              <div>
+                <strong>Location</strong>
+                <span>Unit 4, 128 Baseline Road<br>Your Suburb, Your City</span>
+              </div>
+            </li>
+            <li>
+              <span class="info-icon" aria-hidden="true">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:hello@raqvictory.com">hello@raqvictory.com</a>
+              </div>
+            </li>
+            <li>
+              <span class="info-icon" aria-hidden="true">📞</span>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+15550123456">+1 (555) 012-3456</a>
+              </div>
+            </li>
+            <li>
+              <span class="info-icon" aria-hidden="true">🕐</span>
+              <div>
+                <strong>Opening hours</strong>
+                <span>Mon–Fri 4:00 pm – 9:30 pm<br>Sat 8:00 am – 1:00 pm<br>Sun 10:00 am – 1:00 pm</span>
+              </div>
+            </li>
+            <li>
+              <span class="info-icon" aria-hidden="true">📷</span>
+              <div>
+                <strong>Instagram</strong>
+                <a href="https://www.instagram.com/raqvictory_ba/" target="_blank" rel="noopener">@raqvictory_ba</a>
+              </div>
+            </li>
+          </ul>
+
+          <p class="small muted" style="margin-top:14px;">Contact details above are placeholders — update them in <code>contact.html</code>.</p>
+
+          <div class="map-embed" style="margin-top:26px;">
+            <!--
+              To show a real map, replace everything inside .map-embed with the
+              Google Maps embed code for your address:
+              <iframe src="https://www.google.com/maps/embed?pb=..." loading="lazy" title="Academy location"></iframe>
+            -->
+            <div>
+              <div style="font-size:34px;margin-bottom:8px;" aria-hidden="true">🗺️</div>
+              <strong style="display:block;margin-bottom:6px;">Map goes here</strong>
+              <span class="small muted">Paste your Google Maps embed into <code>contact.html</code>.</span>
+            </div>
+          </div>
+
+          <div class="social-row" style="margin-top:26px;">
+            <a class="social-btn" href="https://www.instagram.com/raqvictory_ba/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a class="social-btn" href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V5.8h-2.6C11.9 5.8 11 7.3 11 9.2V11H9v3.2h2V22h3.2v-7.8h2.5l.4-3.2H14V9.6c0-.4.2-.6.6-.6z"/></svg>
+            </a>
+            <a class="social-btn" href="#" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg>
+            </a>
+          </div>
         </div>
-        <div class="contact-info-card">
-          <div class="card-icon">📍</div>
-          <div><h3>Studio</h3><p>Remote-first, serving clients worldwide</p></div>
-        </div>
-        <div class="contact-info-card">
-          <div class="card-icon">⏱️</div>
-          <div><h3>Response time</h3><p>We reply to every inquiry within 24 hours</p></div>
-        </div>
+
       </div>
     </div>
   </section>
 
-  <section class="section" style="background:var(--bg-soft);">
-    <div class="container" style="max-width:760px;">
+  <!-- FAQ -->
+  <section class="section section-panel">
+    <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow">FAQ</span>
-        <h2>Before you reach out</h2>
+        <span class="eyebrow">Good to know</span>
+        <h2>Common Questions</h2>
       </div>
       <div class="faq-list">
         <div class="faq-item reveal">
-          <div class="faq-q">What happens after I submit the form? <span class="plus">+</span></div>
-          <div class="faq-a"><p>We'll review your project details and reply within 24 hours with next steps, and a proposed scope and timeline.</p></div>
+          <button class="faq-q" aria-expanded="false">Is the trial session really free?</button>
+          <div class="faq-a"><p>Yes. Your first session is free, with no obligation to enrol. You train with the squad and get a short assessment from the coach at the end.</p></div>
         </div>
         <div class="faq-item reveal">
-          <div class="faq-q">Do you work with businesses outside the US? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Yes — we're a remote-first studio and work with clients worldwide.</p></div>
+          <button class="faq-q" aria-expanded="false">What do I bring to the trial?</button>
+          <div class="faq-a"><p>Non-marking indoor court shoes, sportswear and a water bottle. We will lend you a racquet if you do not have one, and shuttles are provided.</p></div>
         </div>
         <div class="faq-item reveal">
-          <div class="faq-q">I'm not sure what I need yet — can we still talk? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Absolutely. Most projects start with a quick call to figure out the right scope for your goals and budget.</p></div>
+          <button class="faq-q" aria-expanded="false">Can parents watch?</button>
+          <div class="faq-a"><p>Absolutely. There is seating with a clear view of every court, and coaches are happy to talk through your child's progress after the session.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">Do you hire out courts?</button>
+          <div class="faq-a"><p>Courts are available outside coached session times. Get in touch with the dates and times you need and we will confirm availability.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">Do you run holiday camps?</button>
+          <div class="faq-a"><p>Yes, during each school holiday period. Camps run as full or half days and cover technique, match play and fitness. Message us to join the waitlist.</p></div>
         </div>
       </div>
     </div>
   </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal">
+        <h2>See You On Court</h2>
+        <p>Squad spots fill fast each term — book your trial now.</p>
+        <div class="cta-actions">
+          <a href="programs.html" class="btn btn-primary">View Programs</a>
+          <a href="https://www.instagram.com/raqvictory_ba/" target="_blank" rel="noopener" class="btn btn-outline">Follow Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="site-footer">
   <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-        <p>A small studio designing and building websites that launch businesses into orbit.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Twitter">𝕏</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="Dribbble">●</a>
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo" style="margin-bottom:16px;">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.5l5.5 8.5L12 21.5 6.5 11z"/><path d="M6.5 11h11"/><path d="M12 2.5v19"/>
+            </svg>
+          </span>
+          <span class="logo-text">RaqVictory<small>Badminton Academy</small></span>
+        </a>
+        <p>Structured badminton coaching for juniors, adults and competitive players. Train hard, play smart, win big.</p>
+        <div class="social-row">
+          <a class="social-btn" href="https://www.instagram.com/raqvictory_ba/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a class="social-btn" href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V5.8h-2.6C11.9 5.8 11 7.3 11 9.2V11H9v3.2h2V22h3.2v-7.8h2.5l.4-3.2H14V9.6c0-.4.2-.6.6-.6z"/></svg>
+          </a>
+          <a class="social-btn" href="#" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg>
+          </a>
         </div>
       </div>
-      <div class="footer-col">
-        <h4>Company</h4>
-        <ul>
+
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="coaches.html">Coaches</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="services.html">Web Design</a></li>
-          <li><a href="services.html">Development</a></li>
-          <li><a href="services.html">E-Commerce</a></li>
-          <li><a href="services.html">SEO & Growth</a></li>
+
+      <div>
+        <h4>Train</h4>
+        <ul class="footer-links">
+          <li><a href="programs.html">Junior Development</a></li>
+          <li><a href="programs.html">Elite Squad</a></li>
+          <li><a href="programs.html">Adult Coaching</a></li>
+          <li><a href="programs.html">Private 1-on-1</a></li>
+          <li><a href="contact.html">Book a Trial</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Stay updated</h4>
-        <p style="font-size:14px;margin-bottom:12px;">Occasional tips on web design and growth. No spam.</p>
+
+      <div>
+        <h4>Stay In The Loop</h4>
+        <p>Term dates, tournament news and open-court sessions — straight to your inbox.</p>
         <form class="newsletter">
-          <input type="email" placeholder="you@email.com" required>
-          <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          <input type="email" placeholder="Your email" aria-label="Email address" required>
+          <button type="submit">Join</button>
         </form>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <span>© <span id="year"></span> Liftoff Studio. All rights reserved.</span>
-      <span>Made with ❤ for ambitious businesses.</span>
+      <span>&copy; <span id="year">2026</span> RaqVictory Badminton Academy. All rights reserved.</span>
+      <span><a href="contact.html">Contact</a> · <a href="https://www.instagram.com/raqvictory_ba/" target="_blank" rel="noopener">@raqvictory_ba</a></span>
     </div>
   </div>
 </footer>
