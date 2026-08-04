@@ -56,6 +56,74 @@ document.addEventListener('DOMContentLoaded', () => {
     revealEls.forEach(el => el.classList.add('in-view'));
   }
 
+
+  /* Hero slider — three real slides, auto-advancing, pausable */
+  const slides = document.querySelectorAll('.hero-slide');
+  const copies = document.querySelectorAll('.hero-slide-copy');
+  const dots = document.querySelectorAll('.hero-dots button');
+  if (slides.length && dots.length) {
+    let current = 0;
+    let timer = null;
+
+    const go = index => {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((el, i) => el.classList.toggle('is-active', i === current));
+      copies.forEach((el, i) => { el.hidden = i !== current; });
+      dots.forEach((el, i) => el.setAttribute('aria-current', String(i === current)));
+    };
+
+    const start = () => { timer = setInterval(() => go(current + 1), 6500); };
+    const stop = () => { clearInterval(timer); timer = null; };
+
+    dots.forEach(dot => {
+      dot.addEventListener('click', () => {
+        go(Number(dot.dataset.go));
+        stop();
+        start();
+      });
+    });
+
+    const stage = document.querySelector('.hero-stage');
+    stage.addEventListener('mouseenter', stop);
+    stage.addEventListener('mouseleave', start);
+    stage.addEventListener('focusin', stop);
+
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) start();
+  }
+
+  /* Services carousel */
+  const track = document.getElementById('services-track');
+  if (track) {
+    document.querySelectorAll('.carousel-nav button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const card = track.querySelector('.card');
+        const step = card ? card.offsetWidth + 24 : track.clientWidth * 0.8;
+        track.scrollBy({ left: step * Number(btn.dataset.scroll), behavior: 'smooth' });
+      });
+    });
+  }
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    if (!q || !a) return;
+    q.setAttribute('aria-expanded', 'false');
+    q.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      item.closest('.faq').querySelectorAll('.faq-item.open').forEach(other => {
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
   /* Enquiry form.
      The site is static, so the form composes an e-mail addressed to the office.
      To move to a hosted handler instead, give the <form> an `action` attribute
