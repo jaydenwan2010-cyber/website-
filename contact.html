@@ -1,174 +1,317 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact Us — Liftoff</title>
-<meta name="description" content="Tell us about your project. We reply within 24 hours with next steps and a project plan.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us — Hefesto Sdn. Bhd. | Puchong, Selangor</title>
+<meta name="description" content="Contact Hefesto Sdn. Bhd. — 46-2, Jalan Putra Impiana 1, Taman Putra Impiana, 47100 Puchong, Selangor. Phone 03-8060 3833 / 011-6264 3833.">
+<link rel="icon" href="assets/img/logo-hefesto.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<header class="site-header">
-  <nav class="nav">
-    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
+<!-- ============================================================ topbar -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <div class="topbar__group">
+      <a class="topbar__item" href="tel:+601162643833">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        011-6264 3833
+      </a>
+      <a class="topbar__item topbar__hideSm" href="mailto:hefestosdnbhd@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+        hefestosdnbhd@gmail.com
+      </a>
+    </div>
+    <div class="topbar__group">
+      <span class="topbar__item topbar__hideSm">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        Mon–Fri 9.00am – 6.00pm
+      </span>
+      <span class="topbar__sep topbar__hideSm"></span>
+      <span class="topbar__item">POWER · PROCESS · ICT · ELV · ENERGY</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ header -->
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="index.html" aria-label="Hefesto Sdn. Bhd. home">
+      <img src="assets/img/logo-hefesto.png" alt="Hefesto Sdn. Bhd.">
+      <span class="brand__sub">Engineering<br>Your Future</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+        <li class="nav__item"><a class="nav__link" href="about.html">About Us</a></li>
+        <li class="nav__item"><a class="nav__link" href="services.html">Services</a></li>
+        <li class="nav__item"><a class="nav__link" href="projects.html">Projects</a></li>
+        <li class="nav__item is-active"><a class="nav__link" href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <a class="btn btn--primary header__cta" href="contact.html">
+        Get In Touch <span class="arw" aria-hidden="true">↗</span>
+      </a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobilenav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobilenav container" id="mobilenav">
+    <ul>
       <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
+      <li><a href="about.html">About Us</a></li>
       <li><a href="services.html">Services</a></li>
       <li><a href="projects.html">Projects</a></li>
-      <li><a href="contact.html">Contact</a></li>
+      <li class="is-active"><a href="contact.html">Contact Us</a></li>
     </ul>
-    <div class="nav-cta">
-      <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
-    </div>
-  </nav>
+    <a class="btn btn--primary" href="contact.html">Get In Touch <span class="arw" aria-hidden="true">↗</span></a>
+  </div>
 </header>
 
 <main>
-  <section class="page-hero container">
-    <span class="eyebrow">Contact</span>
-    <h1>Let's build something great</h1>
-    <p>Tell us about your project and we'll get back to you within 24 hours.</p>
-  </section>
-
-  <section class="section-tight">
-    <div class="container contact-grid">
-      <div class="reveal">
-        <div id="form-success" class="form-success">Thanks! Your message has been sent — we'll be in touch within 24 hours.</div>
-        <form id="contact-form" novalidate>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="name">Full name</label>
-              <input type="text" id="name" name="name" required>
-              <span class="form-error">Please enter your name.</span>
-            </div>
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" required>
-              <span class="form-error">Please enter a valid email.</span>
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="company">Company (optional)</label>
-              <input type="text" id="company" name="company">
-            </div>
-            <div class="form-group">
-              <label for="budget">Project budget</label>
-              <select id="budget" name="budget" required>
-                <option value="">Select a range</option>
-                <option>Under $1,000</option>
-                <option>$1,000 – $3,000</option>
-                <option>$3,000 – $6,000</option>
-                <option>$6,000+</option>
-              </select>
-              <span class="form-error">Please select a budget range.</span>
-            </div>
-          </div>
-          <div class="form-group">
-            <label for="details">Tell us about your project</label>
-            <textarea id="details" name="details" placeholder="What are you looking to build? Any timeline in mind?" required></textarea>
-            <span class="form-error">Please share a few details about your project.</span>
-          </div>
-          <button type="submit" class="btn btn-primary btn-block">Send Message →</button>
-        </form>
-      </div>
-
-      <div class="reveal">
-        <div class="contact-info-card">
-          <div class="card-icon">✉️</div>
-          <div><h3>Email us</h3><p>hello@liftoffstudio.com</p></div>
-        </div>
-        <div class="contact-info-card">
-          <div class="card-icon">📞</div>
-          <div><h3>Call us</h3><p>+1 (555) 012-3456</p></div>
-        </div>
-        <div class="contact-info-card">
-          <div class="card-icon">📍</div>
-          <div><h3>Studio</h3><p>Remote-first, serving clients worldwide</p></div>
-        </div>
-        <div class="contact-info-card">
-          <div class="card-icon">⏱️</div>
-          <div><h3>Response time</h3><p>We reply to every inquiry within 24 hours</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="background:var(--bg-soft);">
-    <div class="container" style="max-width:760px;">
-      <div class="section-head reveal">
-        <span class="eyebrow">FAQ</span>
-        <h2>Before you reach out</h2>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item reveal">
-          <div class="faq-q">What happens after I submit the form? <span class="plus">+</span></div>
-          <div class="faq-a"><p>We'll review your project details and reply within 24 hours with next steps, and a proposed scope and timeline.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">Do you work with businesses outside the US? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Yes — we're a remote-first studio and work with clients worldwide.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">I'm not sure what I need yet — can we still talk? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Absolutely. Most projects start with a quick call to figure out the right scope for your goals and budget.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer">
+<section class="pagehero">
+  <div class="pagehero__bg"><img src="assets/img/svc-fitout-interior.jpg" alt="Completed corporate reception fit-out with feature lighting" fetchpriority="high"></div>
   <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-        <p>A small studio designing and building websites that launch businesses into orbit.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Twitter">𝕏</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="Dribbble">●</a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="services.html">Web Design</a></li>
-          <li><a href="services.html">Development</a></li>
-          <li><a href="services.html">E-Commerce</a></li>
-          <li><a href="services.html">SEO & Growth</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Stay updated</h4>
-        <p style="font-size:14px;margin-bottom:12px;">Occasional tips on web design and growth. No spam.</p>
-        <form class="newsletter">
-          <input type="email" placeholder="you@email.com" required>
-          <button type="submit" class="btn btn-primary btn-sm">Join</button>
-        </form>
-      </div>
+    <span class="eyebrow eyebrow--onDark">Contact Us</span>
+    <h1>Get in touch with us</h1>
+    <p class="lead">Let our expertise fortify your core operations. Reach out to our Puchong head office today and we will get an engineer on your project.</p>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Contact Us</span>
+    </nav>
+  </div>
+</section>
+
+<!-- =========================================================== contact -->
+<section class="section">
+  <div class="container contact-split">
+    <div class="reveal">
+      <span class="eyebrow">Partner With Hefesto</span>
+      <h2>Tell us what you need built</h2>
+      <p style="margin-top:16px">
+        Whether it is a full M&amp;E package for a new facility, an EV charging rollout or a floor
+        of office fit-out, the fastest route is a short conversation with the people who will
+        actually run the job.
+      </p>
+
+      <p style="margin-top:28px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;font-size:.78rem;color:var(--ink-2)">Phone support</p>
+      <a class="contact-phone" href="tel:+601162643833">011-6264 3833</a>
+
+      <ul class="contact-list">
+        <li>
+          <span class="contact-list__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+          <div><strong>Office Line</strong><a href="tel:+60380603833">03-8060 3833</a></div>
+        </li>
+        <li>
+          <span class="contact-list__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
+          <div><strong>Email</strong><a href="mailto:hefestosdnbhd@gmail.com">hefestosdnbhd@gmail.com</a></div>
+        </li>
+        <li>
+          <span class="contact-list__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <div><strong>Registered Address</strong><span>46-2, Jalan Putra Impiana 1, Taman Putra Impiana,<br>47100 Puchong, Selangor, Malaysia</span></div>
+        </li>
+        <li>
+          <span class="contact-list__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div><strong>Office Hours</strong><span>Monday &ndash; Friday, 9.00am &ndash; 6.00pm</span></div>
+        </li>
+        <li>
+          <span class="contact-list__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span>
+          <div><strong>Website</strong><a href="https://www.hefesto.my">www.hefesto.my</a></div>
+        </li>
+      </ul>
     </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Liftoff Studio. All rights reserved.</span>
-      <span>Made with ❤ for ambitious businesses.</span>
+
+    <div class="form-card reveal">
+      <h3>We look forward to your message</h3>
+      <form data-enquiry novalidate>
+        <div class="field">
+          <label for="c-name">Full Name</label>
+          <input id="c-name" name="name" type="text" placeholder="e.g. Michel Daniel" required>
+        </div>
+        <div class="field">
+          <label for="c-company">Company</label>
+          <input id="c-company" name="company" type="text" placeholder="Your company name">
+        </div>
+        <div class="field">
+          <label for="c-phone">Phone Number</label>
+          <input id="c-phone" name="phone" type="tel" placeholder="+60 12 345 6789" required>
+        </div>
+        <div class="field">
+          <label for="c-email">Email Address</label>
+          <input id="c-email" name="email" type="email" placeholder="info@example.com" required>
+        </div>
+        <div class="field">
+          <label for="c-service">Service Required</label>
+          <select id="c-service" name="service">
+            <option>Electrical Engineering</option>
+            <option>ELV &amp; Telecommunication</option>
+            <option>Mechanical Engineering</option>
+            <option>Energy Efficiency &amp; Sustainable Construction</option>
+            <option>Office Fit-Out &amp; Renovation</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="c-message">Your Message</label>
+          <textarea id="c-message" name="message" placeholder="Tell us about the site, the scope and your programme..."></textarea>
+        </div>
+        <button class="btn btn--primary" type="submit">Send Message <span class="arw" aria-hidden="true">&#8599;</span></button>
+        <p class="form-status" role="status"></p>
+        <p class="form-note">Submitting opens your email client with the enquiry ready to send to hefestosdnbhd@gmail.com. Prefer to talk? Call 011-6264 3833.</p>
+      </form>
     </div>
   </div>
+</section>
+
+<!-- ============================================================== map -->
+<section class="section section--wash">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <span class="eyebrow">Head Office</span>
+      <h2>Find us in Puchong, Selangor</h2>
+    </div>
+    <div class="map-frame reveal" style="margin-top:40px">
+      <iframe
+        title="Map showing Hefesto Sdn. Bhd. head office in Taman Putra Impiana, Puchong"
+        src="https://www.google.com/maps?q=Taman+Putra+Impiana,+47100+Puchong,+Selangor,+Malaysia&output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================== reasons -->
+<section class="section">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <span class="eyebrow">Why Talk To Us</span>
+      <h2>What you get from the first conversation</h2>
+    </div>
+    <div class="reason-grid" style="margin-top:44px">
+      <div class="reason reveal">
+        <div class="reason__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></div>
+        <h3>A real scope, not a brochure</h3>
+        <p>We tell you what the existing supply, risers and plant can take before anyone quotes a number.</p>
+      </div>
+      <div class="reason reveal">
+        <div class="reason__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <h3>A programme you can hold us to</h3>
+        <p>Sequenced around your operations, with shutdowns and out-of-hours works planned in from the start.</p>
+      </div>
+      <div class="reason reveal">
+        <div class="reason__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9.5 4.6-1.1 8-4.5 8-9.5V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Authority work handled</h3>
+        <p>CIDB, Suruhanjaya Tenaga and TNB submissions managed in-house so approvals never gate your handover.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================== faq -->
+<section class="faq-wrap">
+  <div class="faq-wrap__bg">
+    <img src="assets/img/svc-fitout-shell.jpg" alt="Bare office shell stripped ready for fit-out works" loading="lazy">
+  </div>
+  <div class="container">
+    <div class="faq-card reveal">
+      <span class="eyebrow">Before You Call</span>
+      <h2>Quick answers to the questions we get most</h2>
+      <div class="faq">
+        <div class="faq__item is-open">
+          <h3><button class="faq__q" type="button" aria-expanded="true">What information should I have ready?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+          <div class="faq__a"><div><p>Location, building type, the systems in scope and your target completion date is enough to start. Drawings, a bill of quantities or an existing single-line diagram help us price faster.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false">Do you work outside the Klang Valley?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+          <div class="faq__a"><div><p>Yes. Our project reference spans Selangor, Kuala Lumpur, Negeri Sembilan, Perak and Johor, including works at the Pengerang Integrated Complex.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false">Can you take on part of a package only?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+          <div class="faq__a"><div><p>Certainly. Each of our five disciplines can be contracted on its own, or combined into a single turnkey scope with one point of accountability.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false">How quickly can you get to site?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+          <div class="faq__a"><div><p>For a survey, usually within the same week. Mobilisation depends on the package, but we will give you an honest date rather than an optimistic one.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================= footer -->
+<footer class="footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <img src="assets/img/logo-hefesto.png" alt="Hefesto Sdn. Bhd.">
+      <p>Full-service electrical, telecommunication, fit-out and mechanical engineering contractor, delivering turnkey solutions across Malaysia.</p>
+      <div class="footer__socials">
+        <a href="mailto:hefestosdnbhd@gmail.com" aria-label="Email Hefesto">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+        </a>
+        <a href="tel:+601162643833" aria-label="Call Hefesto">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        </a>
+        <a href="https://www.hefesto.my" aria-label="Hefesto website">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html#electrical">Electrical Engineering</a></li>
+        <li><a href="services.html#elv">ELV &amp; Telecommunication</a></li>
+        <li><a href="services.html#mechanical">Mechanical Engineering</a></li>
+        <li><a href="services.html#energy">Energy Efficiency</a></li>
+        <li><a href="services.html#fitout">Office Fit-Out &amp; Renovation</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Get In Touch</h4>
+      <ul>
+        <li><a href="tel:+60380603833">03-8060 3833</a></li>
+        <li><a href="tel:+601162643833">011-6264 3833</a></li>
+        <li><a href="mailto:hefestosdnbhd@gmail.com">hefestosdnbhd@gmail.com</a></li>
+        <li>46-2, Jalan Putra Impiana 1,<br>Taman Putra Impiana, 47100 Puchong,<br>Selangor, Malaysia</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <span>&copy; <span data-year>2026</span> Hefesto Sdn. Bhd. All rights reserved.</span>
+    <span>CIDB &amp; Suruhanjaya Tenaga Registered Contractor</span>
+  </div>
 </footer>
+
+<button class="totop" type="button" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-7 7 7-7 7 7"/></svg>
+</button>
 
 <script src="assets/js/main.js"></script>
 </body>

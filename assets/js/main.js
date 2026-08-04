@@ -1,128 +1,198 @@
-document.addEventListener('DOMContentLoaded', () => {
-  // Sticky header shadow
-  const header = document.querySelector('.site-header');
-  if (header) {
-    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-  }
+/* Hefesto Sdn. Bhd. — site interactions */
+(function () {
+  'use strict';
 
-  // Mobile nav toggle
-  const navToggle = document.querySelector('.nav-toggle');
-  const navLinks = document.querySelector('.nav-links');
-  if (navToggle && navLinks) {
-    navToggle.addEventListener('click', () => {
-      const open = navLinks.classList.toggle('open');
-      navToggle.setAttribute('aria-expanded', open);
-    });
-    navLinks.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => navLinks.classList.remove('open'));
-    });
-  }
+  var onReady = function (fn) {
+    if (document.readyState !== 'loading') fn();
+    else document.addEventListener('DOMContentLoaded', fn);
+  };
 
-  // Active nav link
-  const path = window.location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.nav-links a').forEach(link => {
-    const href = link.getAttribute('href');
-    if (href === path || (path === '' && href === 'index.html')) {
-      link.classList.add('active');
+  onReady(function () {
+    /* ---------------------------------------------------- mobile menu -- */
+    var burger = document.querySelector('.burger');
+    var drawer = document.querySelector('.mobilenav');
+    if (burger && drawer) {
+      burger.addEventListener('click', function () {
+        var open = drawer.classList.toggle('is-open');
+        burger.setAttribute('aria-expanded', String(open));
+      });
+      drawer.addEventListener('click', function (e) {
+        if (e.target.closest('a')) {
+          drawer.classList.remove('is-open');
+          burger.setAttribute('aria-expanded', 'false');
+        }
+      });
     }
-  });
 
-  // Footer year
-  const yearEl = document.getElementById('year');
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
+    /* ------------------------------------------------- sticky shadow -- */
+    var header = document.querySelector('.header');
+    var toTop = document.querySelector('.totop');
+    var onScroll = function () {
+      var y = window.pageYOffset;
+      if (header) header.classList.toggle('is-stuck', y > 8);
+      if (toTop) toTop.classList.toggle('is-visible', y > 500);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
 
-  // Scroll reveal
-  const revealEls = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window && revealEls.length) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in-view');
+    if (toTop) {
+      toTop.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
+    /* ----------------------------------------------- reveal on scroll -- */
+    var revealables = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('is-in');
           io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.15 });
-    revealEls.forEach(el => io.observe(el));
-  } else {
-    revealEls.forEach(el => el.classList.add('in-view'));
-  }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px' });
+      revealables.forEach(function (el) { io.observe(el); });
+    } else {
+      revealables.forEach(function (el) { el.classList.add('is-in'); });
+    }
 
-  // FAQ accordions
-  document.querySelectorAll('.faq-item').forEach(item => {
-    const q = item.querySelector('.faq-q');
-    const a = item.querySelector('.faq-a');
-    if (!q || !a) return;
-    q.addEventListener('click', () => {
-      const isOpen = item.classList.contains('open');
-      item.closest('.faq-list')?.querySelectorAll('.faq-item.open').forEach(other => {
-        if (other !== item) {
-          other.classList.remove('open');
-          other.querySelector('.faq-a').style.maxHeight = null;
-        }
-      });
-      item.classList.toggle('open', !isOpen);
-      a.style.maxHeight = !isOpen ? a.scrollHeight + 'px' : null;
-    });
-  });
+    /* --------------------------------------------------------- meters -- */
+    var meters = document.querySelectorAll('.meter__fill');
+    var fill = function (el) { el.style.width = (el.dataset.value || '80') + '%'; };
+    if ('IntersectionObserver' in window) {
+      var mo = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          fill(entry.target);
+          mo.unobserve(entry.target);
+        });
+      }, { threshold: 0.4 });
+      meters.forEach(function (el) { mo.observe(el); });
+    } else {
+      meters.forEach(fill);
+    }
 
-  // Project filter
-  const filterBtns = document.querySelectorAll('.filter-btn');
-  const projectCards = document.querySelectorAll('.project-card');
-  if (filterBtns.length && projectCards.length) {
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const filter = btn.dataset.filter;
-        projectCards.forEach(card => {
-          const match = filter === 'all' || card.dataset.category === filter;
-          card.hidden = !match;
+    /* ------------------------------------------------ count-up numbers -- */
+    var counters = document.querySelectorAll('[data-count]');
+    var runCount = function (el) {
+      var target = parseFloat(el.dataset.count);
+      var suffix = el.dataset.suffix || '';
+      var decimals = (el.dataset.count.split('.')[1] || '').length;
+      var start = null;
+      var step = function (ts) {
+        if (start === null) start = ts;
+        var p = Math.min((ts - start) / 1400, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = (target * eased).toFixed(decimals) + suffix;
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+    if ('IntersectionObserver' in window) {
+      var co = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          runCount(entry.target);
+          co.unobserve(entry.target);
+        });
+      }, { threshold: 0.5 });
+      counters.forEach(function (el) { co.observe(el); });
+    } else {
+      counters.forEach(runCount);
+    }
+
+    /* ----------------------------------------------- horizontal rails -- */
+    document.querySelectorAll('[data-rail]').forEach(function (rail) {
+      var id = rail.getAttribute('data-rail');
+      document.querySelectorAll('[data-rail-btn="' + id + '"]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var card = rail.firstElementChild;
+          var step = card ? card.getBoundingClientRect().width + 22 : 300;
+          rail.scrollBy({ left: btn.dataset.dir === 'prev' ? -step : step, behavior: 'smooth' });
         });
       });
     });
-  }
 
-  // Contact form validation
-  const form = document.getElementById('contact-form');
-  if (form) {
-    const successBox = document.getElementById('form-success');
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      let valid = true;
-      form.querySelectorAll('[required]').forEach(field => {
-        const group = field.closest('.form-group');
-        const filled = field.type === 'email'
-          ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim())
-          : field.value.trim().length > 0;
-        group.classList.toggle('invalid', !filled);
-        if (!filled) valid = false;
+    /* ------------------------------------------------------------ FAQ -- */
+    document.querySelectorAll('.faq').forEach(function (group) {
+      group.addEventListener('click', function (e) {
+        var q = e.target.closest('.faq__q');
+        if (!q) return;
+        var item = q.closest('.faq__item');
+        var isOpen = item.classList.contains('is-open');
+        group.querySelectorAll('.faq__item').forEach(function (i) {
+          i.classList.remove('is-open');
+          i.querySelector('.faq__q').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.classList.add('is-open');
+          q.setAttribute('aria-expanded', 'true');
+        }
       });
-      if (!valid) return;
-      form.reset();
-      if (successBox) {
-        successBox.classList.add('show');
-        successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
     });
-    form.querySelectorAll('[required]').forEach(field => {
-      field.addEventListener('input', () => field.closest('.form-group').classList.remove('invalid'));
-    });
-  }
 
-  // Newsletter form (footer)
-  document.querySelectorAll('.newsletter').forEach(nl => {
-    nl.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const input = nl.querySelector('input');
-      const btn = nl.querySelector('button');
-      if (input && input.value.trim()) {
-        const original = btn.textContent;
-        btn.textContent = 'Subscribed ✓';
-        input.value = '';
-        setTimeout(() => (btn.textContent = original), 2500);
-      }
+    /* -------------------------------------------------- hero tick loop -- */
+    var ticks = document.querySelectorAll('.hero__tick');
+    if (ticks.length > 1) {
+      var i = 0;
+      setInterval(function () {
+        ticks[i].classList.remove('is-active');
+        i = (i + 1) % ticks.length;
+        ticks[i].classList.add('is-active');
+      }, 4000);
+    }
+
+    /* ------------------------------------------------- project filters -- */
+    var filterBar = document.querySelector('.filters');
+    if (filterBar) {
+      filterBar.addEventListener('click', function (e) {
+        var btn = e.target.closest('.filter');
+        if (!btn) return;
+        filterBar.querySelectorAll('.filter').forEach(function (b) {
+          b.classList.toggle('is-active', b === btn);
+        });
+        var key = btn.dataset.filter;
+        document.querySelectorAll('[data-category]').forEach(function (card) {
+          var match = key === 'all' || card.dataset.category.split(' ').indexOf(key) !== -1;
+          card.classList.toggle('is-hidden', !match);
+        });
+      });
+    }
+
+    /* ----------------------------------------------------- enquiry form -- */
+    var form = document.querySelector('[data-enquiry]');
+    if (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var status = form.querySelector('.form-status');
+        var data = new FormData(form);
+        var lines = [
+          'Name: ' + (data.get('name') || ''),
+          'Company: ' + (data.get('company') || ''),
+          'Phone: ' + (data.get('phone') || ''),
+          'Email: ' + (data.get('email') || ''),
+          'Service: ' + (data.get('service') || ''),
+          '',
+          (data.get('message') || '')
+        ].join('\n');
+
+        var href = 'mailto:hefestosdnbhd@gmail.com'
+          + '?subject=' + encodeURIComponent('Website enquiry — ' + (data.get('name') || 'New enquiry'))
+          + '&body=' + encodeURIComponent(lines);
+
+        window.location.href = href;
+
+        if (status) {
+          status.textContent = 'Thanks — your email client is opening with the enquiry ready to send. '
+            + 'Prefer to talk? Call 011-6264 3833.';
+          status.classList.add('is-visible');
+        }
+      });
+    }
+
+    /* ------------------------------------------------------ footer year -- */
+    document.querySelectorAll('[data-year]').forEach(function (el) {
+      el.textContent = String(new Date().getFullYear());
     });
   });
-});
+})();
