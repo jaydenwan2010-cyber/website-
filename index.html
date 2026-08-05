@@ -78,49 +78,34 @@
 <main>
 
 <!-- ============================================================== hero -->
-<section class="hero ground">
-  <div class="container hero__grid">
-    <div>
-      <span class="eyebrow eyebrow--onDark">Turnkey M&amp;E Engineering Contractor</span>
-      <h1>Engineering your future, powering Malaysia.</h1>
-      <p class="hero__text">
-        A full-service electrical, telecommunication, fit-out and mechanical engineering
-        contractor with over 25 years of proven experience &mdash; delivering turnkey solutions
+<section class="hero">
+  <div class="hero__bg">
+    <img src="assets/img/hero-pengerang.jpg" alt="Night view of the Pengerang Rapid petrochemical complex in Johor, illuminated by process lighting" fetchpriority="high">
+  </div>
+
+  <div class="hero__ticks" aria-hidden="true">
+    <span class="hero__tick is-active">01</span>
+    <span class="hero__tick">02</span>
+    <span class="hero__tick">03</span>
+  </div>
+
+  <div class="container">
+    <div class="hero__inner">
+      <h1>Engineering Your Future, Powering Malaysia.</h1>
+      <p class="hero__text lead">
+        Hefesto Sdn. Bhd. is a full-service electrical, telecommunication, fit-out and mechanical
+        engineering contractor with over 25 years of proven experience — delivering turnkey solutions
         from design and consulting through to installation and commissioning.
       </p>
       <div class="hero__actions">
-        <a class="btn btn--primary" href="services.html">Explore Services <span class="arw" aria-hidden="true">&#8599;</span></a>
+        <a class="btn btn--primary" href="services.html">Explore Services <span class="arw" aria-hidden="true">↗</span></a>
         <a class="btn btn--ghostLight" href="projects.html">View Our Projects</a>
       </div>
-      <div class="hero__creds">
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9.5 4.6-1.1 8-4.5 8-9.5V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
-          CIDB Registered
-        </span>
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9.5 4.6-1.1 8-4.5 8-9.5V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
-          Suruhanjaya Tenaga Registered
-        </span>
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M6 21V8l6-4 6 4v13"/><path d="M10 21v-5h4v5"/></svg>
-          300+ Projects Delivered
-        </span>
+      <div class="hero__badges">
+        <span>CIDB Registered</span>
+        <span>Suruhanjaya Tenaga Registered</span>
+        <span>300+ Projects Delivered</span>
       </div>
-    </div>
-
-    <div class="mosaic reveal">
-      <figure>
-        <img src="assets/img/svc-mech-ahu.jpg" alt="Air handling unit and condenser plant installed on a rooftop deck" fetchpriority="high">
-        <figcaption>Mechanical &amp; HVAC Plant</figcaption>
-      </figure>
-      <figure>
-        <img src="assets/img/electrician-panel.jpg" alt="Hefesto electrician terminating cables inside a live distribution board">
-        <figcaption>Live Panel Works</figcaption>
-      </figure>
-      <figure>
-        <img src="assets/img/svc-solar-install.jpg" alt="Technician installing a rooftop photovoltaic panel">
-        <figcaption>Solar &amp; EV EPCC</figcaption>
-      </figure>
     </div>
   </div>
 </section>
@@ -189,7 +174,7 @@
 </section>
 
 <!-- ========================================================== services -->
-<section class="section ground">
+<section class="section dark">
   <div class="container">
     <div class="head-row">
       <div class="section-head">
@@ -261,7 +246,10 @@
 </section>
 
 <!-- =============================================================== band -->
-<section class="band ground">
+<section class="band">
+  <div class="band__bg">
+    <img src="assets/img/svc-ev-carpark.jpg" alt="EV charging bay installed in a covered car park" loading="lazy">
+  </div>
   <div class="container band__inner">
     <span class="eyebrow eyebrow--onDark">Turnkey Delivery</span>
     <h2>From first drawing to final commissioning</h2>
@@ -394,7 +382,7 @@
 </section>
 
 <!-- ============================================================== stats -->
-<section class="section ground">
+<section class="section dark">
   <div class="container">
     <div class="section-head reveal" style="margin-bottom:44px">
       <span class="eyebrow eyebrow--onDark">Skill Impact</span>
@@ -435,14 +423,15 @@
 
 <!-- ================================================================ faq -->
 <section class="faq-wrap">
-  <div class="container faq-layout">
-    <div class="reveal">
+  <div class="faq-wrap__bg">
+    <img src="assets/img/svc-fire-pipes.jpg" alt="Fire fighting pipework and valve set inside a plant room" loading="lazy">
+  </div>
+  <div class="container">
+    <div class="faq-card reveal">
       <span class="eyebrow">Frequently Asked Questions</span>
       <h2>Finding the right answers to support your project</h2>
-      <p style="margin-top:16px">If your question is not here, call 011-6264 3833 and speak to an engineer rather than a call centre.</p>
-    </div>
 
-    <div class="faq reveal">
+      <div class="faq">
         <div class="faq__item is-open">
           <h3><button class="faq__q" type="button" aria-expanded="true">
             What engineering disciplines does Hefesto cover?
@@ -482,6 +471,7 @@
           </button></h3>
           <div class="faq__a"><div><p>Yes — we deliver EPCC packages for EV chargers and photovoltaic solar generating systems for commercial and industrial clients, including the incoming supply, protection and metering works.</p></div></div>
         </div>
+      </div>
     </div>
   </div>
 </section>
