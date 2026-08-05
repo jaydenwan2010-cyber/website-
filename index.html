@@ -1,272 +1,607 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Liftoff — Websites That Launch Your Business Into Orbit</title>
-<meta name="description" content="Liftoff is a website design & development studio. We design, build and launch fast, beautiful websites for ambitious businesses in weeks, not months.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hefesto Sdn. Bhd. — Electrical, ELV &amp; Mechanical Engineering Contractor Malaysia</title>
+<meta name="description" content="Hefesto Sdn. Bhd. is a CIDB and Suruhanjaya Tenaga registered engineering contractor delivering turnkey electrical, ELV, telecommunication, mechanical and fit-out solutions across Malaysia. 25+ years, 300+ projects.">
+<link rel="icon" href="assets/img/logo-hefesto.png">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<header class="site-header">
-  <nav class="nav">
-    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
+<!-- ============================================================ topbar -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <div class="topbar__group">
+      <a class="topbar__item" href="tel:+601162643833">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        011-6264 3833
+      </a>
+      <a class="topbar__item topbar__hideSm" href="mailto:hefestosdnbhd@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+        hefestosdnbhd@gmail.com
+      </a>
+    </div>
+    <div class="topbar__group">
+      <span class="topbar__item topbar__hideSm">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        Mon–Fri 9.00am – 6.00pm
+      </span>
+      <span class="topbar__sep topbar__hideSm"></span>
+      <span class="topbar__item">POWER · PROCESS · ICT · ELV · ENERGY</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ header -->
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="index.html" aria-label="Hefesto Sdn. Bhd. home">
+      <img src="assets/img/logo-hefesto.png" alt="Hefesto Sdn. Bhd.">
+      <span class="brand__sub">Engineering<br>Your Future</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li class="nav__item is-active"><a class="nav__link" href="index.html">Home</a></li>
+        <li class="nav__item"><a class="nav__link" href="about.html">About Us</a></li>
+        <li class="nav__item"><a class="nav__link" href="services.html">Services</a></li>
+        <li class="nav__item"><a class="nav__link" href="projects.html">Projects</a></li>
+        <li class="nav__item"><a class="nav__link" href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <a class="btn btn--primary header__cta" href="contact.html">
+        Get In Touch <span class="arw" aria-hidden="true">↗</span>
+      </a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobilenav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobilenav container" id="mobilenav">
+    <ul>
+      <li class="is-active"><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
       <li><a href="services.html">Services</a></li>
       <li><a href="projects.html">Projects</a></li>
-      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
     </ul>
-    <div class="nav-cta">
-      <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
-    </div>
-  </nav>
+    <a class="btn btn--primary" href="contact.html">Get In Touch <span class="arw" aria-hidden="true">↗</span></a>
+  </div>
 </header>
 
 <main>
-  <!-- Hero -->
-  <section class="hero-wrap">
-    <div class="hero-panel">
-      <div class="hero-copy">
-        <span class="badge">⭐ 120+ businesses launched online</span>
-        <h1>Launch Your Website Into Orbit</h1>
-        <p>We design and build fast, beautiful websites for ambitious businesses — from first idea to liftoff, live in weeks, not months.</p>
-        <div class="hero-actions">
-          <a href="contact.html" class="btn btn-primary">Start a Project →</a>
-          <a href="projects.html" class="btn btn-outline">See Our Work</a>
-        </div>
-        <div class="hero-stats">
-          <div><strong>120+</strong><span>Websites launched</span></div>
-          <div><strong>4.9/5</strong><span>Average client rating</span></div>
-          <div><strong>14 days</strong><span>Average time to launch</span></div>
-        </div>
-      </div>
-      <div class="illustration" aria-hidden="true">
-        <div class="cloud c1"></div>
-        <div class="cloud c2"></div>
-        <div class="cloud c3"></div>
-        <div class="planet"></div>
-        <div class="sparkle" style="top:14%;left:60%;"></div>
-        <div class="sparkle" style="top:30%;left:80%;animation-delay:-1s;"></div>
-        <div class="sparkle" style="top:66%;left:70%;animation-delay:-2s;"></div>
-        <div class="rocket-group">
-          <svg viewBox="0 0 120 210" xmlns="http://www.w3.org/2000/svg">
-            <ellipse class="flame" cx="60" cy="188" rx="14" ry="26" fill="url(#flameGrad)"/>
-            <defs>
-              <linearGradient id="flameGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#ffd166"/>
-                <stop offset="100%" stop-color="#ff6a3d"/>
-              </linearGradient>
-            </defs>
-            <path d="M42 40 C42 12 60 0 60 0 C60 0 78 12 78 40 L78 140 C78 150 70 158 60 158 C50 158 42 150 42 140 Z" fill="#ffffff" stroke="#12131a" stroke-width="3"/>
-            <path d="M42 100 L18 150 L42 140 Z" fill="#2f6fed" stroke="#12131a" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M78 100 L102 150 L78 140 Z" fill="#2f6fed" stroke="#12131a" stroke-width="3" stroke-linejoin="round"/>
-            <circle cx="60" cy="62" r="15" fill="#cdeaff" stroke="#12131a" stroke-width="3"/>
-            <path d="M46 150 L52 168 L68 168 L74 150 Z" fill="#e7e9ef" stroke="#12131a" stroke-width="3" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        <svg class="hills" viewBox="0 0 600 120" preserveAspectRatio="none" width="100%" height="120">
-          <path d="M0 60 C120 10 220 100 340 50 C440 10 520 70 600 40 L600 120 L0 120 Z" fill="#bfe3b0"/>
-          <path d="M0 90 C150 60 300 110 450 80 C520 66 560 90 600 78 L600 120 L0 120 Z" fill="#a3d18e"/>
-        </svg>
-      </div>
-    </div>
-  </section>
 
-  <!-- Logo strip -->
-  <div class="container">
-    <div class="logo-strip reveal">
-      <span>Next.js</span><span>Webflow</span><span>Shopify</span><span>Framer</span><span>WordPress</span>
-    </div>
+<!-- ============================================================== hero -->
+<section class="hero">
+  <div class="hero__bg">
+    <img src="assets/img/hero-pengerang.jpg" alt="Night view of the Pengerang Rapid petrochemical complex in Johor, illuminated by process lighting" fetchpriority="high">
   </div>
 
-  <!-- Services overview -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">What we do</span>
-        <h2>Everything your business needs to get online</h2>
-        <p>From a single landing page to a full e-commerce build, we handle strategy, design and development end to end.</p>
-      </div>
-      <div class="grid-4">
-        <div class="card reveal">
-          <div class="card-icon">🎨</div>
-          <h3>Web Design</h3>
-          <p>Custom, on-brand designs that turn visitors into customers.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">💻</div>
-          <h3>Development</h3>
-          <p>Fast, responsive builds on modern, maintainable code.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">🛒</div>
-          <h3>E-Commerce</h3>
-          <p>Online stores built to convert, from checkout to catalog.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">📈</div>
-          <h3>SEO & Growth</h3>
-          <p>On-page SEO and content so customers can actually find you.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
-        </div>
-      </div>
-    </div>
-  </section>
+  <div class="hero__ticks" aria-hidden="true">
+    <span class="hero__tick is-active">01</span>
+    <span class="hero__tick">02</span>
+    <span class="hero__tick">03</span>
+  </div>
 
-  <!-- Process -->
-  <section class="section" style="background:var(--bg-soft);">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Our process</span>
-        <h2>Mission control, four stages to liftoff</h2>
-        <p>A clear, predictable process so you always know what happens next.</p>
+  <div class="container">
+    <div class="hero__inner">
+      <h1>Engineering Your Future, Powering Malaysia.</h1>
+      <p class="hero__text lead">
+        Hefesto Sdn. Bhd. is a full-service electrical, telecommunication, fit-out and mechanical
+        engineering contractor with over 25 years of proven experience — delivering turnkey solutions
+        from design and consulting through to installation and commissioning.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="services.html">Explore Services <span class="arw" aria-hidden="true">↗</span></a>
+        <a class="btn btn--ghostLight" href="projects.html">View Our Projects</a>
       </div>
-      <div class="timeline">
-        <div class="timeline-step reveal">
-          <div class="timeline-num">01</div>
-          <h3>Discover</h3>
-          <p>We learn about your business, goals and audience.</p>
-        </div>
-        <div class="timeline-step reveal">
-          <div class="timeline-num">02</div>
-          <h3>Design</h3>
-          <p>We craft a custom look and feel and map every page.</p>
-        </div>
-        <div class="timeline-step reveal">
-          <div class="timeline-num">03</div>
-          <h3>Build</h3>
-          <p>We develop, test and polish on real devices.</p>
-        </div>
-        <div class="timeline-step reveal">
-          <div class="timeline-num">04</div>
-          <h3>Launch</h3>
-          <p>We ship your site and hand over the keys — liftoff!</p>
-        </div>
+      <div class="hero__badges">
+        <span>CIDB Registered</span>
+        <span>Suruhanjaya Tenaga Registered</span>
+        <span>300+ Projects Delivered</span>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Featured projects -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Recent work</span>
-        <h2>Websites we've launched for ambitious teams</h2>
-      </div>
-      <div class="grid-3">
-        <div class="project-card reveal">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#ffe1c4,#ff9a6c);"><span>E-Commerce</span></div>
-          <div class="project-body"><h3>Northwind Roasters</h3><p>A bold storefront that grew online orders by 3x.</p></div>
-        </div>
-        <div class="project-card reveal">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#cdeaff,#8ec5ff);"><span>SaaS</span></div>
-          <div class="project-body"><h3>Pulse Analytics</h3><p>A clean marketing site for a growing SaaS startup.</p></div>
-        </div>
-        <div class="project-card reveal">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#d9f7e8,#7fe0b3);"><span>Business</span></div>
-          <div class="project-body"><h3>Harbor & Co. Law</h3><p>A trustworthy, modern site for a boutique law firm.</p></div>
-        </div>
-      </div>
-      <div class="text-center mt-40 reveal">
-        <a href="projects.html" class="btn btn-outline">View all projects</a>
-      </div>
+<!-- ========================================================== trustbar -->
+<section class="trustbar">
+  <div class="container trustbar__inner">
+    <p class="trustbar__label">Trusted by leading names across Malaysia</p>
+    <div class="trustbar__track">
+      <img src="assets/img/client-daiso.png" alt="Daiso Japan" loading="lazy">
+      <img src="assets/img/client-fn.png" alt="F&amp;N" loading="lazy">
+      <img src="assets/img/client-aia.png" alt="AIA Shared Services" loading="lazy">
+      <img src="assets/img/client-airbus.png" alt="Airbus Helicopters" loading="lazy">
+      <img src="assets/img/client-rbc.png" alt="Royal Bank of Canada" loading="lazy">
+      <img src="assets/img/client-kenanga.png" alt="Kenanga Investment Bank" loading="lazy">
+      <img src="assets/img/client-bdc.png" alt="Bridge Data Centers" loading="lazy">
+      <img src="assets/img/client-purecircle.png" alt="PureCircle" loading="lazy">
+      <img src="assets/img/client-atom.png" alt="Atom Corporation" loading="lazy">
+      <img src="assets/img/client-proton.png" alt="Proton" loading="lazy">
+      <img src="assets/img/client-kwenghong.png" alt="Kweng Hong Packaging Industry" loading="lazy">
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Testimonials -->
-  <section class="section" style="background:var(--bg-soft);">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Testimonials</span>
-        <h2>Loved by founders and marketing teams</h2>
-      </div>
-      <div class="grid-3">
-        <div class="testimonial reveal">
-          <p>"Liftoff took our vague idea and turned it into a site that actually converts. Fastest, smoothest project we've run."</p>
-          <div class="testimonial-author"><div class="avatar">JM</div><div><strong>Jamie Mills</strong><span>Founder, Northwind Roasters</span></div></div>
-        </div>
-        <div class="testimonial reveal">
-          <p>"They just get it — clean design, no fluff, and it was live two weeks after kickoff."</p>
-          <div class="testimonial-author"><div class="avatar">RS</div><div><strong>Rita Singh</strong><span>CEO, Pulse Analytics</span></div></div>
-        </div>
-        <div class="testimonial reveal">
-          <p>"Communication was excellent the entire way through. Our new site finally looks as good as our work."</p>
-          <div class="testimonial-author"><div class="avatar">DK</div><div><strong>Daniel Kim</strong><span>Partner, Harbor & Co. Law</span></div></div>
-        </div>
+<!-- ============================================================= about -->
+<section class="section">
+  <div class="container split">
+    <div class="split__media reveal">
+      <img src="assets/img/collage-capabilities.jpg" alt="Hefesto capabilities: LV switchgear line-up, cabling works, solar array and EV charging infrastructure" loading="lazy">
+      <div class="floatcard">
+        <strong>25+</strong>
+        <span>Years in M&amp;E</span>
       </div>
     </div>
-  </section>
 
-  <!-- CTA -->
-  <section class="section">
-    <div class="container">
-      <div class="cta-banner reveal">
-        <h2>Ready for liftoff?</h2>
-        <p>Tell us about your project and we'll get back to you within 24 hours with next steps.</p>
-        <div class="cta-actions">
-          <a href="contact.html" class="btn btn-primary">Start a Project →</a>
-          <a href="services.html" class="btn btn-outline">See Pricing</a>
+    <div class="reveal">
+      <span class="eyebrow">About Hefesto</span>
+      <h2>We design, install and commission the systems buildings run on</h2>
+      <p style="margin-top:16px">
+        From high-rise buildings and hotels to shopping malls, distribution centres and data halls,
+        our technical team specialises in custom electrical system deployment and hassle-free authority
+        liaison for applications — so your project is completed successfully, on time, and compliant.
+      </p>
+
+      <div class="caprow">
+        <img class="caprow__img" src="assets/img/svc-mech-ahu.jpg" alt="Air handling and condenser units on a plant deck" loading="lazy">
+        <div class="caprow__body">
+          <h3>Electrical &amp; Mechanical Systems</h3>
+          <p>Switchboards, busbar ducts, UPS, chilled water, ventilation and fire protection — engineered and installed as one coordinated package.</p>
+          <div class="meter"><span class="meter__val">95%</span><span class="meter__fill" data-value="95"></span></div>
+        </div>
+      </div>
+
+      <div class="caprow">
+        <img class="caprow__img" src="assets/img/svc-solar-install.jpg" alt="Technician installing a photovoltaic solar panel on a rooftop" loading="lazy">
+        <div class="caprow__body">
+          <h3>Energy Efficiency &amp; Sustainability</h3>
+          <p>EPCC delivery for commercial and industrial EV charging and solar generating systems, backed by full authority submission support.</p>
+          <div class="meter"><span class="meter__val">90%</span><span class="meter__fill" data-value="90"></span></div>
+        </div>
+      </div>
+
+      <a class="btn btn--ghost" href="about.html" style="margin-top:24px">More About Us <span class="arw" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================== services -->
+<section class="section dark">
+  <div class="container">
+    <div class="head-row">
+      <div class="section-head">
+        <span class="eyebrow eyebrow--onDark">Our Services</span>
+        <h2>Five disciplines, one accountable contractor</h2>
+      </div>
+      <div class="scroll-nav">
+        <button type="button" data-rail-btn="services" data-dir="prev" aria-label="Previous services">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+        </button>
+        <button type="button" data-rail-btn="services" data-dir="next" aria-label="Next services">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="svc-scroller" data-rail="services">
+      <a class="svc-card" href="services.html#electrical">
+        <img src="assets/img/electrician-panel.jpg" alt="Electrician terminating cables inside a distribution board" loading="lazy">
+        <span class="svc-card__num">01</span>
+        <div class="svc-card__body">
+          <h3>Electrical Engineering</h3>
+          <p>MSB, EMSB, SSB and DB switchboards, FR cabling, busbar ducts, UPS, earthing and lightning protection, TNB cabling and manholes.</p>
+          <span class="svc-card__more">Learn more <span aria-hidden="true">↗</span></span>
+        </div>
+      </a>
+
+      <a class="svc-card" href="services.html#elv">
+        <img src="assets/img/proj-bdc.jpg" alt="Bridge Data Centers MY01 facility in Cyberjaya" loading="lazy">
+        <span class="svc-card__num">02</span>
+        <div class="svc-card__body">
+          <h3>ELV &amp; Telecommunication</h3>
+          <p>Structured cabling, CCTV, card access, PA, SMATV, car park systems, PABX and building management systems.</p>
+          <span class="svc-card__more">Learn more <span aria-hidden="true">↗</span></span>
+        </div>
+      </a>
+
+      <a class="svc-card" href="services.html#mechanical">
+        <img src="assets/img/svc-mech-ahu.jpg" alt="Air handling unit and condenser plant installation" loading="lazy">
+        <span class="svc-card__num">03</span>
+        <div class="svc-card__body">
+          <h3>Mechanical Engineering</h3>
+          <p>Ducting, AHUs, VRV, chillers and pumps, clean rooms, cold rooms, pressurisation, smoke spill and fire protection.</p>
+          <span class="svc-card__more">Learn more <span aria-hidden="true">↗</span></span>
+        </div>
+      </a>
+
+      <a class="svc-card" href="services.html#energy">
+        <img src="assets/img/svc-ev-outdoor.jpg" alt="DC fast EV charger commissioned on an industrial site" loading="lazy">
+        <span class="svc-card__num">04</span>
+        <div class="svc-card__body">
+          <h3>Energy Efficiency &amp; Sustainability</h3>
+          <p>EPCC for EV chargers and photovoltaic solar generating systems for commercial and industrial clients.</p>
+          <span class="svc-card__more">Learn more <span aria-hidden="true">↗</span></span>
+        </div>
+      </a>
+
+      <a class="svc-card" href="services.html#fitout">
+        <img src="assets/img/svc-fitout-interior.jpg" alt="Completed corporate reception fit-out with feature lighting" loading="lazy">
+        <span class="svc-card__num">05</span>
+        <div class="svc-card__body">
+          <h3>Office Fit-Out &amp; Renovation</h3>
+          <p>Lighting, air conditioning, wiring and power, suspended ceilings, raised floors, partitions and specialist IT/AV.</p>
+          <span class="svc-card__more">Learn more <span aria-hidden="true">↗</span></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================================== band -->
+<section class="band">
+  <div class="band__bg">
+    <img src="assets/img/svc-ev-carpark.jpg" alt="EV charging bay installed in a covered car park" loading="lazy">
+  </div>
+  <div class="container band__inner">
+    <span class="eyebrow eyebrow--onDark">Turnkey Delivery</span>
+    <h2>From first drawing to final commissioning</h2>
+    <p>One contractor accountable for design, supply, installation, testing and authority approval — with a single point of contact from kick-off to handover.</p>
+    <a class="pill-cta" href="contact.html">
+      Talk To Our Engineers
+      <span class="pill-cta__dot" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+      </span>
+    </a>
+  </div>
+</section>
+
+<!-- ========================================================= what we do -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="panel panel--pullup reveal">
+      <div class="section-head section-head--center">
+        <span class="eyebrow">What We Do</span>
+        <h2>Why our approach stands out in the engineering industry</h2>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="feature__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13H11l-1 9 8.5-11H12l1-9Z"/></svg>
+          </div>
+          <h3>Turnkey Solutions</h3>
+          <p>Planning, design, installation and commissioning handled end to end under one contract.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9.5 4.6-1.1 8-4.5 8-9.5V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3>Quality &amp; Safety</h3>
+          <p>Proactive compliance targeting incident-free operations on every site we work.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+          </div>
+          <h3>Authority Liaison</h3>
+          <p>CIDB and Suruhanjaya Tenaga registered, with hassle-free submissions and approvals.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+          </div>
+          <h3>On-Time Delivery</h3>
+          <p>Projects delivered on schedule and within budget, across the full national footprint.</p>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- ========================================================= industries -->
+<section class="section section--wash" style="padding-top:clamp(48px,5vw,72px)">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <span class="eyebrow">Industries We Serve</span>
+      <h2>Built for the environments that can't afford downtime</h2>
+    </div>
+
+    <div class="ind-grid">
+      <div class="ind reveal"><img src="assets/img/ind-infrastructure.png" alt="" loading="lazy"><h3>Infrastructure</h3><p>Utilities, transport and public works packages.</p></div>
+      <div class="ind reveal"><img src="assets/img/ind-commercial.png" alt="" loading="lazy"><h3>Commercial</h3><p>Retail malls, showrooms and mixed-use developments.</p></div>
+      <div class="ind reveal"><img src="assets/img/ind-hospitality.png" alt="" loading="lazy"><h3>Hospitality</h3><p>Hotels and resorts, including live-environment upgrades.</p></div>
+      <div class="ind reveal"><img src="assets/img/ind-industrial.png" alt="" loading="lazy"><h3>Industrial</h3><p>Factories, warehouses and distribution centres.</p></div>
+      <div class="ind reveal"><img src="assets/img/ind-medical.png" alt="" loading="lazy"><h3>Medical</h3><p>Clinical and laboratory spaces with clean room needs.</p></div>
+      <div class="ind reveal"><img src="assets/img/ind-offices.png" alt="" loading="lazy"><h3>Offices</h3><p>Corporate HQs, banking floors and shared service centres.</p></div>
+      <div class="ind reveal"><img src="assets/img/ind-residential.png" alt="" loading="lazy"><h3>Residential</h3><p>High-rise residential and serviced apartment towers.</p></div>
+      <div class="ind reveal"><img src="assets/img/ind-misc.png" alt="" loading="lazy"><h3>Miscellaneous</h3><p>Specialist packages scoped around your requirements.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================== projects -->
+<section class="section">
+  <div class="container">
+    <div class="head-row reveal">
+      <div class="section-head">
+        <span class="eyebrow">Our Works</span>
+        <h2>Explore recent projects</h2>
+      </div>
+      <a class="btn btn--ghost" href="projects.html">View All Projects <span class="arw" aria-hidden="true">↗</span></a>
+    </div>
+
+    <div class="proj-grid" style="margin-top:44px">
+      <article class="proj reveal">
+        <div class="proj__media">
+          <img src="assets/img/proj-daiso.jpg" alt="Daiso Global Distribution Centre warehouse in Port Klang" loading="lazy">
+          <span class="proj__tag">Industrial</span>
+          <img class="proj__logo" src="assets/img/client-daiso.png" alt="Daiso Japan" loading="lazy">
+        </div>
+        <div class="proj__body">
+          <h3>Daiso Global Distribution Centre</h3>
+          <span class="proj__loc">Port Klang, Selangor</span>
+          <p class="proj__scope">Electrical, telephone services and ELV system for a national distribution warehouse.</p>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj__media">
+          <img src="assets/img/proj-fn.jpg" alt="F&amp;N automated storage and retrieval warehouse in Shah Alam" loading="lazy">
+          <span class="proj__tag">Industrial</span>
+          <img class="proj__logo" src="assets/img/client-fn.png" alt="F&amp;N" loading="lazy">
+        </div>
+        <div class="proj__body">
+          <h3>F&amp;N ASRS Warehouse</h3>
+          <span class="proj__loc">Shah Alam, Selangor</span>
+          <p class="proj__scope">Electrical, telephone services, machine wiring and ELV system for an automated storage facility.</p>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj__media">
+          <img src="assets/img/proj-airbus.jpg" alt="Airbus Helicopters Malaysia facility in Subang" loading="lazy">
+          <span class="proj__tag">Industrial</span>
+          <img class="proj__logo" src="assets/img/client-airbus.png" alt="Airbus Helicopters" loading="lazy">
+        </div>
+        <div class="proj__body">
+          <h3>Airbus Helicopters Malaysia</h3>
+          <span class="proj__loc">Subang, Selangor</span>
+          <p class="proj__scope">Electrical works with network IT and structured cabling throughout the facility.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================== stats -->
+<section class="section dark">
+  <div class="container">
+    <div class="section-head reveal" style="margin-bottom:44px">
+      <span class="eyebrow eyebrow--onDark">Skill Impact</span>
+      <h2>How our proven engineering methodology guarantees quality and operational excellence</h2>
+    </div>
+
+    <div class="stat-grid reveal">
+      <div class="stat">
+        <div class="stat__num"><span data-count="25" data-suffix="+">25+</span></div>
+        <h3>Years of Proven Experience</h3>
+        <ul>
+          <li>Delivering quality projects across Malaysia</li>
+          <li>High-rise, hospitality and retail specialists</li>
+          <li>Long-standing technical leadership team</li>
+        </ul>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="300" data-suffix="+">300+</span></div>
+        <h3>Projects Completed</h3>
+        <ul>
+          <li>Warehousing, data centres and banking floors</li>
+          <li>Live-environment works without shutdowns</li>
+          <li>Repeat appointments from blue-chip clients</li>
+        </ul>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="100" data-suffix="%">100%</span></div>
+        <h3>Registered &amp; Compliant</h3>
+        <ul>
+          <li>CIDB registered contractor</li>
+          <li>Suruhanjaya Tenaga registered electrical contractor</li>
+          <li>Full authority submission handled in-house</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ faq -->
+<section class="faq-wrap">
+  <div class="faq-wrap__bg">
+    <img src="assets/img/svc-fire-pipes.jpg" alt="Fire fighting pipework and valve set inside a plant room" loading="lazy">
+  </div>
+  <div class="container">
+    <div class="faq-card reveal">
+      <span class="eyebrow">Frequently Asked Questions</span>
+      <h2>Finding the right answers to support your project</h2>
+
+      <div class="faq">
+        <div class="faq__item is-open">
+          <h3><button class="faq__q" type="button" aria-expanded="true">
+            What engineering disciplines does Hefesto cover?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          </button></h3>
+          <div class="faq__a"><div><p>We cover electrical engineering, ELV and telecommunication, mechanical engineering, energy efficiency and sustainable construction, and office fit-out and renovation — as separate packages or as a single turnkey scope.</p></div></div>
+        </div>
+
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false">
+            Are you registered with CIDB and Suruhanjaya Tenaga?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          </button></h3>
+          <div class="faq__a"><div><p>Yes. Hefesto Sdn. Bhd. is a registered contractor with both CIDB and Suruhanjaya Tenaga (Energy Commission), and is also a registered Tenaga Nasional contractor. Our certificates are shown on the About Us page.</p></div></div>
+        </div>
+
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false">
+            Do you handle authority submissions and approvals?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          </button></h3>
+          <div class="faq__a"><div><p>We do. Our technical team manages hassle-free authority liaison for applications, so approvals run in parallel with construction instead of holding up your handover date.</p></div></div>
+        </div>
+
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false">
+            Can you work in occupied buildings?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          </button></h3>
+          <div class="faq__a"><div><p>Yes. Much of our work is in live high-rise buildings, hotels, malls and banking floors. We plan staged shutdowns, out-of-hours works and temporary supplies so operations continue while we build.</p></div></div>
+        </div>
+
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false">
+            Do you install EV chargers and solar systems?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          </button></h3>
+          <div class="faq__a"><div><p>Yes — we deliver EPCC packages for EV chargers and photovoltaic solar generating systems for commercial and industrial clients, including the incoming supply, protection and metering works.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ contact -->
+<section class="section">
+  <div class="container contact-split">
+    <div class="reveal">
+      <span class="eyebrow">Book a Service</span>
+      <h2>Partner with our specialists to develop engineering solutions</h2>
+      <p style="margin-top:16px">
+        Tell us about your building, your programme and the systems you need. We'll come back with a
+        scope, a realistic sequence and a price you can build a budget around.
+      </p>
+
+      <p style="margin-top:28px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;font-size:.78rem;color:var(--ink-2)">Let us have the opportunity to help you</p>
+      <a class="contact-phone" href="tel:+601162643833">011-6264 3833</a>
+
+      <ul class="contact-list">
+        <li>
+          <span class="contact-list__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
+          <div><strong>Email</strong><a href="mailto:hefestosdnbhd@gmail.com">hefestosdnbhd@gmail.com</a></div>
+        </li>
+        <li>
+          <span class="contact-list__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <div><strong>Registered Address</strong><span>46-2, Jalan Putra Impiana 1, Taman Putra Impiana,<br>47100 Puchong, Selangor, Malaysia</span></div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="form-card reveal">
+      <h3>We look forward to your message</h3>
+      <form data-enquiry novalidate>
+        <div class="field">
+          <label for="h-name">Full Name</label>
+          <input id="h-name" name="name" type="text" placeholder="e.g. Michel Daniel" required>
+        </div>
+        <div class="field">
+          <label for="h-phone">Phone Number</label>
+          <input id="h-phone" name="phone" type="tel" placeholder="+60 12 345 6789" required>
+        </div>
+        <div class="field">
+          <label for="h-email">Email Address</label>
+          <input id="h-email" name="email" type="email" placeholder="info@example.com" required>
+        </div>
+        <div class="field">
+          <label for="h-service">Service Required</label>
+          <select id="h-service" name="service">
+            <option>Electrical Engineering</option>
+            <option>ELV &amp; Telecommunication</option>
+            <option>Mechanical Engineering</option>
+            <option>Energy Efficiency &amp; Sustainable Construction</option>
+            <option>Office Fit-Out &amp; Renovation</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="h-message">Your Message</label>
+          <textarea id="h-message" name="message" placeholder="Write your message here..."></textarea>
+        </div>
+        <button class="btn btn--primary" type="submit">Send Message <span class="arw" aria-hidden="true">↗</span></button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
 </main>
 
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-        <p>A small studio designing and building websites that launch businesses into orbit.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Twitter">𝕏</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="Dribbble">●</a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="services.html">Web Design</a></li>
-          <li><a href="services.html">Development</a></li>
-          <li><a href="services.html">E-Commerce</a></li>
-          <li><a href="services.html">SEO & Growth</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Stay updated</h4>
-        <p style="font-size:14px;margin-bottom:12px;">Occasional tips on web design and growth. No spam.</p>
-        <form class="newsletter">
-          <input type="email" placeholder="you@email.com" required>
-          <button type="submit" class="btn btn-primary btn-sm">Join</button>
-        </form>
+<!-- ============================================================= footer -->
+<footer class="footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <img src="assets/img/logo-hefesto.png" alt="Hefesto Sdn. Bhd.">
+      <p>Full-service electrical, telecommunication, fit-out and mechanical engineering contractor, delivering turnkey solutions across Malaysia.</p>
+      <div class="footer__socials">
+        <a href="mailto:hefestosdnbhd@gmail.com" aria-label="Email Hefesto">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+        </a>
+        <a href="tel:+601162643833" aria-label="Call Hefesto">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        </a>
+        <a href="https://www.hefesto.my" aria-label="Hefesto website">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+        </a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Liftoff Studio. All rights reserved.</span>
-      <span>Made with ❤ for ambitious businesses.</span>
+
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html#electrical">Electrical Engineering</a></li>
+        <li><a href="services.html#elv">ELV &amp; Telecommunication</a></li>
+        <li><a href="services.html#mechanical">Mechanical Engineering</a></li>
+        <li><a href="services.html#energy">Energy Efficiency</a></li>
+        <li><a href="services.html#fitout">Office Fit-Out &amp; Renovation</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Get In Touch</h4>
+      <ul>
+        <li><a href="tel:+60380603833">03-8060 3833</a></li>
+        <li><a href="tel:+601162643833">011-6264 3833</a></li>
+        <li><a href="mailto:hefestosdnbhd@gmail.com">hefestosdnbhd@gmail.com</a></li>
+        <li>46-2, Jalan Putra Impiana 1,<br>Taman Putra Impiana, 47100 Puchong,<br>Selangor, Malaysia</li>
+      </ul>
     </div>
   </div>
+
+  <div class="container footer__bottom">
+    <span>&copy; <span data-year>2026</span> Hefesto Sdn. Bhd. All rights reserved.</span>
+    <span>CIDB &amp; Suruhanjaya Tenaga Registered Contractor</span>
+  </div>
 </footer>
+
+<button class="totop" type="button" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-7 7 7-7 7 7"/></svg>
+</button>
 
 <script src="assets/js/main.js"></script>
 </body>

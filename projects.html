@@ -1,150 +1,465 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Projects — Liftoff</title>
-<meta name="description" content="A selection of websites Liftoff has designed and built for businesses, SaaS startups and e-commerce brands.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — Project Reference | Hefesto Sdn. Bhd.</title>
+<meta name="description" content="Project reference for Hefesto Sdn. Bhd. — Daiso, F&amp;N, AIA Shared Services, Airbus Helicopters, Kenanga, RBC, Bridge Data Centers, PureCircle, Atom, Pengerang Rapid and Proton City.">
+<link rel="icon" href="assets/img/logo-hefesto.png">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<header class="site-header">
-  <nav class="nav">
-    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <div class="nav-cta">
-      <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
+<!-- ============================================================ topbar -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <div class="topbar__group">
+      <a class="topbar__item" href="tel:+601162643833">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        011-6264 3833
+      </a>
+      <a class="topbar__item topbar__hideSm" href="mailto:hefestosdnbhd@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+        hefestosdnbhd@gmail.com
+      </a>
     </div>
-  </nav>
+    <div class="topbar__group">
+      <span class="topbar__item topbar__hideSm">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        Mon–Fri 9.00am – 6.00pm
+      </span>
+      <span class="topbar__sep topbar__hideSm"></span>
+      <span class="topbar__item">POWER · PROCESS · ICT · ELV · ENERGY</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ header -->
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="index.html" aria-label="Hefesto Sdn. Bhd. home">
+      <img src="assets/img/logo-hefesto.png" alt="Hefesto Sdn. Bhd.">
+      <span class="brand__sub">Engineering<br>Your Future</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+        <li class="nav__item"><a class="nav__link" href="about.html">About Us</a></li>
+        <li class="nav__item"><a class="nav__link" href="services.html">Services</a></li>
+        <li class="nav__item is-active"><a class="nav__link" href="projects.html">Projects</a></li>
+        <li class="nav__item"><a class="nav__link" href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <a class="btn btn--primary header__cta" href="contact.html">
+        Get In Touch <span class="arw" aria-hidden="true">↗</span>
+      </a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobilenav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobilenav container" id="mobilenav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li class="is-active"><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <a class="btn btn--primary" href="contact.html">Get In Touch <span class="arw" aria-hidden="true">↗</span></a>
+  </div>
 </header>
 
 <main>
-  <section class="page-hero container">
-    <span class="eyebrow">Our work</span>
-    <h1>Websites we've launched for ambitious teams</h1>
-    <p>A look at recent projects across e-commerce, SaaS, and local business.</p>
-  </section>
-
-  <section class="section-tight">
-    <div class="container">
-      <div class="filter-bar reveal">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="business">Business</button>
-        <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
-        <button class="filter-btn" data-filter="saas">SaaS</button>
-        <button class="filter-btn" data-filter="portfolio">Portfolio</button>
-      </div>
-
-      <div class="grid-3">
-        <div class="project-card reveal" data-category="ecommerce">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#ffe1c4,#ff9a6c);"><span>E-Commerce</span></div>
-          <div class="project-body"><h3>Northwind Roasters</h3><p>Coffee subscription storefront that grew online orders by 3x.</p></div>
-        </div>
-        <div class="project-card reveal" data-category="saas">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#cdeaff,#8ec5ff);"><span>SaaS</span></div>
-          <div class="project-body"><h3>Pulse Analytics</h3><p>A clean marketing site and docs hub for a data startup.</p></div>
-        </div>
-        <div class="project-card reveal" data-category="business">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#d9f7e8,#7fe0b3);"><span>Business</span></div>
-          <div class="project-body"><h3>Harbor & Co. Law</h3><p>A trustworthy, modern site for a boutique law firm.</p></div>
-        </div>
-        <div class="project-card reveal" data-category="portfolio">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#f0abfc,#c4b5fd);"><span>Portfolio</span></div>
-          <div class="project-body"><h3>Nadia Cruz Studio</h3><p>A minimal portfolio site for a freelance photographer.</p></div>
-        </div>
-        <div class="project-card reveal" data-category="ecommerce">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#ffd6e7,#ff8fb3);"><span>E-Commerce</span></div>
-          <div class="project-body"><h3>Marlowe Skincare</h3><p>A vibrant DTC store with a custom subscription flow.</p></div>
-        </div>
-        <div class="project-card reveal" data-category="business">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#fef3c7,#fcd34d);"><span>Business</span></div>
-          <div class="project-body"><h3>Alder Home Services</h3><p>A local-service site with booking built in.</p></div>
-        </div>
-        <div class="project-card reveal" data-category="saas">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#e0e7ff,#a5b4fc);"><span>SaaS</span></div>
-          <div class="project-body"><h3>Fleet OS</h3><p>A dark, technical marketing site for a logistics platform.</p></div>
-        </div>
-        <div class="project-card reveal" data-category="portfolio">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#ccfbf1,#5eead4);"><span>Portfolio</span></div>
-          <div class="project-body"><h3>Owen Marsh Architecture</h3><p>A visual-first site showcasing a decade of projects.</p></div>
-        </div>
-        <div class="project-card reveal" data-category="business">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#e2e8f0,#94a3b8);"><span>Business</span></div>
-          <div class="project-body"><h3>Solace Wellness Clinic</h3><p>A calm, accessible site with online appointment requests.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="cta-banner reveal">
-        <h2>Like what you see?</h2>
-        <p>Let's talk about what a Liftoff site could look like for your business.</p>
-        <div class="cta-actions">
-          <a href="contact.html" class="btn btn-primary">Start a Project →</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer">
+<section class="pagehero">
+  <div class="pagehero__bg"><img src="assets/img/proj-daiso.jpg" alt="Aerial view of the Daiso Global Distribution Centre warehouse in Port Klang" fetchpriority="high"></div>
   <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-        <p>A small studio designing and building websites that launch businesses into orbit.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Twitter">𝕏</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="Dribbble">●</a>
+    <span class="eyebrow eyebrow--onDark">Our Works</span>
+    <h1>Project reference</h1>
+    <p class="lead">A selection of the buildings, plants and facilities we have wired, cooled, connected and commissioned for clients across Malaysia.</p>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Projects</span>
+    </nav>
+  </div>
+</section>
+
+<!-- ========================================================== featured -->
+<section class="section">
+  <div class="container">
+    <div class="featured reveal">
+      <div class="featured__media">
+        <img src="assets/img/proj-proton-ev.jpg" alt="EV charging infrastructure installed at Proton City, Tanjung Malim" loading="lazy">
+      </div>
+      <div class="featured__body">
+        <div class="featured__index">01</div>
+        <span class="eyebrow eyebrow--onDark">Featured Project</span>
+        <h2>Proton City EV charging infrastructure</h2>
+        <p style="margin-top:14px">
+          A complete EPCC package for EV charger infrastructure at Tanjung Malim &mdash; incoming
+          supply and protection, civil and ducting works for the charger bays, installation,
+          energisation and commissioning, with authority liaison handled in-house.
+        </p>
+        <div style="margin-top:26px">
+          <a class="btn btn--primary" href="contact.html">Discuss A Similar Project <span class="arw" aria-hidden="true">&#8599;</span></a>
         </div>
       </div>
-      <div class="footer-col">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="services.html">Web Design</a></li>
-          <li><a href="services.html">Development</a></li>
-          <li><a href="services.html">E-Commerce</a></li>
-          <li><a href="services.html">SEO & Growth</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Stay updated</h4>
-        <p style="font-size:14px;margin-bottom:12px;">Occasional tips on web design and growth. No spam.</p>
-        <form class="newsletter">
-          <input type="email" placeholder="you@email.com" required>
-          <button type="submit" class="btn btn-primary btn-sm">Join</button>
-        </form>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Liftoff Studio. All rights reserved.</span>
-      <span>Made with ❤ for ambitious businesses.</span>
     </div>
   </div>
+</section>
+
+<!-- ============================================================= grid -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Project Reference</span>
+      <h2>Twelve projects, five disciplines</h2>
+    </div>
+
+    <div class="filters">
+      <button class="filter is-active" type="button" data-filter="all">All Projects</button>
+      <button class="filter" type="button" data-filter="industrial">Industrial</button>
+      <button class="filter" type="button" data-filter="offices">Offices</button>
+      <button class="filter" type="button" data-filter="infrastructure">Infrastructure</button>
+      <button class="filter" type="button" data-filter="energy">Energy</button>
+    </div>
+
+    <div class="proj-grid">
+      <article class="proj reveal" data-category="industrial">
+        <div class="proj__media">
+          <img src="assets/img/proj-daiso.jpg" alt="Daiso Global Distribution Centre warehouse in Port Klang" loading="lazy">
+          <span class="proj__tag">Industrial</span>
+          <img class="proj__logo" src="assets/img/client-daiso.png" alt="Daiso Japan" loading="lazy">
+        </div>
+        <div class="proj__body">
+          <h3>Daiso Global Distribution Centre Warehouse</h3>
+          <span class="proj__loc">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Port Klang, Selangor
+          </span>
+          <p class="proj__scope">Electrical, telephone services and ELV system for a national distribution warehouse.</p>
+          <div class="proj__chips"><span class="chip">Electrical</span><span class="chip">Telephone</span><span class="chip">ELV</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-category="industrial">
+        <div class="proj__media">
+          <img src="assets/img/proj-fn.jpg" alt="F&amp;N automated storage and retrieval warehouse in Shah Alam" loading="lazy">
+          <span class="proj__tag">Industrial</span>
+          <img class="proj__logo" src="assets/img/client-fn.png" alt="F&amp;N" loading="lazy">
+        </div>
+        <div class="proj__body">
+          <h3>F&amp;N ASRS Warehouse</h3>
+          <span class="proj__loc">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Shah Alam, Selangor
+          </span>
+          <p class="proj__scope">Electrical, telephone services, machine wiring and ELV system for an automated storage and retrieval facility.</p>
+          <div class="proj__chips"><span class="chip">Electrical</span><span class="chip">Machine Wiring</span><span class="chip">ELV</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-category="offices">
+        <div class="proj__media">
+          <img src="assets/img/proj-aia.jpg" alt="AIA Shared Services tower in Cyberjaya" loading="lazy">
+          <span class="proj__tag">Offices</span>
+          <img class="proj__logo" src="assets/img/client-aia.png" alt="AIA Shared Services" loading="lazy">
+        </div>
+        <div class="proj__body">
+          <h3>AIA Shared Services</h3>
+          <span class="proj__loc">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Cyberjaya, Selangor
+          </span>
+          <p class="proj__scope">Electrical works with network IT and structured cabling for a regional shared services centre.</p>
+          <div class="proj__chips"><span class="chip">Electrical</span><span class="chip">Network IT</span><span class="chip">Structured Cabling</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-category="industrial">
+        <div class="proj__media">
+          <img src="assets/img/proj-kwenghong.jpg" alt="Kweng Hong Packaging Industry factory in Ijok" loading="lazy">
+          <span class="proj__tag">Industrial</span>
+          <img class="proj__logo" src="assets/img/client-kwenghong.png" alt="Kweng Hong Packaging Industry" loading="lazy">
+        </div>
+        <div class="proj__body">
+          <h3>Kweng Hong Packaging Industry Sdn Bhd</h3>
+          <span class="proj__loc">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Ijok, Selangor
+          </span>
+          <p class="proj__scope">Electrical, telephone services, plumbing, fire fighting and ELV system across the packaging plant.</p>
+          <div class="proj__chips"><span class="chip">Electrical</span><span class="chip">Plumbing</span><span class="chip">Fire Fighting</span><span class="chip">ELV</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-category="industrial">
+        <div class="proj__media">
+          <img src="assets/img/proj-airbus.jpg" alt="Airbus Helicopters Malaysia facility in Subang" loading="lazy">
+          <span class="proj__tag">Industrial</span>
+          <img class="proj__logo" src="assets/img/client-airbus.png" alt="Airbus Helicopters" loading="lazy">
+        </div>
+        <div class="proj__body">
+          <h3>Airbus Helicopters Malaysia Sdn Bhd</h3>
+          <span class="proj__loc">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Subang, Selangor
+          </span>
+          <p class="proj__scope">Electrical works with network IT and structured cabling system for an aerospace maintenance facility.</p>
+          <div class="proj__chips"><span class="chip">Electrical</span><span class="chip">Network IT</span><span class="chip">Structured Cabling</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-category="offices">
+        <div class="proj__media">
+          <img src="assets/img/proj-kenanga.jpg" alt="Kenanga Investment Bank building in Kuala Lumpur" loading="lazy">
+          <span class="proj__tag">Offices</span>
+          <img class="proj__logo" src="assets/img/client-kenanga.png" alt="Kenanga Investment Bank" loading="lazy">
+        </div>
+        <div class="proj__body">
+          <h3>Kenanga Investment Bank Berhad</h3>
+          <span class="proj__loc">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Kuala Lumpur
+          </span>
+          <p class="proj__scope">Renovation works with electrical and air conditioning services for a live investment banking floor.</p>
+          <div class="proj__chips"><span class="chip">Renovation</span><span class="chip">Electrical</span><span class="chip">Air Cond</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-category="offices">
+        <div class="proj__media">
+          <img src="assets/img/proj-rbc.jpg" alt="Royal Bank of Canada office entrance in Cyberjaya" loading="lazy">
+          <span class="proj__tag">Offices</span>
+          <img class="proj__logo" src="assets/img/client-rbc.png" alt="Royal Bank of Canada" loading="lazy">
+        </div>
+        <div class="proj__body">
+          <h3>Royal Bank of Canada (Malaysia)</h3>
+          <span class="proj__loc">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Cyberjaya, Selangor
+          </span>
+          <p class="proj__scope">Electrical and UPS installation supporting critical banking operations.</p>
+          <div class="proj__chips"><span class="chip">Electrical</span><span class="chip">UPS</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-category="infrastructure">
+        <div class="proj__media">
+          <img src="assets/img/proj-bdc.jpg" alt="Bridge Data Centers MY01 campus in Cyberjaya" loading="lazy">
+          <span class="proj__tag">Infrastructure</span>
+          <img class="proj__logo" src="assets/img/client-bdc.png" alt="Bridge Data Centers" loading="lazy">
+        </div>
+        <div class="proj__body">
+          <h3>Bridge Data Centers Malaysia Sdn. Bhd. MY01</h3>
+          <span class="proj__loc">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Cyberjaya, Selangor
+          </span>
+          <p class="proj__scope">Electrical and UPS works for a hyperscale data centre campus.</p>
+          <div class="proj__chips"><span class="chip">Electrical</span><span class="chip">UPS</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-category="industrial">
+        <div class="proj__media">
+          <img src="assets/img/proj-purecircle.jpg" alt="Purecircle processing plant at Bandar Enstek" loading="lazy">
+          <span class="proj__tag">Industrial</span>
+          <img class="proj__logo" src="assets/img/client-purecircle.png" alt="PureCircle" loading="lazy">
+        </div>
+        <div class="proj__body">
+          <h3>Purecircle Sdn. Bhd.</h3>
+          <span class="proj__loc">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Bandar Enstek, Negeri Sembilan
+          </span>
+          <p class="proj__scope">Electrical works throughout a stevia processing and production plant.</p>
+          <div class="proj__chips"><span class="chip">Electrical</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-category="industrial">
+        <div class="proj__media">
+          <img src="assets/img/proj-atom.jpg" alt="Atom Corporation factory in Semenyih" loading="lazy">
+          <span class="proj__tag">Industrial</span>
+          <img class="proj__logo" src="assets/img/client-atom.png" alt="Atom Corporation" loading="lazy">
+        </div>
+        <div class="proj__body">
+          <h3>Atom Corporation Sdn Bhd</h3>
+          <span class="proj__loc">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Semenyih, Selangor
+          </span>
+          <p class="proj__scope">Electrical works and machine wiring for a manufacturing facility.</p>
+          <div class="proj__chips"><span class="chip">Electrical</span><span class="chip">Machine Wiring</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-category="infrastructure">
+        <div class="proj__media">
+          <img src="assets/img/proj-pengerang.jpg" alt="Pengerang Rapid petrochemical complex at night" loading="lazy">
+          <span class="proj__tag">Infrastructure</span>
+        </div>
+        <div class="proj__body">
+          <h3>Pengerang Rapid, Package 14</h3>
+          <span class="proj__loc">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Pengerang, Johor
+          </span>
+          <p class="proj__scope">Electrical works delivered as part of Package 14 on the Pengerang Integrated Complex.</p>
+          <div class="proj__chips"><span class="chip">Electrical</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-category="energy">
+        <div class="proj__media">
+          <img src="assets/img/proj-proton-ev2.jpg" alt="DC fast EV chargers installed at Proton City, Tanjung Malim" loading="lazy">
+          <span class="proj__tag">Energy</span>
+          <img class="proj__logo" src="assets/img/client-proton.png" alt="Proton" loading="lazy">
+        </div>
+        <div class="proj__body">
+          <h3>Proton City EV Charging Infrastructure</h3>
+          <span class="proj__loc">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Tanjung Malim, Perak
+          </span>
+          <p class="proj__scope">EPCC delivery for EV charger infrastructure, including supply, civil works and commissioning.</p>
+          <div class="proj__chips"><span class="chip">EPCC</span><span class="chip">EV Charger</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================== clients -->
+<section class="section section--wash section--tight">
+  <div class="container">
+    <p class="trustbar__label">Clients we have delivered for</p>
+    <div class="trustbar__track">
+      <img src="assets/img/client-daiso.png" alt="Daiso Japan" loading="lazy">
+      <img src="assets/img/client-fn.png" alt="F&amp;N" loading="lazy">
+      <img src="assets/img/client-aia.png" alt="AIA Shared Services" loading="lazy">
+      <img src="assets/img/client-airbus.png" alt="Airbus Helicopters" loading="lazy">
+      <img src="assets/img/client-rbc.png" alt="Royal Bank of Canada" loading="lazy">
+      <img src="assets/img/client-kenanga.png" alt="Kenanga Investment Bank" loading="lazy">
+      <img src="assets/img/client-bdc.png" alt="Bridge Data Centers" loading="lazy">
+      <img src="assets/img/client-purecircle.png" alt="PureCircle" loading="lazy">
+      <img src="assets/img/client-atom.png" alt="Atom Corporation" loading="lazy">
+      <img src="assets/img/client-proton.png" alt="Proton" loading="lazy">
+      <img src="assets/img/client-kwenghong.png" alt="Kweng Hong Packaging Industry" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ stats -->
+<section class="section dark">
+  <div class="container">
+    <div class="section-head reveal" style="margin-bottom:44px">
+      <span class="eyebrow eyebrow--onDark">Track Record</span>
+      <h2>Delivered across Malaysia, sector after sector</h2>
+    </div>
+    <div class="stat-grid reveal">
+      <div class="stat">
+        <div class="stat__num"><span data-count="300" data-suffix="+">300+</span></div>
+        <h3>Projects Completed</h3>
+        <ul><li>Warehousing and distribution centres</li><li>Data centres and banking floors</li><li>Manufacturing and process plants</li></ul>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="25" data-suffix="+">25+</span></div>
+        <h3>Years in Operation</h3>
+        <ul><li>Established technical leadership</li><li>Repeat clients across sectors</li><li>Nationwide delivery capability</li></ul>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="5">5</span></div>
+        <h3>Engineering Disciplines</h3>
+        <ul><li>Electrical and ELV</li><li>Mechanical and fire systems</li><li>Energy and fit-out</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="band__bg"><img src="assets/img/svc-fire-pipes.jpg" alt="Fire fighting pipework and valves installed in a plant room" loading="lazy"></div>
+  <div class="container band__inner">
+    <span class="eyebrow eyebrow--onDark">Next Step</span>
+    <h2>Your project could be next on this list</h2>
+    <p>Send us your drawings or a short brief and we will come back with a scope, a sequence and a price.</p>
+    <a class="pill-cta" href="contact.html">
+      Request A Quotation
+      <span class="pill-cta__dot" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+      </span>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================= footer -->
+<footer class="footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <img src="assets/img/logo-hefesto.png" alt="Hefesto Sdn. Bhd.">
+      <p>Full-service electrical, telecommunication, fit-out and mechanical engineering contractor, delivering turnkey solutions across Malaysia.</p>
+      <div class="footer__socials">
+        <a href="mailto:hefestosdnbhd@gmail.com" aria-label="Email Hefesto">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+        </a>
+        <a href="tel:+601162643833" aria-label="Call Hefesto">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        </a>
+        <a href="https://www.hefesto.my" aria-label="Hefesto website">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html#electrical">Electrical Engineering</a></li>
+        <li><a href="services.html#elv">ELV &amp; Telecommunication</a></li>
+        <li><a href="services.html#mechanical">Mechanical Engineering</a></li>
+        <li><a href="services.html#energy">Energy Efficiency</a></li>
+        <li><a href="services.html#fitout">Office Fit-Out &amp; Renovation</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Get In Touch</h4>
+      <ul>
+        <li><a href="tel:+60380603833">03-8060 3833</a></li>
+        <li><a href="tel:+601162643833">011-6264 3833</a></li>
+        <li><a href="mailto:hefestosdnbhd@gmail.com">hefestosdnbhd@gmail.com</a></li>
+        <li>46-2, Jalan Putra Impiana 1,<br>Taman Putra Impiana, 47100 Puchong,<br>Selangor, Malaysia</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <span>&copy; <span data-year>2026</span> Hefesto Sdn. Bhd. All rights reserved.</span>
+    <span>CIDB &amp; Suruhanjaya Tenaga Registered Contractor</span>
+  </div>
 </footer>
+
+<button class="totop" type="button" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-7 7 7-7 7 7"/></svg>
+</button>
 
 <script src="assets/js/main.js"></script>
 </body>

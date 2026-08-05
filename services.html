@@ -1,240 +1,335 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Services & Pricing — Liftoff</title>
-<meta name="description" content="Website design, development, e-commerce, SEO and care plans. Transparent pricing, fixed timelines.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services — Electrical, ELV, Mechanical, Energy &amp; Fit-Out | Hefesto Sdn. Bhd.</title>
+<meta name="description" content="Electrical engineering, ELV and telecommunication, mechanical engineering, EV charger and solar EPCC, and office fit-out and renovation delivered turnkey by Hefesto Sdn. Bhd.">
+<link rel="icon" href="assets/img/logo-hefesto.png">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<header class="site-header">
-  <nav class="nav">
-    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <div class="nav-cta">
-      <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
+<!-- ============================================================ topbar -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <div class="topbar__group">
+      <a class="topbar__item" href="tel:+601162643833">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        011-6264 3833
+      </a>
+      <a class="topbar__item topbar__hideSm" href="mailto:hefestosdnbhd@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+        hefestosdnbhd@gmail.com
+      </a>
     </div>
-  </nav>
+    <div class="topbar__group">
+      <span class="topbar__item topbar__hideSm">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        Mon–Fri 9.00am – 6.00pm
+      </span>
+      <span class="topbar__sep topbar__hideSm"></span>
+      <span class="topbar__item">POWER · PROCESS · ICT · ELV · ENERGY</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ header -->
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="index.html" aria-label="Hefesto Sdn. Bhd. home">
+      <img src="assets/img/logo-hefesto.png" alt="Hefesto Sdn. Bhd.">
+      <span class="brand__sub">Engineering<br>Your Future</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+        <li class="nav__item"><a class="nav__link" href="about.html">About Us</a></li>
+        <li class="nav__item is-active"><a class="nav__link" href="services.html">Services</a></li>
+        <li class="nav__item"><a class="nav__link" href="projects.html">Projects</a></li>
+        <li class="nav__item"><a class="nav__link" href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <a class="btn btn--primary header__cta" href="contact.html">
+        Get In Touch <span class="arw" aria-hidden="true">↗</span>
+      </a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobilenav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobilenav container" id="mobilenav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li class="is-active"><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <a class="btn btn--primary" href="contact.html">Get In Touch <span class="arw" aria-hidden="true">↗</span></a>
+  </div>
 </header>
 
 <main>
-  <section class="page-hero container">
-    <span class="eyebrow">Services</span>
-    <h1>Everything you need to get online and grow</h1>
-    <p>Pick a single service or a full build — every project comes with fixed pricing and a clear timeline.</p>
-  </section>
-
-  <section class="section-tight">
-    <div class="container">
-      <div class="service-row reveal">
-        <div class="card-icon">🎨</div>
-        <div>
-          <h3>Website Design</h3>
-          <p>Custom, on-brand visual design for every page of your site — no generic templates.</p>
-          <ul class="service-includes">
-            <li>Custom UI design</li><li>Mobile-first layouts</li><li>Brand style guide</li><li>Up to 2 revision rounds</li>
-          </ul>
-        </div>
-      </div>
-      <div class="service-row reveal">
-        <div class="card-icon">💻</div>
-        <div>
-          <h3>Website Development</h3>
-          <p>Clean, fast, responsive builds using modern frameworks and best practices.</p>
-          <ul class="service-includes">
-            <li>Responsive build</li><li>SEO-friendly markup</li><li>CMS integration</li><li>Performance tuning</li>
-          </ul>
-        </div>
-      </div>
-      <div class="service-row reveal">
-        <div class="card-icon">🛒</div>
-        <div>
-          <h3>E-Commerce Stores</h3>
-          <p>Online stores designed to convert, from product pages to checkout.</p>
-          <ul class="service-includes">
-            <li>Product catalog setup</li><li>Secure checkout</li><li>Inventory & shipping config</li><li>Payment integration</li>
-          </ul>
-        </div>
-      </div>
-      <div class="service-row reveal">
-        <div class="card-icon">🔄</div>
-        <div>
-          <h3>Website Redesign</h3>
-          <p>Give your existing site a modern, faster, better-converting overhaul.</p>
-          <ul class="service-includes">
-            <li>UX audit</li><li>Visual refresh</li><li>Content migration</li><li>Speed optimization</li>
-          </ul>
-        </div>
-      </div>
-      <div class="service-row reveal">
-        <div class="card-icon">📈</div>
-        <div>
-          <h3>SEO & Content</h3>
-          <p>On-page SEO and copywriting so customers can actually find you.</p>
-          <ul class="service-includes">
-            <li>Keyword research</li><li>On-page SEO</li><li>Copywriting</li><li>Analytics setup</li>
-          </ul>
-        </div>
-      </div>
-      <div class="service-row reveal">
-        <div class="card-icon">🛡️</div>
-        <div>
-          <h3>Care Plans & Maintenance</h3>
-          <p>Ongoing updates, monitoring and small edits so your site stays fast and secure.</p>
-          <ul class="service-includes">
-            <li>Uptime monitoring</li><li>Monthly updates</li><li>Backups</li><li>Priority support</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="background:var(--bg-soft);">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Pricing</span>
-        <h2>Simple, transparent packages</h2>
-        <p>Every plan includes strategy, design, development and a full launch checklist.</p>
-      </div>
-      <div class="pricing-grid">
-        <div class="price-card reveal">
-          <h3>Launch</h3>
-          <p>A polished single-page site to get you online fast.</p>
-          <div class="price">$900<span>/one-time</span></div>
-          <ul>
-            <li>1-page custom site</li>
-            <li>Mobile responsive</li>
-            <li>Contact form</li>
-            <li>7-day delivery</li>
-          </ul>
-          <a href="contact.html" class="btn btn-outline btn-block">Get started</a>
-        </div>
-        <div class="price-card featured reveal">
-          <span class="tag">Most popular</span>
-          <h3>Orbit</h3>
-          <p>A full multi-page website for growing businesses.</p>
-          <div class="price">$2,400<span>/one-time</span></div>
-          <ul>
-            <li>Up to 5 pages</li>
-            <li>Custom design system</li>
-            <li>Basic SEO setup</li>
-            <li>14-day delivery</li>
-          </ul>
-          <a href="contact.html" class="btn btn-primary btn-block">Get started</a>
-        </div>
-        <div class="price-card reveal">
-          <h3>Galaxy</h3>
-          <p>E-commerce or a fully custom, complex build.</p>
-          <div class="price">From $4,800<span>/one-time</span></div>
-          <ul>
-            <li>Unlimited pages</li>
-            <li>E-commerce / integrations</li>
-            <li>Advanced SEO & content</li>
-            <li>Dedicated project lead</li>
-          </ul>
-          <a href="contact.html" class="btn btn-outline btn-block">Get started</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container" style="max-width:760px;">
-      <div class="section-head reveal">
-        <span class="eyebrow">FAQ</span>
-        <h2>Common questions</h2>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item reveal">
-          <div class="faq-q">How long does a project take? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Most single-page sites launch in about a week; full multi-page sites typically take 2–4 weeks depending on scope.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">Do you write the content too? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Yes — copywriting can be added to any package, or you can supply your own content.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">What if I need changes after launch? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Every project includes a 30-day support window, and our Care Plan covers ongoing updates after that.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">Do you offer payment plans? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Yes, most projects are split 50% upfront and 50% at launch. Larger builds can be split further.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="cta-banner reveal">
-        <h2>Not sure which plan fits?</h2>
-        <p>Tell us about your business and we'll recommend the right package.</p>
-        <div class="cta-actions">
-          <a href="contact.html" class="btn btn-primary">Talk to us →</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer">
+<section class="pagehero">
+  <div class="pagehero__bg"><img src="assets/img/svc-mech-pumps.jpg" alt="Chilled water pumps and valve manifold installed by Hefesto" fetchpriority="high"></div>
   <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-        <p>A small studio designing and building websites that launch businesses into orbit.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Twitter">𝕏</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="Dribbble">●</a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="services.html">Web Design</a></li>
-          <li><a href="services.html">Development</a></li>
-          <li><a href="services.html">E-Commerce</a></li>
-          <li><a href="services.html">SEO & Growth</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Stay updated</h4>
-        <p style="font-size:14px;margin-bottom:12px;">Occasional tips on web design and growth. No spam.</p>
-        <form class="newsletter">
-          <input type="email" placeholder="you@email.com" required>
-          <button type="submit" class="btn btn-primary btn-sm">Join</button>
-        </form>
-      </div>
+    <span class="eyebrow eyebrow--onDark">Our Services</span>
+    <h1>Shaping spaces, powering operations</h1>
+    <p class="lead">Five engineering disciplines delivered as standalone packages or as one turnkey scope — designed, installed, tested and commissioned by a single accountable contractor.</p>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Services</span>
+    </nav>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+<article class="svc-detail reveal" id="electrical">
+    <div class="svc-detail__media">
+      <img src="assets/img/electrician-panel.jpg" alt="Electrician terminating cables in a live distribution board" loading="lazy">
+      <img src="assets/img/proj-purecircle.jpg" alt="Purecircle processing plant at Bandar Enstek" loading="lazy">
     </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Liftoff Studio. All rights reserved.</span>
-      <span>Made with ❤ for ambitious businesses.</span>
+    <div>
+      <span class="svc-detail__num">01</span>
+      <h2>Electrical Engineering</h2>
+      <p style="margin-top:14px">The backbone of every project we take on: incoming supply, distribution, protection and resilience, engineered to Suruhanjaya Tenaga standards and coordinated with TNB from day one.</p>
+      <ul class="svc-detail__list">
+      <li>MSB, EMSB, SSB and DB&rsquo;s switchboard</li>
+      <li>Power / FR cabling installation works</li>
+      <li>Building, compound &amp; street lighting</li>
+      <li>Power &amp; lighting points fixtures</li>
+      <li>Earthing and lightning protection systems</li>
+      <li>Power busbar ducts</li>
+      <li>Uninterruptible power supply system (UPS)</li>
+      <li>Surge suppressors</li>
+      <li>Voltage stabilizers</li>
+      <li>Power line conditioners</li>
+      <li>Photovoltaic (solar) generating systems</li>
+      <li>TNB cabling and manhole</li>
+      </ul>
+    </div>
+  </article>
+
+<article class="svc-detail svc-detail--flip reveal" id="elv">
+    <div class="svc-detail__media">
+      <img src="assets/img/proj-bdc.jpg" alt="Bridge Data Centers MY01 campus in Cyberjaya" loading="lazy">
+      <img src="assets/img/proj-aia.jpg" alt="AIA Shared Services tower in Cyberjaya" loading="lazy">
+    </div>
+    <div>
+      <span class="svc-detail__num">02</span>
+      <h2>ELV &amp; Telecommunication</h2>
+      <p style="margin-top:14px">Everything that carries a signal rather than a load — structured cabling, security, communications and building management, installed and terminated to specification and handed over fully tested.</p>
+      <ul class="svc-detail__list">
+      <li>External telephone work</li>
+      <li>SMATV system</li>
+      <li>Car park system</li>
+      <li>Card access system</li>
+      <li>Public announcement system (PA)</li>
+      <li>Closed circuit television system (CCTV)</li>
+      <li>Network IT and structured cabling system</li>
+      <li>Telephone and PABX system</li>
+      <li>Building management system (BMS)</li>
+      </ul>
+    </div>
+  </article>
+
+<article class="svc-detail reveal" id="mechanical">
+    <div class="svc-detail__media svc-detail__media--trio">
+      <img src="assets/img/svc-mech-ahu.jpg" alt="Air handling unit and condenser plant on a rooftop deck" loading="lazy">
+      <img src="assets/img/svc-mech-pumps.jpg" alt="Pump set and valve manifold in a chilled water plant room" loading="lazy">
+      <img src="assets/img/svc-fire-pipes.jpg" alt="Fire fighting pipework and control valves" loading="lazy">
+    </div>
+    <div>
+      <span class="svc-detail__num">03</span>
+      <h2>Mechanical Engineering</h2>
+      <p style="margin-top:14px">Air, water and fire. From comfort cooling through to clean rooms, smoke spill and fire fighting systems — sized, installed, balanced and commissioned as a coordinated mechanical package.</p>
+      <ul class="svc-detail__list">
+      <li>Air conditioning ducting installation</li>
+      <li>Air handling units</li>
+      <li>Variable refrigerant volume (VRV) units</li>
+      <li>Chiller &amp; pump</li>
+      <li>Chilled water systems</li>
+      <li>Air conditioning starter control wiring works</li>
+      <li>Clean room system</li>
+      <li>Cold room and refrigeration system</li>
+      <li>Humidity control system</li>
+      <li>Precision air-conditioning system</li>
+      <li>General comfort ventilation system</li>
+      <li>Pressurisation system</li>
+      <li>Process exhaust system</li>
+      <li>Smoke spill system</li>
+      <li>Kitchen hood exhaust system</li>
+      <li>Fire protection, fire fighting &amp; fire prevention</li>
+      </ul>
+    </div>
+  </article>
+
+<article class="svc-detail svc-detail--flip reveal" id="energy">
+    <div class="svc-detail__media">
+      <img src="assets/img/svc-solar-install.jpg" alt="Technician installing a rooftop photovoltaic panel" loading="lazy">
+      <img src="assets/img/svc-ev-carpark.jpg" alt="EV charging bay installed in a covered car park" loading="lazy">
+      <img src="assets/img/svc-ev-outdoor.jpg" alt="DC fast charger commissioned on an industrial site" loading="lazy">
+      <img src="assets/img/proj-proton-ev2.jpg" alt="EV charger installation at Proton City, Tanjung Malim" loading="lazy">
+    </div>
+    <div>
+      <span class="svc-detail__num">04</span>
+      <h2>Energy Efficiency &amp; Sustainable Construction</h2>
+      <p style="margin-top:14px">EPCC delivery for the systems that cut your energy bill and future-proof your site — EV charging infrastructure and photovoltaic solar generation for commercial and industrial clients, including the supply, protection and metering works behind them.</p>
+      <ul class="svc-detail__list">
+      <li>EPCC for EV charger systems &mdash; commercial &amp; industrial</li>
+      <li>EPCC for solar (photovoltaic) generating systems</li>
+      <li>Incoming supply, protection and metering works</li>
+      <li>Civil, ducting and foundation works for charger bays</li>
+      <li>Authority submission and energisation support</li>
+      <li>Testing, commissioning and operator handover</li>
+      </ul>
+    </div>
+  </article>
+
+<article class="svc-detail reveal" id="fitout">
+    <div class="svc-detail__media">
+      <img src="assets/img/svc-fitout-shell.jpg" alt="Bare office shell stripped ready for fit-out works" loading="lazy">
+      <img src="assets/img/svc-fitout-interior.jpg" alt="Completed reception fit-out with feature lighting" loading="lazy">
+    </div>
+    <div>
+      <span class="svc-detail__num">05</span>
+      <h2>Office Fit-Out &amp; Renovation</h2>
+      <p style="margin-top:14px">Shell to occupancy. We take bare floors and hand back a working office — services, finishes and specialist equipment coordinated so one team is answerable for the whole delivery.</p>
+      <ul class="svc-detail__list">
+      <li>Lighting system</li>
+      <li>Air conditioning</li>
+      <li>Wiring and power</li>
+      <li>Suspended ceiling</li>
+      <li>Raised floors</li>
+      <li>Partition works</li>
+      <li>Installation of specialised IT and AV equipment</li>
+      </ul>
+    </div>
+  </article>
+  </div>
+</section>
+
+<!-- ============================================================ process -->
+<section class="section dark">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow eyebrow--onDark">How We Work</span>
+      <h2>A delivery sequence you can plan a programme around</h2>
+    </div>
+
+    <div class="timeline reveal" style="--line:rgba(255,255,255,.12)">
+      <div class="tl"><span class="tl__k">01 &mdash; Consult</span><div><h3>Brief, survey and feasibility</h3><p>We walk the site, review the drawings and confirm what the existing supply, risers and plant can actually take.</p></div></div>
+      <div class="tl"><span class="tl__k">02 &mdash; Design</span><div><h3>Engineering and authority submission</h3><p>Systems sized and documented, then submitted to CIDB, Suruhanjaya Tenaga and TNB in parallel with procurement.</p></div></div>
+      <div class="tl"><span class="tl__k">03 &mdash; Install</span><div><h3>Coordinated site delivery</h3><p>Electrical, ELV and mechanical trades sequenced together, with staged shutdowns planned around live operations.</p></div></div>
+      <div class="tl"><span class="tl__k">04 &mdash; Commission</span><div><h3>Testing, energisation and handover</h3><p>Full testing and commissioning, authority sign-off, as-built documentation and operator training at handover.</p></div></div>
     </div>
   </div>
+</section>
+
+<!-- ========================================================= industries -->
+<section class="section section--wash">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <span class="eyebrow">Industries We Serve</span>
+      <h2>Where these services get deployed</h2>
+    </div>
+    <div class="ind-grid">
+      <div class="ind reveal"><img src="assets/img/ind-infrastructure.png" alt="" loading="lazy"><h3>Infrastructure</h3><p>Utilities, transport and public works packages.</p></div>
+      <div class="ind reveal"><img src="assets/img/ind-commercial.png" alt="" loading="lazy"><h3>Commercial</h3><p>Retail malls, showrooms and mixed-use developments.</p></div>
+      <div class="ind reveal"><img src="assets/img/ind-hospitality.png" alt="" loading="lazy"><h3>Hospitality</h3><p>Hotels and resorts, including live-environment upgrades.</p></div>
+      <div class="ind reveal"><img src="assets/img/ind-industrial.png" alt="" loading="lazy"><h3>Industrial</h3><p>Factories, warehouses and distribution centres.</p></div>
+      <div class="ind reveal"><img src="assets/img/ind-medical.png" alt="" loading="lazy"><h3>Medical</h3><p>Clinical and laboratory spaces with clean room needs.</p></div>
+      <div class="ind reveal"><img src="assets/img/ind-offices.png" alt="" loading="lazy"><h3>Offices</h3><p>Corporate HQs, banking floors and shared service centres.</p></div>
+      <div class="ind reveal"><img src="assets/img/ind-residential.png" alt="" loading="lazy"><h3>Residential</h3><p>High-rise residential and serviced apartment towers.</p></div>
+      <div class="ind reveal"><img src="assets/img/ind-misc.png" alt="" loading="lazy"><h3>Miscellaneous</h3><p>Specialist packages scoped around your requirements.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="band__bg"><img src="assets/img/hero-pengerang.jpg" alt="Pengerang Rapid petrochemical complex at night" loading="lazy"></div>
+  <div class="container band__inner">
+    <span class="eyebrow eyebrow--onDark">Next Step</span>
+    <h2>Need one contractor for the whole M&amp;E scope?</h2>
+    <p>Tell us which of these packages you need and we will scope, price and programme them together.</p>
+    <a class="pill-cta" href="contact.html">
+      Request A Quotation
+      <span class="pill-cta__dot" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+      </span>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================= footer -->
+<footer class="footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <img src="assets/img/logo-hefesto.png" alt="Hefesto Sdn. Bhd.">
+      <p>Full-service electrical, telecommunication, fit-out and mechanical engineering contractor, delivering turnkey solutions across Malaysia.</p>
+      <div class="footer__socials">
+        <a href="mailto:hefestosdnbhd@gmail.com" aria-label="Email Hefesto">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+        </a>
+        <a href="tel:+601162643833" aria-label="Call Hefesto">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        </a>
+        <a href="https://www.hefesto.my" aria-label="Hefesto website">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html#electrical">Electrical Engineering</a></li>
+        <li><a href="services.html#elv">ELV &amp; Telecommunication</a></li>
+        <li><a href="services.html#mechanical">Mechanical Engineering</a></li>
+        <li><a href="services.html#energy">Energy Efficiency</a></li>
+        <li><a href="services.html#fitout">Office Fit-Out &amp; Renovation</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Get In Touch</h4>
+      <ul>
+        <li><a href="tel:+60380603833">03-8060 3833</a></li>
+        <li><a href="tel:+601162643833">011-6264 3833</a></li>
+        <li><a href="mailto:hefestosdnbhd@gmail.com">hefestosdnbhd@gmail.com</a></li>
+        <li>46-2, Jalan Putra Impiana 1,<br>Taman Putra Impiana, 47100 Puchong,<br>Selangor, Malaysia</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <span>&copy; <span data-year>2026</span> Hefesto Sdn. Bhd. All rights reserved.</span>
+    <span>CIDB &amp; Suruhanjaya Tenaga Registered Contractor</span>
+  </div>
 </footer>
+
+<button class="totop" type="button" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-7 7 7-7 7 7"/></svg>
+</button>
 
 <script src="assets/js/main.js"></script>
 </body>
