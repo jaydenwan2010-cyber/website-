@@ -6,9 +6,7 @@
 <title>Contact Us — Hefesto Sdn. Bhd. | Puchong, Selangor</title>
 <meta name="description" content="Contact Hefesto Sdn. Bhd. — 46-2, Jalan Putra Impiana 1, Taman Putra Impiana, 47100 Puchong, Selangor. Phone 03-8060 3833 / 011-6264 3833.">
 <link rel="icon" href="assets/img/logo-hefesto.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -78,8 +76,7 @@
 </header>
 
 <main>
-<section class="pagehero">
-  <div class="pagehero__bg"><img src="assets/img/svc-fitout-interior.jpg" alt="Completed corporate reception fit-out with feature lighting" fetchpriority="high"></div>
+<section class="pagehero ground">
   <div class="container">
     <span class="eyebrow eyebrow--onDark">Contact Us</span>
     <h1>Get in touch with us</h1>
@@ -216,14 +213,14 @@
 
 <!-- ============================================================== faq -->
 <section class="faq-wrap">
-  <div class="faq-wrap__bg">
-    <img src="assets/img/svc-fitout-shell.jpg" alt="Bare office shell stripped ready for fit-out works" loading="lazy">
-  </div>
-  <div class="container">
-    <div class="faq-card reveal">
+  <div class="container faq-layout">
+    <div class="reveal">
       <span class="eyebrow">Before You Call</span>
       <h2>Quick answers to the questions we get most</h2>
-      <div class="faq">
+      <p style="margin-top:16px">Everything below comes up on almost every enquiry. Anything else, and we would rather talk it through properly.</p>
+    </div>
+
+    <div class="faq reveal">
         <div class="faq__item is-open">
           <h3><button class="faq__q" type="button" aria-expanded="true">What information should I have ready?
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></h3>
@@ -244,7 +241,6 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></h3>
           <div class="faq__a"><div><p>For a survey, usually within the same week. Mobilisation depends on the package, but we will give you an honest date rather than an optimistic one.</p></div></div>
         </div>
-      </div>
     </div>
   </div>
 </section>
