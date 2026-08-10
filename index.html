@@ -3,271 +3,535 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Liftoff — Websites That Launch Your Business Into Orbit</title>
-<meta name="description" content="Liftoff is a website design & development studio. We design, build and launch fast, beautiful websites for ambitious businesses in weeks, not months.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+<title>FORMWORK — Constructing Dreams with Quality &amp; Integrity</title>
+<meta name="description" content="FORMWORK is a general contractor delivering a premium construction experience on every project — pre-construction, construction, renovation and project management.">
+<meta name="theme-color" content="#FF5000">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23FF5000%22/><path d=%22M21 8H11l-3 6h9l-6 10 12-11h-8z%22 fill=%22%23fff%22/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/formwork.css">
 </head>
 <body>
 
-<header class="site-header">
-  <nav class="nav">
-    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <div class="nav-cta">
-      <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
-    </div>
-  </nav>
-</header>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<main>
-  <!-- Hero -->
-  <section class="hero-wrap">
-    <div class="hero-panel">
-      <div class="hero-copy">
-        <span class="badge">⭐ 120+ businesses launched online</span>
-        <h1>Launch Your Website Into Orbit</h1>
-        <p>We design and build fast, beautiful websites for ambitious businesses — from first idea to liftoff, live in weeks, not months.</p>
-        <div class="hero-actions">
-          <a href="contact.html" class="btn btn-primary">Start a Project →</a>
-          <a href="projects.html" class="btn btn-outline">See Our Work</a>
-        </div>
-        <div class="hero-stats">
-          <div><strong>120+</strong><span>Websites launched</span></div>
-          <div><strong>4.9/5</strong><span>Average client rating</span></div>
-          <div><strong>14 days</strong><span>Average time to launch</span></div>
+<!-- ============================================================ SVG sprite -->
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 16 16"><path d="M14 11.3v2a1.3 1.3 0 0 1-1.5 1.3 13 13 0 0 1-5.6-2A12.7 12.7 0 0 1 3 8.7a13 13 0 0 1-2-5.6A1.3 1.3 0 0 1 2.3 1.7h2a1.3 1.3 0 0 1 1.3 1.1c.1.7.2 1.3.5 1.9a1.3 1.3 0 0 1-.3 1.4l-.8.8a10.7 10.7 0 0 0 4 4l.8-.8a1.3 1.3 0 0 1 1.4-.3c.6.2 1.2.4 1.9.5A1.3 1.3 0 0 1 14 11.3Z" fill="currentColor"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 16 16"><path d="M2 3h12v10H2z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m2.5 3.8 5.5 4 5.5-4" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 16 16"><path d="M8 1.5a4.7 4.7 0 0 0-4.7 4.7C3.3 9.8 8 14.5 8 14.5s4.7-4.7 4.7-8.3A4.7 4.7 0 0 0 8 1.5Zm0 6.4a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6Z" fill="currentColor"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 16 16"><path d="M10.3 5.5H9.1c-.3 0-.5.2-.5.6v1.1h1.7l-.2 1.8H8.6V14H6.7V9H5.5V7.2h1.2V6c0-1.5.8-2.4 2.4-2.4h1.2Z" fill="currentColor"/></symbol>
+  <symbol id="i-tw" viewBox="0 0 16 16"><path d="M12.2 2.5h1.9L9.9 7.3l4.9 6.2h-3.8L8 9.8l-3.4 3.7H2.6l4.5-4.9L2.4 2.5h3.9l2.7 3.4Zm-.7 9.9h1L5.2 3.5H4.1Z" fill="currentColor"/></symbol>
+  <symbol id="i-in" viewBox="0 0 16 16"><path d="M4.6 13H2.8V6.2h1.8ZM3.7 5.4a1.1 1.1 0 1 1 0-2.2 1.1 1.1 0 0 1 0 2.2ZM13.2 13h-1.8V9.5c0-.9-.3-1.4-1-1.4-.6 0-1 .4-1.1 1v3.9H7.5V6.2h1.7v.8a2 2 0 0 1 1.8-1c1.3 0 2.2.8 2.2 2.6Z" fill="currentColor"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 16 16"><path d="M8 4.9a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Zm0 5.1a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm4-5.3a.7.7 0 1 1-1.5 0 .7.7 0 0 1 1.5 0ZM11.4 2H4.6A2.6 2.6 0 0 0 2 4.6v6.8A2.6 2.6 0 0 0 4.6 14h6.8a2.6 2.6 0 0 0 2.6-2.6V4.6A2.6 2.6 0 0 0 11.4 2Zm1.5 9.4c0 .8-.7 1.5-1.5 1.5H4.6c-.8 0-1.5-.7-1.5-1.5V4.6c0-.8.7-1.5 1.5-1.5h6.8c.8 0 1.5.7 1.5 1.5Z" fill="currentColor"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 16 16"><path d="M14.3 5.2a1.7 1.7 0 0 0-1.2-1.2C12 3.7 8 3.7 8 3.7s-4 0-5.1.3a1.7 1.7 0 0 0-1.2 1.2C1.4 6.3 1.4 8 1.4 8s0 1.7.3 2.8c.1.6.6 1 1.2 1.2 1.1.3 5.1.3 5.1.3s4 0 5.1-.3a1.7 1.7 0 0 0 1.2-1.2c.3-1.1.3-2.8.3-2.8s0-1.7-.3-2.8ZM6.7 10V6l3.4 2Z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ================================================================ header -->
+<div class="topbar">
+  <div class="shell topbar__in">
+    <a class="logo" href="#top" aria-label="FORMWORK — home">
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="9" fill="#FF5000"/>
+        <path d="M26 10H14l-4 8h11l-7 12 15-14H19z" fill="#fff"/>
+      </svg>
+      <span class="logo__word">Formwork</span>
+    </a>
+    <div class="topbar__meta">
+      <a href="tel:+18888073000"><svg><use href="#i-phone"/></svg> +1 (888) 807-3000</a>
+      <span class="topbar__div" aria-hidden="true"></span>
+      <a href="mailto:formwork@mail.com"><svg><use href="#i-mail"/></svg> formwork@mail.com</a>
+      <span class="topbar__div" aria-hidden="true"></span>
+      <a href="#careers">Careers</a>
+      <a class="btn btn--sm" href="#contact">Contact Us <svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</div>
+
+<header class="masthead" id="top">
+  <div class="shell masthead__in">
+    <a class="logo" href="#top" aria-label="FORMWORK — home" data-mobile-logo>
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="9" fill="#FF5000"/>
+        <path d="M26 10H14l-4 8h11l-7 12 15-14H19z" fill="#fff"/>
+      </svg>
+      <span class="logo__word">Formwork</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Primary">
+      <ul>
+        <li><a href="#top" class="is-active">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#values">Values</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav__foot">
+        <a class="btn" href="#contact">Contact Us <svg><use href="#i-arrow"/></svg></a>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+          <a href="#" aria-label="X"><svg><use href="#i-tw"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a>
         </div>
       </div>
-      <div class="illustration" aria-hidden="true">
-        <div class="cloud c1"></div>
-        <div class="cloud c2"></div>
-        <div class="cloud c3"></div>
-        <div class="planet"></div>
-        <div class="sparkle" style="top:14%;left:60%;"></div>
-        <div class="sparkle" style="top:30%;left:80%;animation-delay:-1s;"></div>
-        <div class="sparkle" style="top:66%;left:70%;animation-delay:-2s;"></div>
-        <div class="rocket-group">
-          <svg viewBox="0 0 120 210" xmlns="http://www.w3.org/2000/svg">
-            <ellipse class="flame" cx="60" cy="188" rx="14" ry="26" fill="url(#flameGrad)"/>
-            <defs>
-              <linearGradient id="flameGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#ffd166"/>
-                <stop offset="100%" stop-color="#ff6a3d"/>
-              </linearGradient>
-            </defs>
-            <path d="M42 40 C42 12 60 0 60 0 C60 0 78 12 78 40 L78 140 C78 150 70 158 60 158 C50 158 42 150 42 140 Z" fill="#ffffff" stroke="#12131a" stroke-width="3"/>
-            <path d="M42 100 L18 150 L42 140 Z" fill="#2f6fed" stroke="#12131a" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M78 100 L102 150 L78 140 Z" fill="#2f6fed" stroke="#12131a" stroke-width="3" stroke-linejoin="round"/>
-            <circle cx="60" cy="62" r="15" fill="#cdeaff" stroke="#12131a" stroke-width="3"/>
-            <path d="M46 150 L52 168 L68 168 L74 150 Z" fill="#e7e9ef" stroke="#12131a" stroke-width="3" stroke-linejoin="round"/>
-          </svg>
+    </nav>
+
+    <div class="socials">
+      <a href="#" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+      <a href="#" aria-label="X"><svg><use href="#i-tw"/></svg></a>
+      <a href="#" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
+      <a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+      <a href="#" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a>
+    </div>
+
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+  </div>
+</header>
+<div class="nav-scrim" id="scrim" hidden></div>
+
+<main id="main">
+
+  <!-- ============================================================== hero -->
+  <section class="hero">
+    <div class="shell">
+      <div class="hero__frame reveal">
+        <img class="hero__bg" src="assets/img/hero.svg" alt="" aria-hidden="true">
+        <div class="hero__copy">
+          <h1>Constructing Dreams with<br><span class="mark mark--ul">Quality &amp; Integrity</span></h1>
+          <div class="hero__actions">
+            <a class="btn" href="#projects">See Our Work <svg><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost" href="#careers">Find a Career <svg><use href="#i-arrow"/></svg></a>
+          </div>
         </div>
-        <svg class="hills" viewBox="0 0 600 120" preserveAspectRatio="none" width="100%" height="120">
-          <path d="M0 60 C120 10 220 100 340 50 C440 10 520 70 600 40 L600 120 L0 120 Z" fill="#bfe3b0"/>
-          <path d="M0 90 C150 60 300 110 450 80 C520 66 560 90 600 78 L600 120 L0 120 Z" fill="#a3d18e"/>
-        </svg>
+        <span class="hero__scroll" aria-hidden="true">Scroll <i></i></span>
       </div>
     </div>
   </section>
 
-  <!-- Logo strip -->
-  <div class="container">
-    <div class="logo-strip reveal">
-      <span>Next.js</span><span>Webflow</span><span>Shopify</span><span>Framer</span><span>WordPress</span>
+  <!-- ============================================================= about -->
+  <section class="section section--soft" id="about">
+    <div class="shell">
+      <div class="about__grid">
+        <div class="about__intro reveal">
+          <span class="eyebrow">About us</span>
+          <h2>Delivering a premium construction experience on <span class="mark">every project we build.</span></h2>
+          <a class="btn" href="#contact">Read more <svg><use href="#i-arrow"/></svg></a>
+        </div>
+
+        <div class="stats">
+          <div class="stat reveal" data-delay="1">
+            <div class="stat__num"><span data-count="87">0</span><sup>%</sup></div>
+            <p class="stat__label">Client Repeat Business</p>
+          </div>
+          <div class="stat reveal" data-delay="2">
+            <div class="stat__num"><span data-count="25">0</span><sup>+</sup></div>
+            <p class="stat__label">Years of Experience</p>
+          </div>
+          <div class="stat reveal" data-delay="3">
+            <div class="stat__num"><sup>#</sup><span data-count="3">0</span></div>
+            <p class="stat__label">2023 General Contractor</p>
+          </div>
+          <div class="stat reveal" data-delay="4">
+            <div class="stat__num"><span data-count="100">0</span><sup>+</sup></div>
+            <p class="stat__label">Business Rankings</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about__media">
+        <figure class="frame reveal" data-delay="1" style="margin:0">
+          <img src="assets/img/about-1.svg" alt="FORMWORK site crew reviewing the day's works on a live job site" loading="lazy">
+        </figure>
+        <figure class="frame reveal" data-delay="2" style="margin:0">
+          <img src="assets/img/about-2.svg" alt="Project drawings marked up during a pre-construction coordination review" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================== services -->
+  <section class="section" id="services">
+    <div class="shell">
+      <div class="svc__head reveal">
+        <div>
+          <span class="eyebrow">Our services</span>
+          <h2>We envision, build, &amp;<br><span class="mark mark--ul">manage construction</span></h2>
+        </div>
+        <a class="tlink" href="#contact">All services <svg><use href="#i-arrow"/></svg></a>
+      </div>
+
+      <div class="svc__grid">
+        <article class="svc reveal" data-delay="1">
+          <div class="svc__body">
+            <h3>Pre-construction</h3>
+            <p style="font-size:.85rem;line-height:1.6;margin-bottom:16px">Budgeting, scheduling and constructability review before a shovel hits the ground.</p>
+            <a class="tlink" href="#contact">Learn More <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc__art"><img src="assets/img/svc-pre.svg" alt="Planning team on site during pre-construction" loading="lazy"></div>
+        </article>
+
+        <article class="svc reveal" data-delay="2">
+          <div class="svc__body">
+            <h3>Construction</h3>
+            <p style="font-size:.85rem;line-height:1.6;margin-bottom:16px">Self-perform crews and trusted trade partners delivering on schedule, every phase.</p>
+            <a class="tlink" href="#contact">Learn More <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc__art"><img src="assets/img/svc-construct.svg" alt="Tower crane over an active downtown build" loading="lazy"></div>
+        </article>
+
+        <article class="svc reveal" data-delay="3">
+          <div class="svc__body">
+            <h3>Renovation</h3>
+            <p style="font-size:.85rem;line-height:1.6;margin-bottom:16px">Occupied-space upgrades and adaptive reuse, sequenced to keep your doors open.</p>
+            <a class="tlink" href="#contact">Learn More <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc__art"><img src="assets/img/svc-renovate.svg" alt="Interior renovation in progress" loading="lazy"></div>
+        </article>
+
+        <article class="svc reveal" data-delay="4">
+          <div class="svc__body">
+            <h3>Project<br>Management</h3>
+            <p style="font-size:.85rem;line-height:1.6;margin-bottom:16px">One accountable team owning cost, quality and closeout from kickoff to handover.</p>
+            <a class="tlink" href="#contact">Learn More <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc__art"><img src="assets/img/svc-manage.svg" alt="Digital floor plans reviewed on a tablet" loading="lazy"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== core value -->
+  <section class="section" id="values" style="padding-top:0">
+    <div class="shell">
+      <div class="values__head reveal">
+        <span class="eyebrow">Core value</span>
+        <h2>Excellence built through passion <span class="mark mark--ul">and commitment</span></h2>
+      </div>
+
+      <div class="values">
+        <div class="value reveal" data-delay="1">
+          <div class="value__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5.5V11c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5.5Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Integrity</h3>
+          <p>We price it straight, build it right and say it plainly — even when it costs us.</p>
+        </div>
+        <div class="value reveal" data-delay="2">
+          <div class="value__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m14.7 6.3 3 3L8 19l-4 1 1-4Z"/><path d="m16.5 4.5 3 3"/><path d="M3 4h5"/></svg></div>
+          <h3>Construction Skills</h3>
+          <p>Tradespeople with decades in the field, backed by a bench that keeps learning.</p>
+        </div>
+        <div class="value reveal" data-delay="3">
+          <div class="value__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16a8 8 0 0 1 16 0Z"/><path d="M2 16h20"/><path d="M12 8V4"/></svg></div>
+          <h3>Safety</h3>
+          <p>An EMR well below industry average, because everyone goes home the same way.</p>
+        </div>
+        <div class="value reveal" data-delay="4">
+          <div class="value__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.4.3.5.7.5 1.1h6c0-.4.1-.8.5-1.1A6 6 0 0 0 12 3Z"/></svg></div>
+          <h3>Innovation</h3>
+          <p>Modeling, prefabrication and lean scheduling that take real weeks off the job.</p>
+        </div>
+        <div class="value reveal" data-delay="1">
+          <div class="value__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M2.5 19a6.5 6.5 0 0 1 13 0"/><path d="M16 5.5a3 3 0 0 1 0 5.4"/><path d="M18 14.2A6.5 6.5 0 0 1 21.5 19"/></svg></div>
+          <h3>Teamwork</h3>
+          <p>Owner, architect and trades in one room, working off one plan and one schedule.</p>
+        </div>
+        <div class="value reveal" data-delay="2">
+          <div class="value__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l3 3v15H6Z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg></div>
+          <h3>Accountability</h3>
+          <p>Weekly cost and schedule reporting you can read without a translator.</p>
+        </div>
+        <div class="value reveal" data-delay="3">
+          <div class="value__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21c-4-1-7-4.6-7-9.5C4 6 8 3 13 3c4 0 7 2 7 2s0 8-4 12c-1.7 1.7-3.5 3-5 4Z"/><path d="M12 21c0-5 2-9 5-11"/></svg></div>
+          <h3>Sustainability</h3>
+          <p>LEED-experienced teams, high diversion rates and materials chosen to last.</p>
+        </div>
+        <div class="value reveal" data-delay="4">
+          <div class="value__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.6 5.4 5.9.8-4.3 4.1 1.1 5.9L12 16.4 6.7 19.2l1.1-5.9L3.5 9.2l5.9-.8Z"/></svg></div>
+          <h3>Excellence</h3>
+          <p>Punch lists that finish short, because quality gets checked long before closeout.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================== projects -->
+  <section class="section section--soft" id="projects">
+    <div class="shell">
+      <div class="proj__head reveal">
+        <span class="eyebrow">Our projects</span>
+        <h2>Building a better <span class="mark">experience for all.</span></h2>
+      </div>
+
+      <div class="filters reveal" role="tablist" aria-label="Filter projects by sector">
+        <button role="tab" aria-selected="true"  data-filter="all">Commercial</button>
+        <button role="tab" aria-selected="false" data-filter="infrastructure">Infrastructure</button>
+        <button role="tab" aria-selected="false" data-filter="industrial">Industrial</button>
+        <button role="tab" aria-selected="false" data-filter="office">Office</button>
+        <button role="tab" aria-selected="false" data-filter="healthcare">Healthcare</button>
+      </div>
+
+      <div class="proj__grid" id="projGrid">
+        <article class="card reveal" data-cat="commercial" data-delay="1">
+          <div class="card__media"><img src="assets/img/proj-1.svg" alt="Harbor Walk Shopping Plaza" loading="lazy"></div>
+          <div class="card__meta">Commercial <i></i> San Diego, CA</div>
+          <h3>Harbor Walk Shopping Plaza</h3>
+          <a class="btn btn--sm" href="#contact">View Project <svg><use href="#i-arrow"/></svg></a>
+        </article>
+
+        <article class="card reveal" data-cat="infrastructure" data-delay="2">
+          <div class="card__media"><img src="assets/img/proj-2.svg" alt="Northgate Business Mall" loading="lazy"></div>
+          <div class="card__meta">Infrastructure <i></i> Houston, TX</div>
+          <h3>Northgate Business Mall</h3>
+          <a class="btn btn--sm" href="#contact">View Project <svg><use href="#i-arrow"/></svg></a>
+        </article>
+
+        <article class="card reveal" data-cat="commercial" data-delay="3">
+          <div class="card__media"><img src="assets/img/proj-3.svg" alt="Central Park Retail Hub" loading="lazy"></div>
+          <div class="card__meta">Commercial <i></i> Orlando, FL</div>
+          <h3>Central Park Retail Hub</h3>
+          <a class="btn btn--sm" href="#contact">View Project <svg><use href="#i-arrow"/></svg></a>
+        </article>
+
+        <article class="card reveal" data-cat="office" data-delay="4">
+          <div class="card__media"><img src="assets/img/proj-4.svg" alt="Horizon Mixed-Use Tower" loading="lazy"></div>
+          <div class="card__meta">Office <i></i> Denver, CO</div>
+          <h3>Horizon Mixed-Use Tower</h3>
+          <a class="btn btn--sm" href="#contact">View Project <svg><use href="#i-arrow"/></svg></a>
+        </article>
+
+        <article class="card reveal" data-cat="commercial" data-delay="1">
+          <div class="card__media"><img src="assets/img/proj-5.svg" alt="Westview Commercial Square" loading="lazy"></div>
+          <div class="card__meta">Commercial <i></i> Phoenix, AZ</div>
+          <h3>Westview Commercial Square</h3>
+          <a class="btn btn--sm" href="#contact">View Project <svg><use href="#i-arrow"/></svg></a>
+        </article>
+
+        <article class="card reveal" data-cat="healthcare" data-delay="2">
+          <div class="card__media"><img src="assets/img/proj-6.svg" alt="Bayfront Plaza Renovation" loading="lazy"></div>
+          <div class="card__meta">Healthcare <i></i> Tampa, FL</div>
+          <h3>Bayfront Plaza Renovation</h3>
+          <a class="btn btn--sm" href="#contact">View Project <svg><use href="#i-arrow"/></svg></a>
+        </article>
+
+        <article class="card reveal" data-cat="industrial" data-delay="3">
+          <div class="card__media"><img src="assets/img/proj-7.svg" alt="Eastbrook Business Village" loading="lazy"></div>
+          <div class="card__meta">Industrial <i></i> Kansas City, MO</div>
+          <h3>Eastbrook Business Village</h3>
+          <a class="btn btn--sm" href="#contact">View Project <svg><use href="#i-arrow"/></svg></a>
+        </article>
+
+        <article class="card reveal" data-cat="office" data-delay="4">
+          <div class="card__media"><img src="assets/img/proj-8.svg" alt="Lakeshore Retail Pavilion" loading="lazy"></div>
+          <div class="card__meta">Office <i></i> Madison, WI</div>
+          <h3>Lakeshore Retail Pavilion</h3>
+          <a class="btn btn--sm" href="#contact">View Project <svg><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+
+      <div class="proj__more">
+        <a class="btn btn--dark" href="#contact">Load More <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================= testimonial -->
+  <section class="quotes" id="testimonials">
+    <div class="quotes__grid">
+      <div class="quotes__left">
+        <span class="eyebrow" style="color:#fff">Testimonial</span>
+        <h2 style="margin-top:18px">Building Success<br><span class="mark">Stories, Building Trust</span></h2>
+
+        <div class="quotes__track" id="quoteTrack">
+          <div class="slide is-on">
+            <div class="slide__box">
+              <blockquote>“Formwork's attention to structural detail and quick response made a real difference in our outcomes. The schedule never slipped past a week.”</blockquote>
+              <div class="slide__by">
+                <img src="assets/img/avatar-a1.svg" alt="">
+                <div><strong>Olivia Bennett</strong><span>Property Developer</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide__box">
+              <blockquote>“They ran an occupied renovation across two floors without shutting us down for a single day. That takes planning, not luck.”</blockquote>
+              <div class="slide__by">
+                <img src="assets/img/avatar-a2.svg" alt="">
+                <div><strong>David Roberts</strong><span>Facilities Director</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide__box">
+              <blockquote>“The pre-construction estimate came within two percent of final cost. Our board has never had an easier approval.”</blockquote>
+              <div class="slide__by">
+                <img src="assets/img/avatar-a3.svg" alt="">
+                <div><strong>Jennifer Martinez</strong><span>VP, Capital Projects</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide__box">
+              <blockquote>“Safest job site we've had on campus. Their superintendent set the tone on day one and it held for eighteen months.”</blockquote>
+              <div class="slide__by">
+                <img src="assets/img/avatar-a4.svg" alt="">
+                <div><strong>Ethan Marshall</strong><span>University Estates Lead</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dots" id="quoteDots" role="tablist" aria-label="Testimonials"></div>
+      </div>
+
+      <div class="quotes__media">
+        <img src="assets/img/testimonial.svg" alt="FORMWORK crew coordinating on site" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================= logos -->
+  <section class="logos">
+    <div class="shell">
+      <p>Used and loved by people at leading companies</p>
+      <div class="logos__row reveal">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg> Vision</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M9 12h6"/></svg> Product</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m12 3 9 9-9 9-9-9Z"/></svg> Sitemark</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20 12 4l8 16Z"/></svg> Nortrouss</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><circle cx="12" cy="6" r="2.5"/><path d="M7.5 16 11 8.5M16.5 16 13 8.5"/></svg> Network</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m12 3 8.5 6.2-3.2 10H6.7l-3.2-10Z"/></svg> Penta</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 14c3-6 5-6 8 0s5 6 8 0"/><path d="M2 9c3-6 5-6 8 0s5 6 8 0" opacity=".5"/></svg> Waveless</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================== blog -->
+  <section class="section" id="blog">
+    <div class="shell">
+      <div class="blog__head reveal">
+        <span class="eyebrow">News update</span>
+        <h2>Blogs &amp; <span class="mark">Insight</span></h2>
+      </div>
+
+      <div class="blog__grid">
+        <article class="post reveal" data-delay="1">
+          <div class="post__media"><img src="assets/img/blog-1.svg" alt="" loading="lazy"></div>
+          <div class="post__body">
+            <h3><a href="#blog">Building the Future: Innovative Construction Solutions</a></h3>
+            <time datetime="2026-04-18">April 18, 2026</time>
+            <a class="btn btn--sm" href="#blog">Read More <svg><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <article class="post reveal" data-delay="2">
+          <div class="post__media"><img src="assets/img/blog-2.svg" alt="" loading="lazy"></div>
+          <div class="post__body">
+            <h3><a href="#blog">How to Choose the Right Contractor for Your Project</a></h3>
+            <time datetime="2026-04-16">April 16, 2026</time>
+            <a class="btn btn--sm" href="#blog">Read More <svg><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <article class="post reveal" data-delay="3">
+          <div class="post__media"><img src="assets/img/blog-3.svg" alt="" loading="lazy"></div>
+          <div class="post__body">
+            <h3><a href="#blog">Top 10 Construction Trends to Watch in 2026</a></h3>
+            <time datetime="2026-04-09">April 9, 2026</time>
+            <a class="btn btn--sm" href="#blog">Read More <svg><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================================== CTA -->
+  <section class="section cta" id="careers">
+    <div class="shell">
+      <div class="cta__frame reveal">
+        <div class="cta__copy">
+          <h2>Work with the <span class="mark">experts</span></h2>
+          <div class="cta__actions">
+            <a class="btn" href="#contact">Let's Talk <svg><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost" href="mailto:hello@konstruv.com">hello@konstruv.com <svg><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="cta__media"><img src="assets/img/cta.svg" alt="" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================================================================ footer -->
+<footer class="footer" id="contact">
+  <div class="shell footer__grid">
+    <div class="footer__about">
+      <a class="logo" href="#top" aria-label="FORMWORK — home">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="9" fill="#FF5000"/>
+          <path d="M26 10H14l-4 8h11l-7 12 15-14H19z" fill="#fff"/>
+        </svg>
+        <span class="logo__word">Formwork</span>
+      </a>
+      <p>A general contractor building commercial, healthcare, industrial and civic work across the country — on budget, on schedule, and safely.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+        <a href="#" aria-label="X"><svg><use href="#i-tw"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Our Approach</h4>
+      <ul>
+        <li><a href="#services">Preconstruction</a></li>
+        <li><a href="#services">Governance</a></li>
+        <li><a href="#values">Quality Control</a></li>
+        <li><a href="#values">Sustainability</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Our Sector</h4>
+      <ul>
+        <li><a href="#projects">Commercial</a></li>
+        <li><a href="#projects">Infrastructure</a></li>
+        <li><a href="#projects">Healthcare</a></li>
+        <li><a href="#projects">Industrial</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Contact Us</h4>
+      <ul class="fcontact">
+        <li>
+          <span class="ico"><svg><use href="#i-mail"/></svg></span>
+          <div><span>Mail</span><a href="mailto:formwork@mail.com">formwork@mail.com</a></div>
+        </li>
+        <li>
+          <span class="ico"><svg><use href="#i-phone"/></svg></span>
+          <div><span>Phone</span><a href="tel:+18888073000">+1 (888) 807-3000</a></div>
+        </li>
+        <li>
+          <span class="ico"><svg><use href="#i-pin"/></svg></span>
+          <div><span>Address</span><p>21 Sokamo-melta Ct, Denver, CO</p></div>
+        </li>
+      </ul>
     </div>
   </div>
 
-  <!-- Services overview -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">What we do</span>
-        <h2>Everything your business needs to get online</h2>
-        <p>From a single landing page to a full e-commerce build, we handle strategy, design and development end to end.</p>
-      </div>
-      <div class="grid-4">
-        <div class="card reveal">
-          <div class="card-icon">🎨</div>
-          <h3>Web Design</h3>
-          <p>Custom, on-brand designs that turn visitors into customers.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">💻</div>
-          <h3>Development</h3>
-          <p>Fast, responsive builds on modern, maintainable code.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">🛒</div>
-          <h3>E-Commerce</h3>
-          <p>Online stores built to convert, from checkout to catalog.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">📈</div>
-          <h3>SEO & Growth</h3>
-          <p>On-page SEO and content so customers can actually find you.</p>
-          <a class="card-link" href="services.html">Learn more →</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Process -->
-  <section class="section" style="background:var(--bg-soft);">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Our process</span>
-        <h2>Mission control, four stages to liftoff</h2>
-        <p>A clear, predictable process so you always know what happens next.</p>
-      </div>
-      <div class="timeline">
-        <div class="timeline-step reveal">
-          <div class="timeline-num">01</div>
-          <h3>Discover</h3>
-          <p>We learn about your business, goals and audience.</p>
-        </div>
-        <div class="timeline-step reveal">
-          <div class="timeline-num">02</div>
-          <h3>Design</h3>
-          <p>We craft a custom look and feel and map every page.</p>
-        </div>
-        <div class="timeline-step reveal">
-          <div class="timeline-num">03</div>
-          <h3>Build</h3>
-          <p>We develop, test and polish on real devices.</p>
-        </div>
-        <div class="timeline-step reveal">
-          <div class="timeline-num">04</div>
-          <h3>Launch</h3>
-          <p>We ship your site and hand over the keys — liftoff!</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Featured projects -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Recent work</span>
-        <h2>Websites we've launched for ambitious teams</h2>
-      </div>
-      <div class="grid-3">
-        <div class="project-card reveal">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#ffe1c4,#ff9a6c);"><span>E-Commerce</span></div>
-          <div class="project-body"><h3>Northwind Roasters</h3><p>A bold storefront that grew online orders by 3x.</p></div>
-        </div>
-        <div class="project-card reveal">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#cdeaff,#8ec5ff);"><span>SaaS</span></div>
-          <div class="project-body"><h3>Pulse Analytics</h3><p>A clean marketing site for a growing SaaS startup.</p></div>
-        </div>
-        <div class="project-card reveal">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#d9f7e8,#7fe0b3);"><span>Business</span></div>
-          <div class="project-body"><h3>Harbor & Co. Law</h3><p>A trustworthy, modern site for a boutique law firm.</p></div>
-        </div>
-      </div>
-      <div class="text-center mt-40 reveal">
-        <a href="projects.html" class="btn btn-outline">View all projects</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Testimonials -->
-  <section class="section" style="background:var(--bg-soft);">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Testimonials</span>
-        <h2>Loved by founders and marketing teams</h2>
-      </div>
-      <div class="grid-3">
-        <div class="testimonial reveal">
-          <p>"Liftoff took our vague idea and turned it into a site that actually converts. Fastest, smoothest project we've run."</p>
-          <div class="testimonial-author"><div class="avatar">JM</div><div><strong>Jamie Mills</strong><span>Founder, Northwind Roasters</span></div></div>
-        </div>
-        <div class="testimonial reveal">
-          <p>"They just get it — clean design, no fluff, and it was live two weeks after kickoff."</p>
-          <div class="testimonial-author"><div class="avatar">RS</div><div><strong>Rita Singh</strong><span>CEO, Pulse Analytics</span></div></div>
-        </div>
-        <div class="testimonial reveal">
-          <p>"Communication was excellent the entire way through. Our new site finally looks as good as our work."</p>
-          <div class="testimonial-author"><div class="avatar">DK</div><div><strong>Daniel Kim</strong><span>Partner, Harbor & Co. Law</span></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="section">
-    <div class="container">
-      <div class="cta-banner reveal">
-        <h2>Ready for liftoff?</h2>
-        <p>Tell us about your project and we'll get back to you within 24 hours with next steps.</p>
-        <div class="cta-actions">
-          <a href="contact.html" class="btn btn-primary">Start a Project →</a>
-          <a href="services.html" class="btn btn-outline">See Pricing</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-        <p>A small studio designing and building websites that launch businesses into orbit.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Twitter">𝕏</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="Dribbble">●</a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="services.html">Web Design</a></li>
-          <li><a href="services.html">Development</a></li>
-          <li><a href="services.html">E-Commerce</a></li>
-          <li><a href="services.html">SEO & Growth</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Stay updated</h4>
-        <p style="font-size:14px;margin-bottom:12px;">Occasional tips on web design and growth. No spam.</p>
-        <form class="newsletter">
-          <input type="email" placeholder="you@email.com" required>
-          <button type="submit" class="btn btn-primary btn-sm">Join</button>
-        </form>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Liftoff Studio. All rights reserved.</span>
-      <span>Made with ❤ for ambitious businesses.</span>
-    </div>
+  <div class="footer__base">
+    <div class="shell">Copyright © 2026 Formwork. All rights reserved.</div>
   </div>
 </footer>
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/formwork.js"></script>
 </body>
 </html>
