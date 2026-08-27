@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="320" height="300" role="img" aria-label="Blue monkey mascot">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b86f7"/><stop offset="1" stop-color="#1c56d6"/></linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc6ff"/><stop offset="1" stop-color="#6fa5f2"/></linearGradient>
+    <style>
+      .b{animation:bl 4.4s infinite;transform-origin:160px 150px}
+      @keyframes bl{0%,93%,100%{transform:scaleY(0)}96%,98%{transform:scaleY(1)}}
+      @media (prefers-reduced-motion:reduce){.b{animation:none}}
+    </style>
+  </defs>
+  <circle cx="46" cy="168" r="36" fill="url(#f)"/><circle cx="46" cy="168" r="20" fill="url(#s)"/>
+  <circle cx="274" cy="168" r="36" fill="url(#f)"/><circle cx="274" cy="168" r="20" fill="url(#s)"/>
+  <path d="M131 82c-4-28 9-49 29-56 20 7 33 28 29 56-9-9-21-13-29-13s-20 4-29 13z" fill="#2f74ea"/>
+  <circle cx="160" cy="168" r="104" fill="url(#f)"/>
+  <path d="M82 114c23-27 55-40 78-40s55 13 78 40c-21 17-49 23-78 23s-57-6-78-23z" fill="url(#s)" opacity=".5"/>
+  <ellipse cx="160" cy="208" rx="70" ry="51" fill="url(#s)"/>
+  <ellipse cx="143" cy="187" rx="6" ry="5" fill="#4b83d8" opacity=".8"/>
+  <ellipse cx="177" cy="187" rx="6" ry="5" fill="#4b83d8" opacity=".8"/>
+  <path d="M124 212q36 32 72 0" fill="none" stroke="#1b3f7d" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+  <ellipse cx="124" cy="150" rx="26" ry="31" fill="#fff"/><ellipse cx="196" cy="150" rx="26" ry="31" fill="#fff"/>
+  <circle cx="124" cy="152" r="14" fill="#12224a"/><circle cx="196" cy="152" r="14" fill="#12224a"/>
+  <circle cx="129" cy="145" r="5" fill="#fff"/><circle cx="201" cy="145" r="5" fill="#fff"/>
+  <g class="b" fill="url(#f)"><ellipse cx="124" cy="150" rx="27" ry="32"/><ellipse cx="196" cy="150" rx="27" ry="32"/></g>
+</svg>

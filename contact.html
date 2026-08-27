@@ -3,169 +3,256 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact Us — Liftoff</title>
-<meta name="description" content="Tell us about your project. We reply within 24 hours with next steps and a project plan.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+<title>Contact Bloo Digital — Get a Free Quote for Your Project</title>
+<meta name="description" content="Get in touch with Bloo Digital for logo design, company profiles, website development, SEO or app development. Free quote within one business day.">
+<meta property="og:title" content="Contact Bloo Digital — Get a Free Quote for Your Project">
+<meta property="og:description" content="Get in touch with Bloo Digital for logo design, company profiles, website development, SEO or app development. Free quote within one business day.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#070b18">
+<link rel="icon" href="assets/img/mascot-head.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
+<div class="progress"></div>
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="grid-bg" aria-hidden="true"></div>
+
 <header class="site-header">
   <nav class="nav">
-    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
+    <a href="index.html" class="logo"><img src="assets/img/mascot-head.svg" alt="" width="38" height="38"><span>Bloo<b>.</b></span></a>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
       <li><a href="services.html">Services</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="contact.html">Contact</a></li>
+      <li><a href="projects.html">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
     </ul>
-    <div class="nav-cta">
-      <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
-    </div>
+    <div class="nav-cta"><a href="contact.html" class="btn btn-primary btn-sm">Get a quote</a></div>
   </nav>
 </header>
 
 <main>
-  <section class="page-hero container">
-    <span class="eyebrow">Contact</span>
-    <h1>Let's build something great</h1>
-    <p>Tell us about your project and we'll get back to you within 24 hours.</p>
+
+  <section class="page-hero" style="padding-bottom:20px">
+    <div class="shell" data-reveal>
+      <span class="eyebrow"><span class="dot"></span> Contact</span>
+      <h1>Let&rsquo;s get<br><span class="grad">started.</span></h1>
+      <p>Fill in the form and we will reply within one business day with ideas, a timeline and a fixed price. No sales pressure, no obligation.</p>
+    </div>
   </section>
 
-  <section class="section-tight">
-    <div class="container contact-grid">
-      <div class="reveal">
-        <div id="form-success" class="form-success">Thanks! Your message has been sent — we'll be in touch within 24 hours.</div>
-        <form id="contact-form" novalidate>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="name">Full name</label>
-              <input type="text" id="name" name="name" required>
-              <span class="form-error">Please enter your name.</span>
-            </div>
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" required>
-              <span class="form-error">Please enter a valid email.</span>
-            </div>
+  <section style="padding-top:30px">
+    <div class="shell split">
+      <div data-reveal>
+        <form class="form" novalidate>
+          <div class="form-ok">Thanks! Your message is ready to send &mdash; connect this form to your email service or CRM to start receiving enquiries.</div>
+          <div class="two">
+            <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Jane Tan" required></div>
+            <div class="field"><label for="company">Company</label><input id="company" name="company" type="text" placeholder="Acme Sdn Bhd"></div>
           </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="company">Company (optional)</label>
-              <input type="text" id="company" name="company">
-            </div>
-            <div class="form-group">
-              <label for="budget">Project budget</label>
-              <select id="budget" name="budget" required>
-                <option value="">Select a range</option>
-                <option>Under $1,000</option>
-                <option>$1,000 – $3,000</option>
-                <option>$3,000 – $6,000</option>
-                <option>$6,000+</option>
+          <div class="two">
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="jane@acme.com" required></div>
+            <div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" type="tel" placeholder="+60 12-345 6789"></div>
+          </div>
+          <div class="two">
+            <div class="field"><label for="service">What do you need?</label>
+              <select id="service" name="service">
+                <option>Logo &amp; brand identity</option>
+                <option>Company profile design</option>
+                <option selected>Website development</option>
+                <option>SEO &amp; growth</option>
+                <option>App development</option>
+                <option>Social &amp; content design</option>
+                <option>Not sure yet</option>
               </select>
-              <span class="form-error">Please select a budget range.</span>
+            </div>
+            <div class="field"><label for="budget">Rough budget</label>
+              <select id="budget" name="budget">
+                <option>Under RM3,000</option>
+                <option selected>RM3,000 &ndash; RM10,000</option>
+                <option>RM10,000 &ndash; RM30,000</option>
+                <option>RM30,000+</option>
+                <option>Need advice</option>
+              </select>
             </div>
           </div>
-          <div class="form-group">
-            <label for="details">Tell us about your project</label>
-            <textarea id="details" name="details" placeholder="What are you looking to build? Any timeline in mind?" required></textarea>
-            <span class="form-error">Please share a few details about your project.</span>
-          </div>
-          <button type="submit" class="btn btn-primary btn-block">Send Message →</button>
+          <div class="field"><label for="message">Tell us about the project</label><textarea id="message" name="message" placeholder="What are you building, who is it for, and when do you need it live?"></textarea></div>
+          <div><button type="submit" class="btn btn-primary">Send enquiry <span aria-hidden="true">&rarr;</span></button></div>
+          <p class="form-note">This is a front&#8209;end demo form &mdash; hook it up to Formspree, Netlify Forms or your own endpoint to go live.</p>
         </form>
       </div>
+      <div class="stage" data-reveal="0.1">
+        <div class="halo" aria-hidden="true"></div>
+        <div class="ring r1" aria-hidden="true"></div>
+        <svg class="mascot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" role="img" aria-label="Blue monkey mascot waving">
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b86f7"/><stop offset="1" stop-color="#1c56d6"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9cc6ff"/><stop offset="1" stop-color="#6fa5f2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3b86f7" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#3b86f7" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mk-float { animation: mkFloat 4.5s ease-in-out infinite; transform-origin: 200px 300px; }
+      .mk-arm   { animation: mkWave 2.6s ease-in-out infinite; transform-origin: 296px 268px; }
+      .mk-lids  { animation: mkBlink 5.2s infinite; transform-origin: 200px 140px; }
+      .mk-tuft  { animation: mkTuft 3.2s ease-in-out infinite; transform-origin: 200px 96px; }
+      .mk-shadow{ animation: mkShadow 4.5s ease-in-out infinite; transform-origin: 200px 448px; }
+      @keyframes mkFloat  { 0%,100%{transform:translateY(0) rotate(0)} 50%{transform:translateY(-14px) rotate(-1.2deg)} }
+      @keyframes mkShadow { 0%,100%{transform:scale(1);opacity:.35} 50%{transform:scale(.86);opacity:.2} }
+      @keyframes mkWave   { 0%,60%,100%{transform:rotate(0)} 15%{transform:rotate(-22deg)} 30%{transform:rotate(6deg)} 45%{transform:rotate(-18deg)} }
+      @keyframes mkBlink  { 0%,92%,100%{transform:scaleY(0)} 95%,97%{transform:scaleY(1)} }
+      @keyframes mkTuft   { 0%,100%{transform:rotate(-5deg)} 50%{transform:rotate(7deg)} }
+      @media (prefers-reduced-motion: reduce){ .mk-float,.mk-arm,.mk-lids,.mk-tuft,.mk-shadow{animation:none} }
+    </style>
+  </defs>
 
-      <div class="reveal">
-        <div class="contact-info-card">
-          <div class="card-icon">✉️</div>
-          <div><h3>Email us</h3><p>hello@liftoffstudio.com</p></div>
-        </div>
-        <div class="contact-info-card">
-          <div class="card-icon">📞</div>
-          <div><h3>Call us</h3><p>+1 (555) 012-3456</p></div>
-        </div>
-        <div class="contact-info-card">
-          <div class="card-icon">📍</div>
-          <div><h3>Studio</h3><p>Remote-first, serving clients worldwide</p></div>
-        </div>
-        <div class="contact-info-card">
-          <div class="card-icon">⏱️</div>
-          <div><h3>Response time</h3><p>We reply to every inquiry within 24 hours</p></div>
-        </div>
+  <ellipse class="mk-shadow" cx="200" cy="448" rx="110" ry="18" fill="#0a1024" opacity=".35"/>
+
+  <g class="mk-float">
+    <!-- legs + feet -->
+    <rect x="138" y="330" width="52" height="86" rx="26" fill="url(#fur)"/>
+    <rect x="210" y="330" width="52" height="86" rx="26" fill="url(#fur)"/>
+    <ellipse cx="152" cy="420" rx="42" ry="22" fill="url(#skin)"/>
+    <ellipse cx="248" cy="420" rx="42" ry="22" fill="url(#skin)"/>
+    <g fill="#5b93e6" opacity=".6">
+      <circle cx="124" cy="414" r="5"/><circle cx="136" cy="408" r="5"/><circle cx="148" cy="406" r="5"/>
+      <circle cx="276" cy="414" r="5"/><circle cx="264" cy="408" r="5"/><circle cx="252" cy="406" r="5"/>
+    </g>
+
+    <!-- body -->
+    <rect x="112" y="218" width="176" height="164" rx="82" fill="url(#fur)"/>
+    <ellipse cx="200" cy="312" rx="58" ry="66" fill="url(#skin)" opacity=".95"/>
+
+    <!-- resting arm -->
+    <rect x="86" y="238" width="46" height="118" rx="23" fill="url(#fur)"/>
+    <circle cx="109" cy="352" r="25" fill="url(#skin)"/>
+
+    <!-- waving arm -->
+    <g class="mk-arm">
+      <rect x="272" y="150" width="46" height="126" rx="23" fill="url(#fur)" transform="rotate(14 296 268)"/>
+      <g transform="translate(305 150)">
+        <circle cx="0" cy="0" r="27" fill="url(#skin)"/>
+        <rect x="-22" y="-40" width="11" height="26" rx="5.5" fill="url(#skin)"/>
+        <rect x="-8"  y="-46" width="11" height="30" rx="5.5" fill="url(#skin)"/>
+        <rect x="6"   y="-44" width="11" height="28" rx="5.5" fill="url(#skin)"/>
+        <rect x="19"  y="-36" width="11" height="24" rx="5.5" fill="url(#skin)"/>
+      </g>
+    </g>
+
+    <!-- ears -->
+    <circle cx="92" cy="162" r="37" fill="url(#fur)"/><circle cx="92" cy="162" r="21" fill="url(#skin)"/>
+    <circle cx="308" cy="162" r="37" fill="url(#fur)"/><circle cx="308" cy="162" r="21" fill="url(#skin)"/>
+
+    <!-- head -->
+    <g class="mk-tuft">
+      <path d="M172 96c-4-26 8-46 28-52 20 6 32 26 28 52-8-8-20-12-28-12s-20 4-28 12z" fill="#2f74ea"/>
+    </g>
+    <circle cx="200" cy="158" r="98" fill="url(#fur)"/>
+    <path d="M126 108c22-26 52-38 74-38s52 12 74 38c-20 16-46 22-74 22s-54-6-74-22z" fill="url(#skin)" opacity=".55"/>
+
+    <!-- muzzle -->
+    <ellipse cx="200" cy="196" rx="66" ry="48" fill="url(#skin)"/>
+    <ellipse cx="184" cy="176" rx="6" ry="4.5" fill="#4b83d8" opacity=".8"/>
+    <ellipse cx="216" cy="176" rx="6" ry="4.5" fill="#4b83d8" opacity=".8"/>
+    <path d="M166 200q34 30 68 0" fill="none" stroke="#1b3f7d" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+
+    <!-- eyes -->
+    <g id="mk-eyes">
+      <ellipse cx="166" cy="140" rx="25" ry="29" fill="#fff"/>
+      <ellipse cx="234" cy="140" rx="25" ry="29" fill="#fff"/>
+      <g id="mk-pupils">
+        <circle cx="166" cy="142" r="13" fill="#12224a"/>
+        <circle cx="234" cy="142" r="13" fill="#12224a"/>
+        <circle cx="171" cy="136" r="4.5" fill="#fff"/>
+        <circle cx="239" cy="136" r="4.5" fill="#fff"/>
+      </g>
+      <g class="mk-lids" fill="url(#fur)">
+        <ellipse cx="166" cy="140" rx="26" ry="30"/>
+        <ellipse cx="234" cy="140" rx="26" ry="30"/>
+      </g>
+    </g>
+  </g>
+</svg>
+
+        <div class="chip c1"><em>&#9203;</em> Reply in 1 day</div>
+        <div class="chip c4"><em>&#128176;</em> Free quote</div>
       </div>
     </div>
   </section>
 
-  <section class="section" style="background:var(--bg-soft);">
-    <div class="container" style="max-width:760px;">
-      <div class="section-head reveal">
-        <span class="eyebrow">FAQ</span>
-        <h2>Before you reach out</h2>
+  <section>
+    <div class="shell">
+      <div class="cards">
+        <article class="card" data-reveal><div class="icon">&#9993;</div><h3>Email</h3><p><a href="mailto:hello@bloo.digital" style="color:var(--sky)">hello@bloo.digital</a><br>Best for briefs and detailed questions.</p></article>
+        <article class="card" data-reveal="0.08"><div class="icon">&#128172;</div><h3>WhatsApp</h3><p><a href="tel:+60123456789" style="color:var(--sky)">+60 12&#8209;345&#8209;6789</a><br>Quick questions, Mon&ndash;Fri 9am&ndash;6pm.</p></article>
+        <article class="card" data-reveal="0.16"><div class="icon">&#128205;</div><h3>Studio</h3><p>Kuala Lumpur, Malaysia<br>Working with clients worldwide, remotely.</p></article>
       </div>
-      <div class="faq-list">
-        <div class="faq-item reveal">
-          <div class="faq-q">What happens after I submit the form? <span class="plus">+</span></div>
-          <div class="faq-a"><p>We'll review your project details and reply within 24 hours with next steps, and a proposed scope and timeline.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">Do you work with businesses outside the US? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Yes — we're a remote-first studio and work with clients worldwide.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">I'm not sure what I need yet — can we still talk? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Absolutely. Most projects start with a quick call to figure out the right scope for your goals and budget.</p></div>
-        </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="shell">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow"><span class="dot"></span> Good to know</span>
+        <h2>Common <span class="grad">first questions</span></h2>
+      </div>
+      <div class="faq">
+        <div class="qa" data-reveal><button type="button">What do you need from me to start?<i>+</i></button><div class="ans"><p>A short description of your business, any existing brand files, and a rough deadline. If you have examples of sites you like, send those too &mdash; it saves a round of revisions.</p></div></div>
+        <div class="qa" data-reveal="0.05"><button type="button">How do payments work?<i>+</i></button><div class="ans"><p>50% to book the slot and start, 50% on launch. Larger builds are split into milestones so you never pay far ahead of the work.</p></div></div>
+        <div class="qa" data-reveal="0.1"><button type="button">How many revisions do I get?<i>+</i></button><div class="ans"><p>Two full rounds at each stage, which is almost always enough. Small tweaks after that are on the house &mdash; we are not going to nickel&#8209;and&#8209;dime you over a colour.</p></div></div>
       </div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-        <p>A small studio designing and building websites that launch businesses into orbit.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Twitter">𝕏</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="Dribbble">●</a>
-        </div>
+  <div class="shell">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="logo"><img src="assets/img/mascot-head.svg" alt="" width="38" height="38"><span>Bloo<b>.</b></span></a>
+        <p>A digital solutions studio. Logos, company profiles, websites, SEO and apps — built by one team that actually ships.</p>
       </div>
-      <div class="footer-col">
-        <h4>Company</h4>
+      <div>
+        <h4>Services</h4>
         <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
+          <li><a href="services.html#logo">Logo &amp; brand identity</a></li>
+          <li><a href="services.html#profile">Company profile design</a></li>
+          <li><a href="services.html#web">Website development</a></li>
+          <li><a href="services.html#seo">SEO</a></li>
+          <li><a href="services.html#app">App development</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="projects.html">Our work</a></li>
+          <li><a href="services.html#pricing">Pricing</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Services</h4>
+      <div>
+        <h4>Say hello</h4>
         <ul>
-          <li><a href="services.html">Web Design</a></li>
-          <li><a href="services.html">Development</a></li>
-          <li><a href="services.html">E-Commerce</a></li>
-          <li><a href="services.html">SEO & Growth</a></li>
+          <li><a href="mailto:hello@bloo.digital">hello@bloo.digital</a></li>
+          <li><a href="tel:+60123456789">+60 12&#8209;345&#8209;6789</a></li>
+          <li><a href="contact.html">Book a free call</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Stay updated</h4>
-        <p style="font-size:14px;margin-bottom:12px;">Occasional tips on web design and growth. No spam.</p>
-        <form class="newsletter">
-          <input type="email" placeholder="you@email.com" required>
-          <button type="submit" class="btn btn-primary btn-sm">Join</button>
-        </form>
-      </div>
     </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Liftoff Studio. All rights reserved.</span>
-      <span>Made with ❤ for ambitious businesses.</span>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Bloo Digital. All rights reserved.</span>
+      <span>Made with too much coffee &amp; one blue monkey 🐵</span>
     </div>
   </div>
 </footer>

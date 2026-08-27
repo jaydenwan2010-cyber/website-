@@ -3,235 +3,351 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Services & Pricing — Liftoff</title>
-<meta name="description" content="Website design, development, e-commerce, SEO and care plans. Transparent pricing, fixed timelines.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+<title>Services — Logo Design, Company Profiles, Websites, SEO & Apps | Bloo Digital</title>
+<meta name="description" content="Logo and brand identity, company profile design, website development, SEO and app development — with fixed, transparent pricing.">
+<meta property="og:title" content="Services — Logo Design, Company Profiles, Websites, SEO & Apps | Bloo Digital">
+<meta property="og:description" content="Logo and brand identity, company profile design, website development, SEO and app development — with fixed, transparent pricing.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#070b18">
+<link rel="icon" href="assets/img/mascot-head.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
+<div class="progress"></div>
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="grid-bg" aria-hidden="true"></div>
+
 <header class="site-header">
   <nav class="nav">
-    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
+    <a href="index.html" class="logo"><img src="assets/img/mascot-head.svg" alt="" width="38" height="38"><span>Bloo<b>.</b></span></a>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
+      <li><a href="services.html" aria-current="page">Services</a></li>
+      <li><a href="projects.html">Work</a></li>
       <li><a href="about.html">About</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="projects.html">Projects</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <div class="nav-cta">
-      <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
-    </div>
+    <div class="nav-cta"><a href="contact.html" class="btn btn-primary btn-sm">Get a quote</a></div>
   </nav>
 </header>
 
 <main>
-  <section class="page-hero container">
-    <span class="eyebrow">Services</span>
-    <h1>Everything you need to get online and grow</h1>
-    <p>Pick a single service or a full build — every project comes with fixed pricing and a clear timeline.</p>
+
+  <section class="page-hero">
+    <div class="shell" data-reveal>
+      <span class="eyebrow"><span class="dot"></span> Services</span>
+      <h1>One studio.<br><span class="grad">Every digital piece.</span></h1>
+      <p>From the first sketch of a logo to the search results that bring you customers &mdash; here is exactly what we do and what it costs.</p>
+    </div>
   </section>
 
-  <section class="section-tight">
-    <div class="container">
-      <div class="service-row reveal">
-        <div class="card-icon">🎨</div>
-        <div>
-          <h3>Website Design</h3>
-          <p>Custom, on-brand visual design for every page of your site — no generic templates.</p>
-          <ul class="service-includes">
-            <li>Custom UI design</li><li>Mobile-first layouts</li><li>Brand style guide</li><li>Up to 2 revision rounds</li>
-          </ul>
-        </div>
+  <section id="logo" style="padding-top:40px">
+    <div class="shell split">
+      <div data-reveal>
+        <span class="eyebrow"><span class="dot"></span> 01 &mdash; Identity</span>
+        <h2>Logo &amp; brand identity</h2>
+        <p class="muted">Most logos fail the moment they leave the designer&rsquo;s screen. We design yours to survive an embroidered shirt, a 32&#8209;pixel app icon and a billboard &mdash; then hand you the rules to keep it consistent.</p>
+        <ul class="list-check">
+          <li>Three distinct concepts, not three colours of the same idea</li>
+          <li>Primary, stacked and icon&#8209;only versions</li>
+          <li>Colour palette, typography and usage rules</li>
+          <li>Brand guideline PDF plus AI, SVG, PNG and EPS files</li>
+        </ul>
+        <p style="margin-top:28px"><a href="contact.html" class="btn btn-primary btn-sm">Start a brand project</a></p>
       </div>
-      <div class="service-row reveal">
-        <div class="card-icon">💻</div>
-        <div>
-          <h3>Website Development</h3>
-          <p>Clean, fast, responsive builds using modern frameworks and best practices.</p>
-          <ul class="service-includes">
-            <li>Responsive build</li><li>SEO-friendly markup</li><li>CMS integration</li><li>Performance tuning</li>
-          </ul>
-        </div>
-      </div>
-      <div class="service-row reveal">
-        <div class="card-icon">🛒</div>
-        <div>
-          <h3>E-Commerce Stores</h3>
-          <p>Online stores designed to convert, from product pages to checkout.</p>
-          <ul class="service-includes">
-            <li>Product catalog setup</li><li>Secure checkout</li><li>Inventory & shipping config</li><li>Payment integration</li>
-          </ul>
-        </div>
-      </div>
-      <div class="service-row reveal">
-        <div class="card-icon">🔄</div>
-        <div>
-          <h3>Website Redesign</h3>
-          <p>Give your existing site a modern, faster, better-converting overhaul.</p>
-          <ul class="service-includes">
-            <li>UX audit</li><li>Visual refresh</li><li>Content migration</li><li>Speed optimization</li>
-          </ul>
-        </div>
-      </div>
-      <div class="service-row reveal">
-        <div class="card-icon">📈</div>
-        <div>
-          <h3>SEO & Content</h3>
-          <p>On-page SEO and copywriting so customers can actually find you.</p>
-          <ul class="service-includes">
-            <li>Keyword research</li><li>On-page SEO</li><li>Copywriting</li><li>Analytics setup</li>
-          </ul>
-        </div>
-      </div>
-      <div class="service-row reveal">
-        <div class="card-icon">🛡️</div>
-        <div>
-          <h3>Care Plans & Maintenance</h3>
-          <p>Ongoing updates, monitoring and small edits so your site stays fast and secure.</p>
-          <ul class="service-includes">
-            <li>Uptime monitoring</li><li>Monthly updates</li><li>Backups</li><li>Priority support</li>
-          </ul>
-        </div>
+      <div class="stage" data-reveal="0.1">
+        <div class="halo" aria-hidden="true"></div>
+        <div class="ring r1" aria-hidden="true"></div>
+        <svg class="mascot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" role="img" aria-label="Blue monkey mascot waving">
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b86f7"/><stop offset="1" stop-color="#1c56d6"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9cc6ff"/><stop offset="1" stop-color="#6fa5f2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3b86f7" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#3b86f7" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mk-float { animation: mkFloat 4.5s ease-in-out infinite; transform-origin: 200px 300px; }
+      .mk-arm   { animation: mkWave 2.6s ease-in-out infinite; transform-origin: 296px 268px; }
+      .mk-lids  { animation: mkBlink 5.2s infinite; transform-origin: 200px 140px; }
+      .mk-tuft  { animation: mkTuft 3.2s ease-in-out infinite; transform-origin: 200px 96px; }
+      .mk-shadow{ animation: mkShadow 4.5s ease-in-out infinite; transform-origin: 200px 448px; }
+      @keyframes mkFloat  { 0%,100%{transform:translateY(0) rotate(0)} 50%{transform:translateY(-14px) rotate(-1.2deg)} }
+      @keyframes mkShadow { 0%,100%{transform:scale(1);opacity:.35} 50%{transform:scale(.86);opacity:.2} }
+      @keyframes mkWave   { 0%,60%,100%{transform:rotate(0)} 15%{transform:rotate(-22deg)} 30%{transform:rotate(6deg)} 45%{transform:rotate(-18deg)} }
+      @keyframes mkBlink  { 0%,92%,100%{transform:scaleY(0)} 95%,97%{transform:scaleY(1)} }
+      @keyframes mkTuft   { 0%,100%{transform:rotate(-5deg)} 50%{transform:rotate(7deg)} }
+      @media (prefers-reduced-motion: reduce){ .mk-float,.mk-arm,.mk-lids,.mk-tuft,.mk-shadow{animation:none} }
+    </style>
+  </defs>
+
+  <ellipse class="mk-shadow" cx="200" cy="448" rx="110" ry="18" fill="#0a1024" opacity=".35"/>
+
+  <g class="mk-float">
+    <!-- legs + feet -->
+    <rect x="138" y="330" width="52" height="86" rx="26" fill="url(#fur)"/>
+    <rect x="210" y="330" width="52" height="86" rx="26" fill="url(#fur)"/>
+    <ellipse cx="152" cy="420" rx="42" ry="22" fill="url(#skin)"/>
+    <ellipse cx="248" cy="420" rx="42" ry="22" fill="url(#skin)"/>
+    <g fill="#5b93e6" opacity=".6">
+      <circle cx="124" cy="414" r="5"/><circle cx="136" cy="408" r="5"/><circle cx="148" cy="406" r="5"/>
+      <circle cx="276" cy="414" r="5"/><circle cx="264" cy="408" r="5"/><circle cx="252" cy="406" r="5"/>
+    </g>
+
+    <!-- body -->
+    <rect x="112" y="218" width="176" height="164" rx="82" fill="url(#fur)"/>
+    <ellipse cx="200" cy="312" rx="58" ry="66" fill="url(#skin)" opacity=".95"/>
+
+    <!-- resting arm -->
+    <rect x="86" y="238" width="46" height="118" rx="23" fill="url(#fur)"/>
+    <circle cx="109" cy="352" r="25" fill="url(#skin)"/>
+
+    <!-- waving arm -->
+    <g class="mk-arm">
+      <rect x="272" y="150" width="46" height="126" rx="23" fill="url(#fur)" transform="rotate(14 296 268)"/>
+      <g transform="translate(305 150)">
+        <circle cx="0" cy="0" r="27" fill="url(#skin)"/>
+        <rect x="-22" y="-40" width="11" height="26" rx="5.5" fill="url(#skin)"/>
+        <rect x="-8"  y="-46" width="11" height="30" rx="5.5" fill="url(#skin)"/>
+        <rect x="6"   y="-44" width="11" height="28" rx="5.5" fill="url(#skin)"/>
+        <rect x="19"  y="-36" width="11" height="24" rx="5.5" fill="url(#skin)"/>
+      </g>
+    </g>
+
+    <!-- ears -->
+    <circle cx="92" cy="162" r="37" fill="url(#fur)"/><circle cx="92" cy="162" r="21" fill="url(#skin)"/>
+    <circle cx="308" cy="162" r="37" fill="url(#fur)"/><circle cx="308" cy="162" r="21" fill="url(#skin)"/>
+
+    <!-- head -->
+    <g class="mk-tuft">
+      <path d="M172 96c-4-26 8-46 28-52 20 6 32 26 28 52-8-8-20-12-28-12s-20 4-28 12z" fill="#2f74ea"/>
+    </g>
+    <circle cx="200" cy="158" r="98" fill="url(#fur)"/>
+    <path d="M126 108c22-26 52-38 74-38s52 12 74 38c-20 16-46 22-74 22s-54-6-74-22z" fill="url(#skin)" opacity=".55"/>
+
+    <!-- muzzle -->
+    <ellipse cx="200" cy="196" rx="66" ry="48" fill="url(#skin)"/>
+    <ellipse cx="184" cy="176" rx="6" ry="4.5" fill="#4b83d8" opacity=".8"/>
+    <ellipse cx="216" cy="176" rx="6" ry="4.5" fill="#4b83d8" opacity=".8"/>
+    <path d="M166 200q34 30 68 0" fill="none" stroke="#1b3f7d" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+
+    <!-- eyes -->
+    <g id="mk-eyes">
+      <ellipse cx="166" cy="140" rx="25" ry="29" fill="#fff"/>
+      <ellipse cx="234" cy="140" rx="25" ry="29" fill="#fff"/>
+      <g id="mk-pupils">
+        <circle cx="166" cy="142" r="13" fill="#12224a"/>
+        <circle cx="234" cy="142" r="13" fill="#12224a"/>
+        <circle cx="171" cy="136" r="4.5" fill="#fff"/>
+        <circle cx="239" cy="136" r="4.5" fill="#fff"/>
+      </g>
+      <g class="mk-lids" fill="url(#fur)">
+        <ellipse cx="166" cy="140" rx="26" ry="30"/>
+        <ellipse cx="234" cy="140" rx="26" ry="30"/>
+      </g>
+    </g>
+  </g>
+</svg>
+
+        <div class="chip c1"><em>&#127912;</em> 3 concepts</div>
+        <div class="chip c4"><em>&#128230;</em> Full asset pack</div>
       </div>
     </div>
   </section>
 
-  <section class="section" style="background:var(--bg-soft);">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Pricing</span>
-        <h2>Simple, transparent packages</h2>
-        <p>Every plan includes strategy, design, development and a full launch checklist.</p>
+  <section id="profile">
+    <div class="shell">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow"><span class="dot"></span> 02 &mdash; Company profile</span>
+        <h2>The deck that <span class="grad">wins the tender</span></h2>
+        <p>Your company profile is often the only thing a client reads before deciding. We make it look like the company you want to be seen as.</p>
       </div>
-      <div class="pricing-grid">
-        <div class="price-card reveal">
-          <h3>Launch</h3>
-          <p>A polished single-page site to get you online fast.</p>
-          <div class="price">$900<span>/one-time</span></div>
-          <ul>
-            <li>1-page custom site</li>
-            <li>Mobile responsive</li>
-            <li>Contact form</li>
-            <li>7-day delivery</li>
-          </ul>
-          <a href="contact.html" class="btn btn-outline btn-block">Get started</a>
-        </div>
-        <div class="price-card featured reveal">
-          <span class="tag">Most popular</span>
-          <h3>Orbit</h3>
-          <p>A full multi-page website for growing businesses.</p>
-          <div class="price">$2,400<span>/one-time</span></div>
-          <ul>
-            <li>Up to 5 pages</li>
-            <li>Custom design system</li>
-            <li>Basic SEO setup</li>
-            <li>14-day delivery</li>
-          </ul>
-          <a href="contact.html" class="btn btn-primary btn-block">Get started</a>
-        </div>
-        <div class="price-card reveal">
-          <h3>Galaxy</h3>
-          <p>E-commerce or a fully custom, complex build.</p>
-          <div class="price">From $4,800<span>/one-time</span></div>
-          <ul>
-            <li>Unlimited pages</li>
-            <li>E-commerce / integrations</li>
-            <li>Advanced SEO & content</li>
-            <li>Dedicated project lead</li>
-          </ul>
-          <a href="contact.html" class="btn btn-outline btn-block">Get started</a>
-        </div>
+      <div class="cards">
+        <article class="card" data-reveal><div class="icon">&#128221;</div><h3>Structure &amp; copy</h3><p>We organise your story into sections buyers actually look for &mdash; capability, track record, team, process, proof.</p></article>
+        <article class="card" data-reveal="0.08"><div class="icon">&#127917;</div><h3>Designed spreads</h3><p>Custom layouts, charts, project pages and photography direction. Print&#8209;ready and screen&#8209;ready.</p></article>
+        <article class="card" data-reveal="0.16"><div class="icon">&#128260;</div><h3>Editable forever</h3><p>You get the source files and a template system, so adding next year&rsquo;s projects takes minutes.</p></article>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="container" style="max-width:760px;">
-      <div class="section-head reveal">
-        <span class="eyebrow">FAQ</span>
-        <h2>Common questions</h2>
+  <section id="web">
+    <div class="shell split">
+      <div class="stage" data-reveal>
+        <div class="halo" aria-hidden="true"></div>
+        <div class="ring r2" aria-hidden="true"></div>
+        <img class="mascot" src="assets/img/mascot.svg" alt="Bloo the monkey mascot" width="400" height="470">
+        <div class="chip c2"><em>&#9889;</em> 95+ PageSpeed</div>
+        <div class="chip c3"><em>&#128241;</em> Mobile first</div>
       </div>
-      <div class="faq-list">
-        <div class="faq-item reveal">
-          <div class="faq-q">How long does a project take? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Most single-page sites launch in about a week; full multi-page sites typically take 2–4 weeks depending on scope.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">Do you write the content too? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Yes — copywriting can be added to any package, or you can supply your own content.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">What if I need changes after launch? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Every project includes a 30-day support window, and our Care Plan covers ongoing updates after that.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">Do you offer payment plans? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Yes, most projects are split 50% upfront and 50% at launch. Larger builds can be split further.</p></div>
-        </div>
+      <div data-reveal="0.1">
+        <span class="eyebrow"><span class="dot"></span> 03 &mdash; Web</span>
+        <h2>Website development</h2>
+        <p class="muted">Custom&#8209;designed, hand&#8209;built sites with the kind of motion you are looking at right now. Fast on a mid&#8209;range phone, readable by search engines, and easy for your team to update.</p>
+        <ul class="list-check">
+          <li>Corporate sites, landing pages and e&#8209;commerce stores</li>
+          <li>Scroll animations and interactions that load fast</li>
+          <li>CMS handover so you control the content</li>
+          <li>Analytics, forms, WhatsApp and payment integrations</li>
+          <li>Hosting, SSL and domain setup handled for you</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="container">
-      <div class="cta-banner reveal">
-        <h2>Not sure which plan fits?</h2>
-        <p>Tell us about your business and we'll recommend the right package.</p>
-        <div class="cta-actions">
-          <a href="contact.html" class="btn btn-primary">Talk to us →</a>
+  <section id="seo">
+    <div class="shell">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow"><span class="dot"></span> 04 &mdash; SEO</span>
+        <h2>Get found by people <span class="grad">already searching</span></h2>
+        <p>A beautiful site nobody visits is an expensive brochure. We fix the technical foundation, then build rankings month by month.</p>
+      </div>
+      <div class="cards">
+        <article class="card" data-reveal><div class="icon">&#128295;</div><h3>Technical audit</h3><p>Speed, indexing, structured data, broken links and mobile issues &mdash; found and fixed, not just listed in a report.</p></article>
+        <article class="card" data-reveal="0.08"><div class="icon">&#127919;</div><h3>Keyword strategy</h3><p>We target the searches that bring buyers, not vanity terms with no intent behind them.</p></article>
+        <article class="card" data-reveal="0.16"><div class="icon">&#128205;</div><h3>Local SEO</h3><p>Google Business Profile, map pack rankings and review strategy for businesses that serve a city.</p></article>
+        <article class="card" data-reveal><div class="icon">&#9997;</div><h3>Content</h3><p>Service pages and articles written to rank and to actually be worth reading.</p></article>
+        <article class="card" data-reveal="0.08"><div class="icon">&#128279;</div><h3>Authority building</h3><p>Clean, relevant links from real sites. No spam networks that get you penalised later.</p></article>
+        <article class="card" data-reveal="0.16"><div class="icon">&#128202;</div><h3>Monthly reporting</h3><p>Rankings, traffic and enquiries in one plain&#8209;English dashboard you will actually open.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="app">
+    <div class="shell split">
+      <div data-reveal>
+        <span class="eyebrow"><span class="dot"></span> 05 &mdash; Apps</span>
+        <h2>App development</h2>
+        <p class="muted">Booking, delivery, loyalty, member portals or internal tools &mdash; designed and built for iOS and Android from a single codebase, so you pay once and ship twice.</p>
+        <ul class="list-check">
+          <li>UX wireframes and a clickable prototype before any code</li>
+          <li>iOS + Android from one React Native codebase</li>
+          <li>Backend, database and an admin dashboard included</li>
+          <li>Push notifications, payments and analytics</li>
+          <li>App Store and Play Store submission handled end to end</li>
+        </ul>
+        <p style="margin-top:28px"><a href="contact.html" class="btn btn-primary btn-sm">Scope my app</a></p>
+      </div>
+      <div class="stage" data-reveal="0.1">
+        <div class="halo" aria-hidden="true"></div>
+        <div class="ring r1" aria-hidden="true"></div>
+        <img class="mascot" src="assets/img/mascot.svg" alt="Bloo the monkey mascot" width="400" height="470">
+        <div class="chip c1"><em>&#127822;</em> iOS</div>
+        <div class="chip c2"><em>&#129302;</em> Android</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="shell">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow"><span class="dot"></span> Pricing</span>
+        <h2>Fixed prices, <span class="grad">no surprises</span></h2>
+        <p>Starting points for the most common packages. Every quote is confirmed after a free discovery call.</p>
+      </div>
+      <div class="cards">
+        <article class="price" data-reveal>
+          <h3>Brand Starter</h3>
+          <div class="amount">RM2,500 <small>onwards</small></div>
+          <p class="muted">For new businesses that need to look real from day one.</p>
+          <ul class="list-check">
+            <li>Logo suite &amp; brand guidelines</li>
+            <li>Business card &amp; social kit</li>
+            <li>One&#8209;page website</li>
+            <li>2 weeks delivery</li>
+          </ul>
+          <p style="margin:26px 0 0"><a href="contact.html" class="btn btn-ghost btn-sm">Enquire</a></p>
+        </article>
+        <article class="price featured" data-reveal="0.08">
+          <span class="badge-pop">Most popular</span>
+          <h3>Business Growth</h3>
+          <div class="amount">RM6,900 <small>onwards</small></div>
+          <p class="muted">The full package for established companies going digital properly.</p>
+          <ul class="list-check">
+            <li>Everything in Brand Starter</li>
+            <li>Multi&#8209;page animated website + CMS</li>
+            <li>Company profile design</li>
+            <li>3 months of SEO setup</li>
+            <li>4&ndash;5 weeks delivery</li>
+          </ul>
+          <p style="margin:26px 0 0"><a href="contact.html" class="btn btn-primary btn-sm">Get started</a></p>
+        </article>
+        <article class="price" data-reveal="0.16">
+          <h3>Custom Build</h3>
+          <div class="amount">Let&rsquo;s talk</div>
+          <p class="muted">E&#8209;commerce, mobile apps and platforms with moving parts.</p>
+          <ul class="list-check">
+            <li>Discovery workshop &amp; prototype</li>
+            <li>App or e&#8209;commerce build</li>
+            <li>Backend &amp; admin dashboard</li>
+            <li>Ongoing support retainer</li>
+          </ul>
+          <p style="margin:26px 0 0"><a href="contact.html" class="btn btn-ghost btn-sm">Book a call</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="shell">
+      <div class="cta-band" data-reveal>
+        <div>
+          <h2>Not sure which one you need?</h2>
+          <p>Tell us the problem, not the package. We will recommend the smallest thing that actually solves it.</p>
+          <p style="margin:26px 0 0"><a href="contact.html" class="btn btn-primary">Talk to us <span aria-hidden="true">&rarr;</span></a></p>
         </div>
+        <img class="peek" src="assets/img/mascot.svg" alt="" width="210" height="247">
       </div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-        <p>A small studio designing and building websites that launch businesses into orbit.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Twitter">𝕏</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="Dribbble">●</a>
-        </div>
+  <div class="shell">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="logo"><img src="assets/img/mascot-head.svg" alt="" width="38" height="38"><span>Bloo<b>.</b></span></a>
+        <p>A digital solutions studio. Logos, company profiles, websites, SEO and apps — built by one team that actually ships.</p>
       </div>
-      <div class="footer-col">
-        <h4>Company</h4>
+      <div>
+        <h4>Services</h4>
         <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
+          <li><a href="services.html#logo">Logo &amp; brand identity</a></li>
+          <li><a href="services.html#profile">Company profile design</a></li>
+          <li><a href="services.html#web">Website development</a></li>
+          <li><a href="services.html#seo">SEO</a></li>
+          <li><a href="services.html#app">App development</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="projects.html">Our work</a></li>
+          <li><a href="services.html#pricing">Pricing</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Services</h4>
+      <div>
+        <h4>Say hello</h4>
         <ul>
-          <li><a href="services.html">Web Design</a></li>
-          <li><a href="services.html">Development</a></li>
-          <li><a href="services.html">E-Commerce</a></li>
-          <li><a href="services.html">SEO & Growth</a></li>
+          <li><a href="mailto:hello@bloo.digital">hello@bloo.digital</a></li>
+          <li><a href="tel:+60123456789">+60 12&#8209;345&#8209;6789</a></li>
+          <li><a href="contact.html">Book a free call</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Stay updated</h4>
-        <p style="font-size:14px;margin-bottom:12px;">Occasional tips on web design and growth. No spam.</p>
-        <form class="newsletter">
-          <input type="email" placeholder="you@email.com" required>
-          <button type="submit" class="btn btn-primary btn-sm">Join</button>
-        </form>
-      </div>
     </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Liftoff Studio. All rights reserved.</span>
-      <span>Made with ❤ for ambitious businesses.</span>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Bloo Digital. All rights reserved.</span>
+      <span>Made with too much coffee &amp; one blue monkey 🐵</span>
     </div>
   </div>
 </footer>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" width="400" height="470" role="img" aria-label="Blue monkey mascot waving">
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b86f7"/><stop offset="1" stop-color="#1c56d6"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9cc6ff"/><stop offset="1" stop-color="#6fa5f2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3b86f7" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#3b86f7" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mk-float { animation: mkFloat 4.5s ease-in-out infinite; transform-origin: 200px 300px; }
+      .mk-arm   { animation: mkWave 2.6s ease-in-out infinite; transform-origin: 296px 268px; }
+      .mk-lids  { animation: mkBlink 5.2s infinite; transform-origin: 200px 140px; }
+      .mk-tuft  { animation: mkTuft 3.2s ease-in-out infinite; transform-origin: 200px 96px; }
+      .mk-shadow{ animation: mkShadow 4.5s ease-in-out infinite; transform-origin: 200px 448px; }
+      @keyframes mkFloat  { 0%,100%{transform:translateY(0) rotate(0)} 50%{transform:translateY(-14px) rotate(-1.2deg)} }
+      @keyframes mkShadow { 0%,100%{transform:scale(1);opacity:.35} 50%{transform:scale(.86);opacity:.2} }
+      @keyframes mkWave   { 0%,60%,100%{transform:rotate(0)} 15%{transform:rotate(-22deg)} 30%{transform:rotate(6deg)} 45%{transform:rotate(-18deg)} }
+      @keyframes mkBlink  { 0%,92%,100%{transform:scaleY(0)} 95%,97%{transform:scaleY(1)} }
+      @keyframes mkTuft   { 0%,100%{transform:rotate(-5deg)} 50%{transform:rotate(7deg)} }
+      @media (prefers-reduced-motion: reduce){ .mk-float,.mk-arm,.mk-lids,.mk-tuft,.mk-shadow{animation:none} }
+    </style>
+  </defs>
+
+  <ellipse class="mk-shadow" cx="200" cy="448" rx="110" ry="18" fill="#0a1024" opacity=".35"/>
+
+  <g class="mk-float">
+    <!-- legs + feet -->
+    <rect x="138" y="330" width="52" height="86" rx="26" fill="url(#fur)"/>
+    <rect x="210" y="330" width="52" height="86" rx="26" fill="url(#fur)"/>
+    <ellipse cx="152" cy="420" rx="42" ry="22" fill="url(#skin)"/>
+    <ellipse cx="248" cy="420" rx="42" ry="22" fill="url(#skin)"/>
+    <g fill="#5b93e6" opacity=".6">
+      <circle cx="124" cy="414" r="5"/><circle cx="136" cy="408" r="5"/><circle cx="148" cy="406" r="5"/>
+      <circle cx="276" cy="414" r="5"/><circle cx="264" cy="408" r="5"/><circle cx="252" cy="406" r="5"/>
+    </g>
+
+    <!-- body -->
+    <rect x="112" y="218" width="176" height="164" rx="82" fill="url(#fur)"/>
+    <ellipse cx="200" cy="312" rx="58" ry="66" fill="url(#skin)" opacity=".95"/>
+
+    <!-- resting arm -->
+    <rect x="86" y="238" width="46" height="118" rx="23" fill="url(#fur)"/>
+    <circle cx="109" cy="352" r="25" fill="url(#skin)"/>
+
+    <!-- waving arm -->
+    <g class="mk-arm">
+      <rect x="272" y="150" width="46" height="126" rx="23" fill="url(#fur)" transform="rotate(14 296 268)"/>
+      <g transform="translate(305 150)">
+        <circle cx="0" cy="0" r="27" fill="url(#skin)"/>
+        <rect x="-22" y="-40" width="11" height="26" rx="5.5" fill="url(#skin)"/>
+        <rect x="-8"  y="-46" width="11" height="30" rx="5.5" fill="url(#skin)"/>
+        <rect x="6"   y="-44" width="11" height="28" rx="5.5" fill="url(#skin)"/>
+        <rect x="19"  y="-36" width="11" height="24" rx="5.5" fill="url(#skin)"/>
+      </g>
+    </g>
+
+    <!-- ears -->
+    <circle cx="92" cy="162" r="37" fill="url(#fur)"/><circle cx="92" cy="162" r="21" fill="url(#skin)"/>
+    <circle cx="308" cy="162" r="37" fill="url(#fur)"/><circle cx="308" cy="162" r="21" fill="url(#skin)"/>
+
+    <!-- head -->
+    <g class="mk-tuft">
+      <path d="M172 96c-4-26 8-46 28-52 20 6 32 26 28 52-8-8-20-12-28-12s-20 4-28 12z" fill="#2f74ea"/>
+    </g>
+    <circle cx="200" cy="158" r="98" fill="url(#fur)"/>
+    <path d="M126 108c22-26 52-38 74-38s52 12 74 38c-20 16-46 22-74 22s-54-6-74-22z" fill="url(#skin)" opacity=".55"/>
+
+    <!-- muzzle -->
+    <ellipse cx="200" cy="196" rx="66" ry="48" fill="url(#skin)"/>
+    <ellipse cx="184" cy="176" rx="6" ry="4.5" fill="#4b83d8" opacity=".8"/>
+    <ellipse cx="216" cy="176" rx="6" ry="4.5" fill="#4b83d8" opacity=".8"/>
+    <path d="M166 200q34 30 68 0" fill="none" stroke="#1b3f7d" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+
+    <!-- eyes -->
+    <g id="mk-eyes">
+      <ellipse cx="166" cy="140" rx="25" ry="29" fill="#fff"/>
+      <ellipse cx="234" cy="140" rx="25" ry="29" fill="#fff"/>
+      <g id="mk-pupils">
+        <circle cx="166" cy="142" r="13" fill="#12224a"/>
+        <circle cx="234" cy="142" r="13" fill="#12224a"/>
+        <circle cx="171" cy="136" r="4.5" fill="#fff"/>
+        <circle cx="239" cy="136" r="4.5" fill="#fff"/>
+      </g>
+      <g class="mk-lids" fill="url(#fur)">
+        <ellipse cx="166" cy="140" rx="26" ry="30"/>
+        <ellipse cx="234" cy="140" rx="26" ry="30"/>
+      </g>
+    </g>
+  </g>
+</svg>
