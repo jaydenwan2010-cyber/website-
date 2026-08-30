@@ -84,8 +84,9 @@
   }
 
   Stage.prototype.resize = function () {
-    var w = this.el.clientWidth || window.innerWidth;
-    var h = this.el.clientHeight || window.innerHeight;
+    var w = this.el.clientWidth;
+    var h = this.el.clientHeight;
+    if (!w || !h) return;   // hidden or not yet laid out
     this.renderer.setSize(w, h, false);
     this.camera.aspect = w / h;
     if (this.fit) {
@@ -439,6 +440,7 @@
     // headline on desktop, above it on a phone.
     var heroAnchor = { x: 2.7, y: 0.1 };
     st.onResize = function (w, h) {
+      if (!w || !h) return;
       var worldH = 2 * 9 * Math.tan((st.camera.fov * Math.PI / 180) / 2);
       var worldW = worldH * (w / h);
       if (w < 860) {
@@ -730,6 +732,7 @@
 
     // Park the courier in the open lower-right of the section, whatever its size
     cs.onResize = function (w, h) {
+      if (!w || !h) return;
       var worldH = 2 * cs.camera.position.z * Math.tan((cs.camera.fov * Math.PI / 180) / 2);
       var worldW = worldH * (w / h);
       var x = -worldW * 0.24;
@@ -851,8 +854,8 @@
   /* ============================================================
      SCENE 06 — Interior page ambience (light, cheap)
      ============================================================ */
-  var ambEl = document.getElementById('scene-ambient');
-  if (ambEl) {
+  // Several pages carry an ambient field, so this one runs per instance.
+  document.querySelectorAll('[data-scene="ambient"]').forEach(function (ambEl) {
     var as = new Stage(ambEl, { fov: 50, z: 12, fit: 620, fogDensity: 0.03 });
     lightRig(as.scene, 1.15);
     var aStars = createStars(800, 34, 0.07, 0xc9dcff, 0.8);
@@ -895,5 +898,5 @@
       }
       as.camera.position.y = -(window.scrollY || 0) * 0.0018;
     };
-  }
+  });
 })();
