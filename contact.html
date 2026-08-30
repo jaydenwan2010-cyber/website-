@@ -3,173 +3,169 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact Us — Liftoff</title>
-<meta name="description" content="Tell us about your project. We reply within 24 hours with next steps and a project plan.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+<title>Contact — BLUO CREATIVE</title>
+<meta name="description" content="Have an idea? Transmit it to the BLUO communication portal and let us turn it into a digital experience.">
+<meta name="theme-color" content="#050816">
+<meta property="og:title" content="Contact — BLUO CREATIVE">
+<meta property="og:description" content="Have an idea? Transmit it to the BLUO communication portal and let us turn it into a digital experience.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%23050816%22/><g fill=%22none%22 stroke-width=%226%22 stroke-linecap=%22round%22><path d=%22M22 14 H34 a8 8 0 0 1 0 16 H22%22 stroke=%22%231769ff%22/><path d=%22M22 14 V50%22 stroke=%22%23fff%22/><path d=%22M22 30 H38 a10 10 0 0 1 0 20 H22%22 stroke=%22%23fff%22/></g></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
-<header class="site-header">
-  <nav class="nav">
-    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="BLUO CREATIVE — home"><svg viewBox="0 0 232 58" role="img" aria-label="BLUO CREATIVE"><g fill="none" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5 H22 a9 9 0 0 1 0 18 H8" stroke="#1769ff"/><path d="M8 5 V37" stroke="#fff"/><path d="M8 21 H26 a9 9 0 0 1 0 18 H8" stroke="#fff"/><path d="M52 5 V39 H72" stroke="#fff"/><path d="M88 5 V25 a11 11 0 0 0 22 0 V5" stroke="#fff"/><path d="M142 5 a17 17 0 0 1 12 29 a17 17 0 0 1 -24 -24 a17 17 0 0 1 12 -5" stroke="#fff"/><path d="M142 5 a17 17 0 0 1 17 17" stroke="#1769ff"/></g><text x="60" y="55" fill="#fff" font-family="Space Grotesk, Inter, sans-serif" font-size="10" font-weight="600" letter-spacing="7.6">CREATIVE</text></svg></a>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="services.html">Services</a></li>
       <li><a href="projects.html">Projects</a></li>
-      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
     </ul>
-    <div class="nav-cta">
-      <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
-    </div>
-  </nav>
-</header>
-
+    <div class="nav-cta"><a class="btn btn-primary btn-sm" href="contact.html">Start a Project →</a></div>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a class="m-link" href="index.html">Home</a>
+  <a class="m-link" href="about.html">About</a>
+  <a class="m-link" href="services.html">Services</a>
+  <a class="m-link" href="projects.html">Projects</a>
+  <a class="m-link" href="contact.html">Contact</a>
+  <a class="btn btn-primary" href="contact.html">Start a Project →</a>
+</div>
 <main>
-  <section class="page-hero container">
-    <span class="eyebrow">Contact</span>
-    <h1>Let's build something great</h1>
-    <p>Tell us about your project and we'll get back to you within 24 hours.</p>
-  </section>
 
-  <section class="section-tight">
-    <div class="container contact-grid">
-      <div class="reveal">
-        <div id="form-success" class="form-success">Thanks! Your message has been sent — we'll be in touch within 24 hours.</div>
-        <form id="contact-form" novalidate>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="name">Full name</label>
-              <input type="text" id="name" name="name" required>
-              <span class="form-error">Please enter your name.</span>
-            </div>
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" required>
-              <span class="form-error">Please enter a valid email.</span>
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="company">Company (optional)</label>
-              <input type="text" id="company" name="company">
-            </div>
-            <div class="form-group">
-              <label for="budget">Project budget</label>
-              <select id="budget" name="budget" required>
-                <option value="">Select a range</option>
-                <option>Under $1,000</option>
-                <option>$1,000 – $3,000</option>
-                <option>$3,000 – $6,000</option>
-                <option>$6,000+</option>
-              </select>
-              <span class="form-error">Please select a budget range.</span>
-            </div>
-          </div>
-          <div class="form-group">
-            <label for="details">Tell us about your project</label>
-            <textarea id="details" name="details" placeholder="What are you looking to build? Any timeline in mind?" required></textarea>
-            <span class="form-error">Please share a few details about your project.</span>
-          </div>
-          <button type="submit" class="btn btn-primary btn-block">Send Message →</button>
-        </form>
-      </div>
+<section class="portal section" style="padding-top:calc(var(--nav-h) + clamp(4rem,11vh,7rem))">
+  <div class="shell">
+    <div class="section-head" style="max-width:70ch;position:relative;z-index:2">
+      <p class="eyebrow">BLUO communication portal</p>
+      <h1 class="grad-text" style="font-size:clamp(2.2rem,5.6vw,4.4rem);text-transform:uppercase">Let's build something that shouldn't exist yet.</h1>
+      <p class="lead">Have an idea? Let's turn it into a digital experience.</p>
+    </div>
 
-      <div class="reveal">
-        <div class="contact-info-card">
-          <div class="card-icon">✉️</div>
-          <div><h3>Email us</h3><p>hello@liftoffstudio.com</p></div>
+    <div class="portal-grid">
+      <form class="form-card" id="transmit-form" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="f-company">Company</label>
+            <input id="f-company" name="company" type="text" autocomplete="organization" placeholder="Company name">
+          </div>
         </div>
-        <div class="contact-info-card">
-          <div class="card-icon">📞</div>
-          <div><h3>Call us</h3><p>+1 (555) 012-3456</p></div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required>
+          </div>
+          <div class="field">
+            <label for="f-phone">Phone</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+60 00-000 0000">
+          </div>
         </div>
-        <div class="contact-info-card">
-          <div class="card-icon">📍</div>
-          <div><h3>Studio</h3><p>Remote-first, serving clients worldwide</p></div>
+        <div class="field">
+          <label for="f-need">What do you need?</label>
+          <select id="f-need" name="need" required>
+            <option value="" selected disabled>Select a service</option>
+            <option>Website</option>
+            <option>UI/UX</option>
+            <option>App</option>
+            <option>AI Chatbot</option>
+            <option>SEO</option>
+            <option>Company Profile</option>
+            <option>Logo Design</option>
+            <option>NFC Card</option>
+            <option>Video Ads</option>
+            <option>Other</option>
+          </select>
         </div>
-        <div class="contact-info-card">
-          <div class="card-icon">⏱️</div>
-          <div><h3>Response time</h3><p>We reply to every inquiry within 24 hours</p></div>
+        <div class="field">
+          <label for="f-msg">Tell us about the project</label>
+          <textarea id="f-msg" name="message" placeholder="Goals, timeline, anything already in motion…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg transmit" style="width:100%;justify-content:center">
+          <span class="beam" aria-hidden="true"></span>Transmit message →
+        </button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <p class="form-note">This demo form runs entirely in the browser — connect it to your inbox, CRM or automation of choice at launch.</p>
+      </form>
+
+      <div style="position:relative;z-index:2">
+        <div class="portal-stage" aria-hidden="true">
+          <div class="scene" id="scene-portal"></div>
+          <span class="portal-label">Portal online — awaiting transmission</span>
+        </div>
+        <h2 class="grad-text" style="font-size:clamp(1.6rem,3vw,2.4rem);margin-top:2rem">Signal received in one working day.</h2>
+        <p class="lead">Send the brief, the rough idea, or just the problem. We'll come back with a direction, a scope and an honest view of what it takes.</p>
+        <div class="contact-info">
+          <div class="info-card" data-reveal><span>Email</span><strong><a href="mailto:hello@bluocreative.com">hello@bluocreative.com</a></strong></div>
+          <div class="info-card" data-reveal style="--d:80ms"><span>Phone / WhatsApp</span><strong><a href="tel:+60000000000">+60 00-000 0000</a></strong></div>
+          <div class="info-card" data-reveal style="--d:160ms"><span>Studio hours</span><strong>Monday – Friday · 9:00 – 18:00</strong></div>
+          <div class="info-card" data-reveal style="--d:240ms"><span>New projects</span><strong>Currently accepting for this quarter</strong></div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section" style="background:var(--bg-soft);">
-    <div class="container" style="max-width:760px;">
-      <div class="section-head reveal">
-        <span class="eyebrow">FAQ</span>
-        <h2>Before you reach out</h2>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item reveal">
-          <div class="faq-q">What happens after I submit the form? <span class="plus">+</span></div>
-          <div class="faq-a"><p>We'll review your project details and reply within 24 hours with next steps, and a proposed scope and timeline.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">Do you work with businesses outside the US? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Yes — we're a remote-first studio and work with clients worldwide.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">I'm not sure what I need yet — can we still talk? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Absolutely. Most projects start with a quick call to figure out the right scope for your goals and budget.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
+<div class="transmission" aria-hidden="true">
+  <span class="ring"></span><span class="ring"></span><span class="ring"></span>
+  <p>Transmitting…</p>
+</div>
+
 </main>
-
 <footer class="site-footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-        <p>A small studio designing and building websites that launch businesses into orbit.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Twitter">𝕏</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="Dribbble">●</a>
-        </div>
+  <div class="shell">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <svg viewBox="0 0 232 58" role="img" aria-label="BLUO CREATIVE"><g fill="none" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5 H22 a9 9 0 0 1 0 18 H8" stroke="#1769ff"/><path d="M8 5 V37" stroke="#fff"/><path d="M8 21 H26 a9 9 0 0 1 0 18 H8" stroke="#fff"/><path d="M52 5 V39 H72" stroke="#fff"/><path d="M88 5 V25 a11 11 0 0 0 22 0 V5" stroke="#fff"/><path d="M142 5 a17 17 0 0 1 12 29 a17 17 0 0 1 -24 -24 a17 17 0 0 1 12 -5" stroke="#fff"/><path d="M142 5 a17 17 0 0 1 17 17" stroke="#1769ff"/></g><text x="60" y="55" fill="#fff" font-family="Space Grotesk, Inter, sans-serif" font-size="10" font-weight="600" letter-spacing="7.6">CREATIVE</text></svg>
+        <p>A digital creative studio building websites, brands, apps and AI experiences that businesses are remembered for.</p>
       </div>
-      <div class="footer-col">
-        <h4>Company</h4>
+      <div>
+        <h4>Studio</h4>
         <ul>
           <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Services</h4>
+      <div>
+        <h4>Capabilities</h4>
         <ul>
-          <li><a href="services.html">Web Design</a></li>
-          <li><a href="services.html">Development</a></li>
-          <li><a href="services.html">E-Commerce</a></li>
-          <li><a href="services.html">SEO & Growth</a></li>
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">UI/UX Design</a></li>
+          <li><a href="services.html">AI Chatbots</a></li>
+          <li><a href="services.html">SEO</a></li>
+          <li><a href="services.html">NFC Company Cards</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Stay updated</h4>
-        <p style="font-size:14px;margin-bottom:12px;">Occasional tips on web design and growth. No spam.</p>
-        <form class="newsletter">
-          <input type="email" placeholder="you@email.com" required>
-          <button type="submit" class="btn btn-primary btn-sm">Join</button>
-        </form>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="mailto:hello@bluocreative.com">hello@bluocreative.com</a></li>
+          <li><a href="tel:+60000000000">+60 00-000 0000</a></li>
+          <li><a href="contact.html">Start a project</a></li>
+        </ul>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Liftoff Studio. All rights reserved.</span>
-      <span>Made with ❤ for ambitious businesses.</span>
+    <div class="foot-bottom">
+      <span>© <span data-year></span> BLUO CREATIVE. All rights reserved.</span>
+      <span>Built inside the BLUO universe.</span>
     </div>
   </div>
 </footer>
-
-<script src="assets/js/main.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="assets/js/universe.js" defer></script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

@@ -3,239 +3,260 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Services & Pricing — Liftoff</title>
-<meta name="description" content="Website design, development, e-commerce, SEO and care plans. Transparent pricing, fixed timelines.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+<title>Services — BLUO CREATIVE</title>
+<meta name="description" content="Web development, UI/UX, apps, AI chatbots, SEO, digital company profiles, logo design, NFC cards and video ads.">
+<meta name="theme-color" content="#050816">
+<meta property="og:title" content="Services — BLUO CREATIVE">
+<meta property="og:description" content="Web development, UI/UX, apps, AI chatbots, SEO, digital company profiles, logo design, NFC cards and video ads.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%23050816%22/><g fill=%22none%22 stroke-width=%226%22 stroke-linecap=%22round%22><path d=%22M22 14 H34 a8 8 0 0 1 0 16 H22%22 stroke=%22%231769ff%22/><path d=%22M22 14 V50%22 stroke=%22%23fff%22/><path d=%22M22 30 H38 a10 10 0 0 1 0 20 H22%22 stroke=%22%23fff%22/></g></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
-<header class="site-header">
-  <nav class="nav">
-    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="BLUO CREATIVE — home"><svg viewBox="0 0 232 58" role="img" aria-label="BLUO CREATIVE"><g fill="none" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5 H22 a9 9 0 0 1 0 18 H8" stroke="#1769ff"/><path d="M8 5 V37" stroke="#fff"/><path d="M8 21 H26 a9 9 0 0 1 0 18 H8" stroke="#fff"/><path d="M52 5 V39 H72" stroke="#fff"/><path d="M88 5 V25 a11 11 0 0 0 22 0 V5" stroke="#fff"/><path d="M142 5 a17 17 0 0 1 12 29 a17 17 0 0 1 -24 -24 a17 17 0 0 1 12 -5" stroke="#fff"/><path d="M142 5 a17 17 0 0 1 17 17" stroke="#1769ff"/></g><text x="60" y="55" fill="#fff" font-family="Space Grotesk, Inter, sans-serif" font-size="10" font-weight="600" letter-spacing="7.6">CREATIVE</text></svg></a>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
-      <li><a href="services.html">Services</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
       <li><a href="projects.html">Projects</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <div class="nav-cta">
-      <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
-    </div>
-  </nav>
-</header>
-
+    <div class="nav-cta"><a class="btn btn-primary btn-sm" href="contact.html">Start a Project →</a></div>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a class="m-link" href="index.html">Home</a>
+  <a class="m-link" href="about.html">About</a>
+  <a class="m-link" href="services.html">Services</a>
+  <a class="m-link" href="projects.html">Projects</a>
+  <a class="m-link" href="contact.html">Contact</a>
+  <a class="btn btn-primary" href="contact.html">Start a Project →</a>
+</div>
 <main>
-  <section class="page-hero container">
-    <span class="eyebrow">Services</span>
-    <h1>Everything you need to get online and grow</h1>
-    <p>Pick a single service or a full build — every project comes with fixed pricing and a clear timeline.</p>
-  </section>
 
-  <section class="section-tight">
-    <div class="container">
-      <div class="service-row reveal">
-        <div class="card-icon">🎨</div>
-        <div>
-          <h3>Website Design</h3>
-          <p>Custom, on-brand visual design for every page of your site — no generic templates.</p>
-          <ul class="service-includes">
-            <li>Custom UI design</li><li>Mobile-first layouts</li><li>Brand style guide</li><li>Up to 2 revision rounds</li>
-          </ul>
-        </div>
+<section class="page-hero">
+  <div class="scene" id="scene-ambient" data-mascot="true" aria-hidden="true"></div>
+  <div class="shell" style="position:relative;z-index:2">
+    <p class="eyebrow">Capabilities</p>
+    <h1 class="grad-text">What we create</h1>
+    <p class="lead">Nine disciplines, one studio. Open any world below to see how we build it.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:1rem">
+  <div class="shell">
+    <div class="svc-list">
+      <div class="svc-row">
+        <button class="svc-head" aria-expanded="false">
+          <span class="n">01</span>
+          <h3>Web Development</h3>
+          <span class="hint">Explore service</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="svc-panel"><div><div class="svc-panel-inner">
+          <div>
+            <p>High-performance websites designed to turn visitors into customers.</p>
+            <ul class="svc-points"><li>Custom builds, no bloated templates</li><li>Core Web Vitals tuned before launch</li><li>CMS and integrations your team can run</li></ul>
+            <a class="btn btn-ghost btn-sm" href="contact.html">Explore Service →</a>
+          </div>
+          <div class="svc-art"><svg viewBox="0 0 240 180" fill="none"><rect x="20" y="24" width="200" height="132" rx="12" stroke="#4d8dff" stroke-width="2"/><path d="M20 56h200" stroke="#4d8dff" stroke-width="2"/><circle cx="38" cy="40" r="4" fill="#38bdf8"/><circle cx="52" cy="40" r="4" fill="#4d8dff" opacity=".6"/><rect x="40" y="76" width="80" height="10" rx="5" fill="#fff" opacity=".7"/><rect x="40" y="96" width="56" height="8" rx="4" fill="#fff" opacity=".3"/><rect x="40" y="118" width="52" height="18" rx="9" fill="#1769ff"/><rect x="140" y="76" width="62" height="60" rx="10" fill="#38bdf8" opacity=".3"/></svg></div>
+        </div></div></div>
       </div>
-      <div class="service-row reveal">
-        <div class="card-icon">💻</div>
-        <div>
-          <h3>Website Development</h3>
-          <p>Clean, fast, responsive builds using modern frameworks and best practices.</p>
-          <ul class="service-includes">
-            <li>Responsive build</li><li>SEO-friendly markup</li><li>CMS integration</li><li>Performance tuning</li>
-          </ul>
-        </div>
+      <div class="svc-row">
+        <button class="svc-head" aria-expanded="false">
+          <span class="n">02</span>
+          <h3>UI/UX Design</h3>
+          <span class="hint">Explore service</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="svc-panel"><div><div class="svc-panel-inner">
+          <div>
+            <p>Beautiful interfaces designed around real user experiences.</p>
+            <ul class="svc-points"><li>Research, flows and prototypes</li><li>Design systems that scale</li><li>Accessibility built in, not bolted on</li></ul>
+            <a class="btn btn-ghost btn-sm" href="contact.html">Explore Service →</a>
+          </div>
+          <div class="svc-art"><svg viewBox="0 0 240 180" fill="none" stroke="#38bdf8" stroke-width="2"><circle cx="120" cy="90" r="58"/><path d="M120 32v116M62 90h116"/><circle cx="120" cy="90" r="18" fill="#4d8dff" fill-opacity=".35"/><circle cx="158" cy="52" r="8" fill="#38bdf8"/></svg></div>
+        </div></div></div>
       </div>
-      <div class="service-row reveal">
-        <div class="card-icon">🛒</div>
-        <div>
-          <h3>E-Commerce Stores</h3>
-          <p>Online stores designed to convert, from product pages to checkout.</p>
-          <ul class="service-includes">
-            <li>Product catalog setup</li><li>Secure checkout</li><li>Inventory & shipping config</li><li>Payment integration</li>
-          </ul>
-        </div>
+      <div class="svc-row">
+        <button class="svc-head" aria-expanded="false">
+          <span class="n">03</span>
+          <h3>App Development</h3>
+          <span class="hint">Explore service</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="svc-panel"><div><div class="svc-panel-inner">
+          <div>
+            <p>Modern mobile applications designed for performance and usability.</p>
+            <ul class="svc-points"><li>iOS, Android and cross-platform</li><li>Offline-ready, fast by default</li><li>Analytics and release pipeline included</li></ul>
+            <a class="btn btn-ghost btn-sm" href="contact.html">Explore Service →</a>
+          </div>
+          <div class="svc-art"><svg viewBox="0 0 240 180" fill="none" stroke="#4d8dff" stroke-width="2"><rect x="92" y="14" width="56" height="152" rx="14"/><rect x="104" y="40" width="32" height="8" rx="4" fill="#38bdf8" stroke="none"/><rect x="104" y="60" width="32" height="40" rx="8" fill="#1769ff" fill-opacity=".4" stroke="none"/><rect x="104" y="112" width="32" height="8" rx="4" fill="#fff" fill-opacity=".4" stroke="none"/><path d="M52 60l-18 30 18 30M188 60l18 30-18 30"/></svg></div>
+        </div></div></div>
       </div>
-      <div class="service-row reveal">
-        <div class="card-icon">🔄</div>
-        <div>
-          <h3>Website Redesign</h3>
-          <p>Give your existing site a modern, faster, better-converting overhaul.</p>
-          <ul class="service-includes">
-            <li>UX audit</li><li>Visual refresh</li><li>Content migration</li><li>Speed optimization</li>
-          </ul>
-        </div>
+      <div class="svc-row">
+        <button class="svc-head" aria-expanded="false">
+          <span class="n">04</span>
+          <h3>AI Chatbots</h3>
+          <span class="hint">Explore service</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="svc-panel"><div><div class="svc-panel-inner">
+          <div>
+            <p>Intelligent AI assistants that help businesses communicate, automate and convert.</p>
+            <ul class="svc-points"><li>Trained on your products and tone</li><li>Handover to humans when it matters</li><li>Connected to CRM, WhatsApp and web</li></ul>
+            <a class="btn btn-ghost btn-sm" href="contact.html">Explore Service →</a>
+          </div>
+          <div class="svc-art"><svg viewBox="0 0 240 180" fill="none" stroke="#38bdf8" stroke-width="2"><rect x="56" y="52" width="128" height="86" rx="26"/><path d="M120 24v28M96 92h.01M144 92h.01M104 114h32"/><circle cx="120" cy="20" r="6" fill="#38bdf8"/><path d="M44 92h-14M210 92h-14"/></svg></div>
+        </div></div></div>
       </div>
-      <div class="service-row reveal">
-        <div class="card-icon">📈</div>
-        <div>
-          <h3>SEO & Content</h3>
-          <p>On-page SEO and copywriting so customers can actually find you.</p>
-          <ul class="service-includes">
-            <li>Keyword research</li><li>On-page SEO</li><li>Copywriting</li><li>Analytics setup</li>
-          </ul>
-        </div>
+      <div class="svc-row">
+        <button class="svc-head" aria-expanded="false">
+          <span class="n">05</span>
+          <h3>SEO</h3>
+          <span class="hint">Explore service</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="svc-panel"><div><div class="svc-panel-inner">
+          <div>
+            <p>Search strategies designed to increase visibility and bring more qualified traffic.</p>
+            <ul class="svc-points"><li>Technical, content and local SEO</li><li>Keyword and competitor mapping</li><li>Monthly reporting on what moved</li></ul>
+            <a class="btn btn-ghost btn-sm" href="contact.html">Explore Service →</a>
+          </div>
+          <div class="svc-art"><svg viewBox="0 0 240 180" fill="none" stroke="#4d8dff" stroke-width="2"><circle cx="104" cy="80" r="44"/><path d="M136 112l40 40"/><path d="M84 88l14-18 14 14 18-26" stroke="#38bdf8"/></svg></div>
+        </div></div></div>
       </div>
-      <div class="service-row reveal">
-        <div class="card-icon">🛡️</div>
-        <div>
-          <h3>Care Plans & Maintenance</h3>
-          <p>Ongoing updates, monitoring and small edits so your site stays fast and secure.</p>
-          <ul class="service-includes">
-            <li>Uptime monitoring</li><li>Monthly updates</li><li>Backups</li><li>Priority support</li>
-          </ul>
-        </div>
+      <div class="svc-row">
+        <button class="svc-head" aria-expanded="false">
+          <span class="n">06</span>
+          <h3>Digital Company Profile</h3>
+          <span class="hint">Explore service</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="svc-panel"><div><div class="svc-panel-inner">
+          <div>
+            <p>Interactive digital company profiles that replace traditional static PDFs.</p>
+            <ul class="svc-points"><li>Shareable by link or QR</li><li>Always current, instantly updated</li><li>Trackable views and engagement</li></ul>
+            <a class="btn btn-ghost btn-sm" href="contact.html">Explore Service →</a>
+          </div>
+          <div class="svc-art"><svg viewBox="0 0 240 180" fill="none" stroke="#38bdf8" stroke-width="2"><rect x="34" y="26" width="100" height="128" rx="10"/><rect x="120" y="46" width="86" height="108" rx="10" fill="#0d2255"/><rect x="136" y="66" width="54" height="8" rx="4" fill="#4d8dff" stroke="none"/><rect x="136" y="84" width="40" height="6" rx="3" fill="#fff" fill-opacity=".4" stroke="none"/><rect x="136" y="104" width="54" height="30" rx="8" fill="#1769ff" fill-opacity=".4" stroke="none"/></svg></div>
+        </div></div></div>
+      </div>
+      <div class="svc-row">
+        <button class="svc-head" aria-expanded="false">
+          <span class="n">07</span>
+          <h3>Digital Logo Design</h3>
+          <span class="hint">Explore service</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="svc-panel"><div><div class="svc-panel-inner">
+          <div>
+            <p>Distinctive visual identities designed for modern brands.</p>
+            <ul class="svc-points"><li>Concept, mark and full lockups</li><li>Colour, type and usage rules</li><li>Files ready for web, print and social</li></ul>
+            <a class="btn btn-ghost btn-sm" href="contact.html">Explore Service →</a>
+          </div>
+          <div class="svc-art"><svg viewBox="0 0 240 180" fill="none" stroke="#4d8dff" stroke-width="2"><path d="M120 26l16 34 38 5-27 26 7 38-34-19-34 19 7-38-27-26 38-5z"/><circle cx="120" cy="94" r="14" fill="#38bdf8" fill-opacity=".4"/></svg></div>
+        </div></div></div>
+      </div>
+      <div class="svc-row">
+        <button class="svc-head" aria-expanded="false">
+          <span class="n">08</span>
+          <h3>NFC Company Card</h3>
+          <span class="hint">Explore service</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="svc-panel"><div><div class="svc-panel-inner">
+          <div>
+            <p>Smart digital business cards powered by NFC technology.</p>
+            <ul class="svc-points"><li>One tap shares your full profile</li><li>No app needed for the receiver</li><li>Update details any time, instantly</li></ul>
+            <a class="btn btn-ghost btn-sm" href="contact.html">Explore Service →</a>
+          </div>
+          <div class="svc-art"><svg viewBox="0 0 240 180" fill="none" stroke="#38bdf8" stroke-width="2"><rect x="30" y="46" width="128" height="88" rx="14"/><circle cx="66" cy="82" r="12" fill="#1769ff" stroke="none"/><rect x="88" y="74" width="52" height="8" rx="4" fill="#fff" fill-opacity=".7" stroke="none"/><rect x="88" y="92" width="34" height="6" rx="3" fill="#fff" fill-opacity=".35" stroke="none"/><path d="M176 74a18 18 0 0 1 0 32M190 62a32 32 0 0 1 0 56M204 50a46 46 0 0 1 0 80"/></svg></div>
+        </div></div></div>
+      </div>
+      <div class="svc-row">
+        <button class="svc-head" aria-expanded="false">
+          <span class="n">09</span>
+          <h3>Video Ads & Marketing</h3>
+          <span class="hint">Explore service</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="svc-panel"><div><div class="svc-panel-inner">
+          <div>
+            <p>High-impact visual content designed for social media and digital advertising.</p>
+            <ul class="svc-points"><li>Short-form video and motion graphics</li><li>Campaign creative that converts</li><li>Paid social strategy and reporting</li></ul>
+            <a class="btn btn-ghost btn-sm" href="contact.html">Explore Service →</a>
+          </div>
+          <div class="svc-art"><svg viewBox="0 0 240 180" fill="none" stroke="#4d8dff" stroke-width="2"><rect x="30" y="46" width="120" height="88" rx="12"/><path d="M150 74l56-26v84l-56-26z"/><path d="M78 74l30 16-30 16z" fill="#38bdf8" fill-opacity=".6" stroke="none"/></svg></div>
+        </div></div></div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section" style="background:var(--bg-soft);">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Pricing</span>
-        <h2>Simple, transparent packages</h2>
-        <p>Every plan includes strategy, design, development and a full launch checklist.</p>
-      </div>
-      <div class="pricing-grid">
-        <div class="price-card reveal">
-          <h3>Launch</h3>
-          <p>A polished single-page site to get you online fast.</p>
-          <div class="price">$900<span>/one-time</span></div>
-          <ul>
-            <li>1-page custom site</li>
-            <li>Mobile responsive</li>
-            <li>Contact form</li>
-            <li>7-day delivery</li>
-          </ul>
-          <a href="contact.html" class="btn btn-outline btn-block">Get started</a>
-        </div>
-        <div class="price-card featured reveal">
-          <span class="tag">Most popular</span>
-          <h3>Orbit</h3>
-          <p>A full multi-page website for growing businesses.</p>
-          <div class="price">$2,400<span>/one-time</span></div>
-          <ul>
-            <li>Up to 5 pages</li>
-            <li>Custom design system</li>
-            <li>Basic SEO setup</li>
-            <li>14-day delivery</li>
-          </ul>
-          <a href="contact.html" class="btn btn-primary btn-block">Get started</a>
-        </div>
-        <div class="price-card reveal">
-          <h3>Galaxy</h3>
-          <p>E-commerce or a fully custom, complex build.</p>
-          <div class="price">From $4,800<span>/one-time</span></div>
-          <ul>
-            <li>Unlimited pages</li>
-            <li>E-commerce / integrations</li>
-            <li>Advanced SEO & content</li>
-            <li>Dedicated project lead</li>
-          </ul>
-          <a href="contact.html" class="btn btn-outline btn-block">Get started</a>
-        </div>
-      </div>
+<section class="section" style="padding-top:0">
+  <div class="shell">
+    <div class="cta-band" data-reveal>
+      <p class="eyebrow" style="display:inline-flex">Not sure where to start?</p>
+      <h2 class="grad-text">Tell us the problem. We'll pick the tools.</h2>
+      <p class="lead">One conversation is usually enough to map the right path forward.</p>
+      <a class="btn btn-primary btn-lg" href="contact.html">Start a project →</a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section">
-    <div class="container" style="max-width:760px;">
-      <div class="section-head reveal">
-        <span class="eyebrow">FAQ</span>
-        <h2>Common questions</h2>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item reveal">
-          <div class="faq-q">How long does a project take? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Most single-page sites launch in about a week; full multi-page sites typically take 2–4 weeks depending on scope.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">Do you write the content too? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Yes — copywriting can be added to any package, or you can supply your own content.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">What if I need changes after launch? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Every project includes a 30-day support window, and our Care Plan covers ongoing updates after that.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <div class="faq-q">Do you offer payment plans? <span class="plus">+</span></div>
-          <div class="faq-a"><p>Yes, most projects are split 50% upfront and 50% at launch. Larger builds can be split further.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="cta-banner reveal">
-        <h2>Not sure which plan fits?</h2>
-        <p>Tell us about your business and we'll recommend the right package.</p>
-        <div class="cta-actions">
-          <a href="contact.html" class="btn btn-primary">Talk to us →</a>
-        </div>
-      </div>
-    </div>
-  </section>
 </main>
-
 <footer class="site-footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-        <p>A small studio designing and building websites that launch businesses into orbit.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Twitter">𝕏</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="Dribbble">●</a>
-        </div>
+  <div class="shell">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <svg viewBox="0 0 232 58" role="img" aria-label="BLUO CREATIVE"><g fill="none" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5 H22 a9 9 0 0 1 0 18 H8" stroke="#1769ff"/><path d="M8 5 V37" stroke="#fff"/><path d="M8 21 H26 a9 9 0 0 1 0 18 H8" stroke="#fff"/><path d="M52 5 V39 H72" stroke="#fff"/><path d="M88 5 V25 a11 11 0 0 0 22 0 V5" stroke="#fff"/><path d="M142 5 a17 17 0 0 1 12 29 a17 17 0 0 1 -24 -24 a17 17 0 0 1 12 -5" stroke="#fff"/><path d="M142 5 a17 17 0 0 1 17 17" stroke="#1769ff"/></g><text x="60" y="55" fill="#fff" font-family="Space Grotesk, Inter, sans-serif" font-size="10" font-weight="600" letter-spacing="7.6">CREATIVE</text></svg>
+        <p>A digital creative studio building websites, brands, apps and AI experiences that businesses are remembered for.</p>
       </div>
-      <div class="footer-col">
-        <h4>Company</h4>
+      <div>
+        <h4>Studio</h4>
         <ul>
           <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Services</h4>
+      <div>
+        <h4>Capabilities</h4>
         <ul>
-          <li><a href="services.html">Web Design</a></li>
-          <li><a href="services.html">Development</a></li>
-          <li><a href="services.html">E-Commerce</a></li>
-          <li><a href="services.html">SEO & Growth</a></li>
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">UI/UX Design</a></li>
+          <li><a href="services.html">AI Chatbots</a></li>
+          <li><a href="services.html">SEO</a></li>
+          <li><a href="services.html">NFC Company Cards</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Stay updated</h4>
-        <p style="font-size:14px;margin-bottom:12px;">Occasional tips on web design and growth. No spam.</p>
-        <form class="newsletter">
-          <input type="email" placeholder="you@email.com" required>
-          <button type="submit" class="btn btn-primary btn-sm">Join</button>
-        </form>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="mailto:hello@bluocreative.com">hello@bluocreative.com</a></li>
+          <li><a href="tel:+60000000000">+60 00-000 0000</a></li>
+          <li><a href="contact.html">Start a project</a></li>
+        </ul>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Liftoff Studio. All rights reserved.</span>
-      <span>Made with ❤ for ambitious businesses.</span>
+    <div class="foot-bottom">
+      <span>© <span data-year></span> BLUO CREATIVE. All rights reserved.</span>
+      <span>Built inside the BLUO universe.</span>
     </div>
   </div>
 </footer>
-
-<script src="assets/js/main.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="assets/js/universe.js" defer></script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

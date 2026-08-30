@@ -3,171 +3,192 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About Us — Liftoff</title>
-<meta name="description" content="Meet Liftoff, a small studio of designers and developers on a mission to help ambitious businesses launch better websites.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+<title>About — BLUO CREATIVE</title>
+<meta name="description" content="We are BLUO CREATIVE: strategy, design, technology and AI combined into digital experiences people remember.">
+<meta name="theme-color" content="#050816">
+<meta property="og:title" content="About — BLUO CREATIVE">
+<meta property="og:description" content="We are BLUO CREATIVE: strategy, design, technology and AI combined into digital experiences people remember.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%23050816%22/><g fill=%22none%22 stroke-width=%226%22 stroke-linecap=%22round%22><path d=%22M22 14 H34 a8 8 0 0 1 0 16 H22%22 stroke=%22%231769ff%22/><path d=%22M22 14 V50%22 stroke=%22%23fff%22/><path d=%22M22 30 H38 a10 10 0 0 1 0 20 H22%22 stroke=%22%23fff%22/></g></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
-<header class="site-header">
-  <nav class="nav">
-    <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="BLUO CREATIVE — home"><svg viewBox="0 0 232 58" role="img" aria-label="BLUO CREATIVE"><g fill="none" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5 H22 a9 9 0 0 1 0 18 H8" stroke="#1769ff"/><path d="M8 5 V37" stroke="#fff"/><path d="M8 21 H26 a9 9 0 0 1 0 18 H8" stroke="#fff"/><path d="M52 5 V39 H72" stroke="#fff"/><path d="M88 5 V25 a11 11 0 0 0 22 0 V5" stroke="#fff"/><path d="M142 5 a17 17 0 0 1 12 29 a17 17 0 0 1 -24 -24 a17 17 0 0 1 12 -5" stroke="#fff"/><path d="M142 5 a17 17 0 0 1 17 17" stroke="#1769ff"/></g><text x="60" y="55" fill="#fff" font-family="Space Grotesk, Inter, sans-serif" font-size="10" font-weight="600" letter-spacing="7.6">CREATIVE</text></svg></a>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
+      <li><a href="about.html" class="active">About</a></li>
       <li><a href="services.html">Services</a></li>
       <li><a href="projects.html">Projects</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <div class="nav-cta">
-      <a href="contact.html" class="btn btn-primary btn-sm">Start a Project</a>
-    </div>
-  </nav>
-</header>
-
+    <div class="nav-cta"><a class="btn btn-primary btn-sm" href="contact.html">Start a Project →</a></div>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a class="m-link" href="index.html">Home</a>
+  <a class="m-link" href="about.html">About</a>
+  <a class="m-link" href="services.html">Services</a>
+  <a class="m-link" href="projects.html">Projects</a>
+  <a class="m-link" href="contact.html">Contact</a>
+  <a class="btn btn-primary" href="contact.html">Start a Project →</a>
+</div>
 <main>
-  <section class="page-hero container">
-    <span class="eyebrow">About us</span>
-    <h1>We're a small crew on a mission to make the web better.</h1>
-    <p>Liftoff is a website design & development studio founded on a simple idea: every business deserves a site that looks great, loads fast, and actually brings in customers.</p>
-  </section>
 
-  <section class="section">
-    <div class="container grid-2" style="align-items:center;">
-      <div class="reveal">
-        <span class="eyebrow">Our story</span>
-        <h2 style="font-size:32px;">Started by people tired of slow, bloated websites</h2>
-        <p>Liftoff started in a home office with one laptop and a frustration: too many small businesses were stuck with clunky, outdated websites built on bloated templates. We set out to prove that fast, beautiful, custom websites don't need to take months or cost a fortune.</p>
-        <p>Today we've helped over a hundred businesses — from local shops to growing SaaS startups — launch sites they're proud of, built on modern, maintainable code.</p>
+<section class="page-hero">
+  <div class="scene" id="scene-ambient" data-mascot="true" aria-hidden="true"></div>
+  <div class="shell" style="position:relative;z-index:2">
+    <p class="eyebrow">Origin story</p>
+    <h1 class="grad-text">We are<br>BLUO Creative.</h1>
+    <p class="lead">We transform ideas into digital experiences that people remember.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:2rem">
+  <div class="shell">
+    <div class="grid grid-2" style="gap:clamp(2rem,5vw,4rem);align-items:start">
+      <div data-reveal>
+        <h2 class="grad-text">Strategy + Design + Technology + AI.</h2>
       </div>
-      <div class="reveal" style="border-radius:var(--radius-lg);overflow:hidden;min-height:340px;background:linear-gradient(160deg,var(--sky-1),var(--sky-3));display:flex;align-items:center;justify-content:center;">
-        <span style="font-size:96px;">🚀</span>
+      <div data-reveal style="--d:120ms">
+        <p class="lead">BLUO CREATIVE is a digital creative studio built around a simple belief: a business is judged by its digital experience long before anyone meets the team behind it.</p>
+        <p class="lead">So we combine strategy, design, technology and AI to create digital experiences that help businesses stand out — and keep working long after launch day.</p>
       </div>
     </div>
-  </section>
 
-  <section class="section" style="background:var(--bg-soft);">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">What we believe</span>
-        <h2>Our values</h2>
+    <div class="stat-row">
+      <div class="stat" data-reveal><strong>9</strong><span>Core disciplines</span></div>
+      <div class="stat" data-reveal style="--d:80ms"><strong>1</strong><span>Connected studio</span></div>
+      <div class="stat" data-reveal style="--d:160ms"><strong>100%</strong><span>Custom built</span></div>
+      <div class="stat" data-reveal style="--d:240ms"><strong>∞</strong><span>Ideas in orbit</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY / TIMELINE ============ -->
+<section class="journey" style="position:relative;padding:clamp(4rem,10vh,7rem) 0 clamp(6rem,14vh,10rem)">
+  <div class="shell" style="position:relative;z-index:2">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">How we work</p>
+      <h2 class="grad-text">Idea → Design → Build → Launch → Grow.</h2>
+      <p class="lead">A process built for momentum. Every stage produces something you can see, test and decide on.</p>
+    </div>
+    <div class="journey-track" aria-hidden="true"><div class="scene" id="scene-journey"></div></div>
+    <div class="timeline">
+      <div class="tl-step" data-reveal>
+        <div class="tl-dot"><svg width="34" height="34" viewBox="0 0 40 40" fill="none" stroke="#38bdf8" stroke-width="1.7"><path d="M20 5a11 11 0 0 1 6 20v4h-12v-4A11 11 0 0 1 20 5z"/><path d="M16 34h8"/></svg></div>
+        <h3>01 — Idea</h3>
+        <p>We map the business goal, the audience and the opportunity before a single pixel exists.</p>
       </div>
-      <div class="value-grid">
-        <div class="card reveal">
-          <div class="card-icon">🛠️</div>
-          <h3>Craftsmanship</h3>
-          <p>We sweat the details — spacing, speed, copy, every pixel.</p>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">⚡</div>
-          <h3>Speed</h3>
-          <p>Clear scope, tight timelines, no projects stuck in limbo.</p>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">🔍</div>
-          <h3>Transparency</h3>
-          <p>Fixed pricing, honest timelines, no surprise invoices.</p>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">🤝</div>
-          <h3>Partnership</h3>
-          <p>We stick around after launch — your growth is our goal too.</p>
-        </div>
+      <div class="tl-step" data-reveal style="--d:90ms">
+        <div class="tl-dot"><svg width="34" height="34" viewBox="0 0 40 40" fill="none" stroke="#4d8dff" stroke-width="1.7"><circle cx="20" cy="20" r="13"/><path d="M20 7v26M7 20h26"/></svg></div>
+        <h3>02 — Design</h3>
+        <p>Interface, identity and motion are designed together so the experience feels like one idea.</p>
+      </div>
+      <div class="tl-step" data-reveal style="--d:180ms">
+        <div class="tl-dot"><svg width="34" height="34" viewBox="0 0 40 40" fill="none" stroke="#38bdf8" stroke-width="1.7"><rect x="7" y="7" width="26" height="26" rx="6"/><path d="M15 20l4 4 7-8"/></svg></div>
+        <h3>03 — Build</h3>
+        <p>Clean, fast, scalable engineering — with AI and automation wired in where it earns its place.</p>
+      </div>
+      <div class="tl-step" data-reveal style="--d:270ms">
+        <div class="tl-dot"><svg width="34" height="34" viewBox="0 0 40 40" fill="none" stroke="#4d8dff" stroke-width="1.7"><path d="M20 5c7 5 10 12 10 20l-10 10-10-10c0-8 3-15 10-20z"/><circle cx="20" cy="18" r="4"/></svg></div>
+        <h3>04 — Launch</h3>
+        <p>Performance, accessibility and search fundamentals checked before we go live, not after.</p>
+      </div>
+      <div class="tl-step" data-reveal style="--d:360ms">
+        <div class="tl-dot"><svg width="34" height="34" viewBox="0 0 40 40" fill="none" stroke="#38bdf8" stroke-width="1.7"><path d="M7 31l8-9 6 5 12-15"/><path d="M25 12h8v8"/></svg></div>
+        <h3>05 — Grow</h3>
+        <p>Then we optimise: content, SEO, campaigns and conversion — measured against real results.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">The crew</span>
-        <h2>Meet the team</h2>
-        <p>A small, senior team — no account managers, no hand-offs, just the people building your site.</p>
-      </div>
-      <div class="grid-4">
-        <div class="team-card reveal">
-          <div class="team-avatar" style="background:linear-gradient(135deg,var(--accent),#ffb199);">AL</div>
-          <h3>Ava Lin</h3><span>Founder & Designer</span>
-        </div>
-        <div class="team-card reveal">
-          <div class="team-avatar" style="background:linear-gradient(135deg,var(--accent-2),#8ec5ff);">MR</div>
-          <h3>Marco Reyes</h3><span>Lead Developer</span>
-        </div>
-        <div class="team-card reveal">
-          <div class="team-avatar" style="background:linear-gradient(135deg,var(--accent-3),#7fe0b3);">SP</div>
-          <h3>Sana Patel</h3><span>Product Designer</span>
-        </div>
-        <div class="team-card reveal">
-          <div class="team-avatar" style="background:linear-gradient(135deg,#a78bfa,#f0abfc);">TW</div>
-          <h3>Theo Walsh</h3><span>Growth & SEO</span>
-        </div>
-      </div>
+<!-- ============ PRINCIPLES ============ -->
+<section class="section" style="padding-top:0">
+  <div class="shell">
+    <div class="grid grid-3">
+      <article class="holo tilt svc-card" data-reveal>
+        <span class="svc-num">Principle 01</span>
+        <h3>Creative Thinking</h3>
+        <p>We don't believe in ordinary digital experiences. Every project starts with a question nobody else asked.</p>
+      </article>
+      <article class="holo tilt svc-card" data-reveal style="--d:100ms">
+        <span class="svc-num">Principle 02</span>
+        <h3>Smart Technology</h3>
+        <p>We use modern technology, AI and automation to build smarter solutions that save time and scale cleanly.</p>
+      </article>
+      <article class="holo tilt svc-card" data-reveal style="--d:200ms">
+        <span class="svc-num">Principle 03</span>
+        <h3>Design That Performs</h3>
+        <p>Beautiful design should not only look good. It should create results — leads, sales and loyalty.</p>
+      </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section">
-    <div class="container">
-      <div class="cta-banner reveal">
-        <h2>Want to work with us?</h2>
-        <p>We take on a limited number of projects each month to keep quality high.</p>
-        <div class="cta-actions">
-          <a href="contact.html" class="btn btn-primary">Start a Project →</a>
-        </div>
-      </div>
+<section class="section" style="padding-top:0">
+  <div class="shell">
+    <div class="cta-band" data-reveal>
+      <p class="eyebrow" style="display:inline-flex">Next step</p>
+      <h2 class="grad-text">Let's build your next digital experience.</h2>
+      <p class="lead">Tell us the goal. We will design the universe around it.</p>
+      <a class="btn btn-primary btn-lg" href="contact.html">Start a project →</a>
     </div>
-  </section>
+  </div>
+</section>
+
 </main>
-
 <footer class="site-footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="logo"><span class="logo-mark">🚀</span> Liftoff</a>
-        <p>A small studio designing and building websites that launch businesses into orbit.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Twitter">𝕏</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="Dribbble">●</a>
-        </div>
+  <div class="shell">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <svg viewBox="0 0 232 58" role="img" aria-label="BLUO CREATIVE"><g fill="none" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5 H22 a9 9 0 0 1 0 18 H8" stroke="#1769ff"/><path d="M8 5 V37" stroke="#fff"/><path d="M8 21 H26 a9 9 0 0 1 0 18 H8" stroke="#fff"/><path d="M52 5 V39 H72" stroke="#fff"/><path d="M88 5 V25 a11 11 0 0 0 22 0 V5" stroke="#fff"/><path d="M142 5 a17 17 0 0 1 12 29 a17 17 0 0 1 -24 -24 a17 17 0 0 1 12 -5" stroke="#fff"/><path d="M142 5 a17 17 0 0 1 17 17" stroke="#1769ff"/></g><text x="60" y="55" fill="#fff" font-family="Space Grotesk, Inter, sans-serif" font-size="10" font-weight="600" letter-spacing="7.6">CREATIVE</text></svg>
+        <p>A digital creative studio building websites, brands, apps and AI experiences that businesses are remembered for.</p>
       </div>
-      <div class="footer-col">
-        <h4>Company</h4>
+      <div>
+        <h4>Studio</h4>
         <ul>
           <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Services</h4>
+      <div>
+        <h4>Capabilities</h4>
         <ul>
-          <li><a href="services.html">Web Design</a></li>
-          <li><a href="services.html">Development</a></li>
-          <li><a href="services.html">E-Commerce</a></li>
-          <li><a href="services.html">SEO & Growth</a></li>
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">UI/UX Design</a></li>
+          <li><a href="services.html">AI Chatbots</a></li>
+          <li><a href="services.html">SEO</a></li>
+          <li><a href="services.html">NFC Company Cards</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Stay updated</h4>
-        <p style="font-size:14px;margin-bottom:12px;">Occasional tips on web design and growth. No spam.</p>
-        <form class="newsletter">
-          <input type="email" placeholder="you@email.com" required>
-          <button type="submit" class="btn btn-primary btn-sm">Join</button>
-        </form>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="mailto:hello@bluocreative.com">hello@bluocreative.com</a></li>
+          <li><a href="tel:+60000000000">+60 00-000 0000</a></li>
+          <li><a href="contact.html">Start a project</a></li>
+        </ul>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Liftoff Studio. All rights reserved.</span>
-      <span>Made with ❤ for ambitious businesses.</span>
+    <div class="foot-bottom">
+      <span>© <span data-year></span> BLUO CREATIVE. All rights reserved.</span>
+      <span>Built inside the BLUO universe.</span>
     </div>
   </div>
 </footer>
-
-<script src="assets/js/main.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="assets/js/universe.js" defer></script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

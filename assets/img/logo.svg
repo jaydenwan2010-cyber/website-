@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 58" role="img" aria-label="BLUO CREATIVE">
+  <g fill="none" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- B : stem + two bowls, upper bowl carries the electric-blue accent -->
+    <path d="M8 5 H22 a9 9 0 0 1 0 18 H8" stroke="#1769ff"/>
+    <path d="M8 5 V37" stroke="#ffffff"/>
+    <path d="M8 21 H26 a9 9 0 0 1 0 18 H8" stroke="#ffffff"/>
+    <!-- L -->
+    <path d="M52 5 V39 H72" stroke="#ffffff"/>
+    <!-- U -->
+    <path d="M88 5 V25 a11 11 0 0 0 22 0 V5" stroke="#ffffff"/>
+    <!-- O : open ring, upper-right quadrant in blue -->
+    <path d="M142 5 a17 17 0 0 1 12 29 a17 17 0 0 1 -24 -24 a17 17 0 0 1 12 -5" stroke="#ffffff"/>
+    <path d="M142 5 a17 17 0 0 1 17 17" stroke="#1769ff"/>
+  </g>
+  <text x="60" y="55" fill="#ffffff" font-family="Space Grotesk, Inter, sans-serif"
+        font-size="10" font-weight="600" letter-spacing="7.6">CREATIVE</text>
+</svg>
